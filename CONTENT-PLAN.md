@@ -32,7 +32,7 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 
 ## Production plan (v3): Lemo-Opuscar first (owner's preference, 27 Nov 2026)
 
-The full routine, step by step, is the **`lynxflow-opuscar-video` skill** (`.claude/skills/lynxflow-opuscar-video/SKILL.md`).
+The full routine, step by step, is the **`opuscar` skill** (`.claude/skills/opuscar/SKILL.md`).
 
 **Every video is made in [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) by default**: picture, camera, on-screen text, captions, voice (Kokoro), score and sound effects are all made in code. Remotion and Higgsfield video generation (v2 below) are the fallback, used only when a video can't be made in Opuscar or the owner asks for it.
 

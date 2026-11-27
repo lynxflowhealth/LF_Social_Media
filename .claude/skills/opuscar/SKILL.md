@@ -1,5 +1,5 @@
 ---
-name: lynxflow-opuscar-video
+name: opuscar
 description: Make a LynxFlow Health daily short (Instagram @lynxflowrtm, YouTube @lynxflowhealth) fully in code with the Lemo-Opuscar library, voiced with ElevenLabs v4 through Higgsfield, checked with the local voiceover critique, and put into Zernio as a dated draft (scheduled only after the owner approves that video). Use for "make Saturday's video", "make this week's videos in Opuscar", "re-voice Wednesday", "upload/schedule the Opuscar video", "what's scheduled in Zernio", or resuming an Opuscar video from opuscar/STATUS.md.
 ---
 
@@ -57,7 +57,7 @@ Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line 
 - Send the MP4 (`SendUserFile`), with: the style, the voice + credits spent, what the critique found and fixed, anything flagged. Ask the owner to listen (you can't hear audio).
 - Commit the project source (renders, audio, fonts and generated images are git-ignored), update `opuscar/STATUS.md` and the table in `CONTENT-PLAN.md`, push to the working branch.
 - **Draft** (always, right after making a video):
-  `python3 .claude/skills/lynxflow-opuscar-video/scripts/zernio_post.py draft <video.mp4> --at <YYYY-MM-DD>T13:00:00Z --caption "<post caption from scripts.ts>" --title "<YouTube title> #shorts"`
+  `python3 .claude/skills/opuscar/scripts/zernio_post.py draft <video.mp4> --at <YYYY-MM-DD>T13:00:00Z --caption "<post caption from scripts.ts>" --title "<YouTube title> #shorts"`
   (8:00 AM ET weekdays for now; Instagram + YouTube.)
 - **Schedule** only when the owner says yes to *that* video: `zernio_post.py schedule ...` (same arguments), then delete that video's drafts only if the owner asks (`zernio_post.py delete <ids>`).
 - **Status** for the owner: `zernio_post.py status` → summarise which posts are scheduled (date, platform) and which drafts are pending approval.

@@ -33,7 +33,7 @@ The Remotion Wed/Fri drafts were deleted at the owner's request. How drafts were
 
 ## Routine
 
-Use the **`lynxflow-opuscar-video` skill** (`.claude/skills/lynxflow-opuscar-video/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).
+Use the **`opuscar` skill** (`.claude/skills/opuscar/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).
 
 ## Voice
 
