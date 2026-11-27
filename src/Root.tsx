@@ -21,6 +21,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Mon-OneReading" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Mon-OneReading" }} calculateMetadata={calculateMetadata} />
       <Composition id="Tue-ThreeApps" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Tue-ThreeApps" }} calculateMetadata={calculateMetadata} />
       <Composition id="Wed-StepsPulse" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Wed-StepsPulse" }} calculateMetadata={calculateMetadata} />
+      <Composition id="Wed-Mascot" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Wed-StepsPulse", mascot: true }} calculateMetadata={calculateMetadata} />
       <Composition id="Thu-Caregiver" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Thu-Caregiver" }} calculateMetadata={calculateMetadata} />
       <Composition id="Fri-MissedDoses" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Fri-MissedDoses" }} calculateMetadata={calculateMetadata} />
       <Composition id="Sat-WeeklyCheck" component={DailyShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Sat-WeeklyCheck" }} calculateMetadata={calculateMetadata} />

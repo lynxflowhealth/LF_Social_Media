@@ -15,13 +15,13 @@ import { FONT } from "./brand";
 // and also whenever this much time passes.
 const SWITCH_CAPTIONS_EVERY_MS = 5000;
 
-const CaptionPage: React.FC<{ page: TikTokPage; accent: string }> = ({ page, accent }) => {
+const CaptionPage: React.FC<{ page: TikTokPage; accent: string; bottom: number }> = ({ page, accent, bottom }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const absoluteTimeMs = page.startMs + (frame / fps) * 1000;
 
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 300 }}>
+    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: bottom }}>
       <div
         style={{
           fontFamily: FONT,
@@ -53,7 +53,7 @@ const CaptionPage: React.FC<{ page: TikTokPage; accent: string }> = ({ page, acc
   );
 };
 
-export const Captions: React.FC<{ file: string; accent: string }> = ({ file, accent }) => {
+export const Captions: React.FC<{ file: string; accent: string; bottom?: number }> = ({ file, accent, bottom = 300 }) => {
   const [captions, setCaptions] = useState<Caption[] | null>(null);
   const { delayRender, continueRender, cancelRender } = useDelayRender();
   const [handle] = useState(() => delayRender());
@@ -96,7 +96,7 @@ export const Captions: React.FC<{ file: string; accent: string }> = ({ file, acc
         if (durationInFrames <= 0 || page.startMs < 1000) return null;
         return (
           <Sequence key={index} from={startFrame} durationInFrames={durationInFrames} layout="none">
-            <CaptionPage page={page} accent={accent} />
+            <CaptionPage page={page} accent={accent} bottom={bottom} />
           </Sequence>
         );
       })}

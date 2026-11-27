@@ -7,12 +7,13 @@ import { scripts } from "./scripts";
 import type { DayScript, Scene } from "./scripts";
 import { BG_BOTTOM, BG_TOP, FONT, LOGO_WORDMARK, MUTED } from "./brand";
 import { Captions } from "./Captions";
+import { LynxMascot } from "./LynxMascot";
 import { VisualView } from "./Visuals";
 
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-export type DailyShortProps = { readonly scriptId: string };
+export type DailyShortProps = { readonly scriptId: string; readonly mascot?: boolean };
 
 const Header: React.FC<{ s: DayScript }> = ({ s }) => (
   <div style={{ position: "absolute", top: 110, left: 80, right: 80, display: "flex", justifyContent: "space-between", alignItems: "center", fontFamily: FONT }}>
@@ -103,11 +104,13 @@ export type Timeline = {
   speech?: SpeechWindow[];
   music?: { file: string; tempo: number; beats: number[] };
   itemStarts: number[];
+  lines?: { t0: number; t1: number; text: string }[];
+  mouth?: number[]; // per-frame mouth openness for the cartoon lynx
 };
 
 export const getTimeline = (id: string) => (timeline as Record<string, Timeline>)[id];
 
-export const DailyShort: React.FC<DailyShortProps> = ({ scriptId }) => {
+export const DailyShort: React.FC<DailyShortProps> = ({ scriptId, mascot = false }) => {
   const s = scripts.find((x) => x.id === scriptId);
   const { fps } = useVideoConfig();
   if (!s) throw new Error(`Unknown script ${scriptId}`);
@@ -132,7 +135,22 @@ export const DailyShort: React.FC<DailyShortProps> = ({ scriptId }) => {
         <Cta s={s} />
       </Sequence>
       <Header s={s} />
-      <Captions file={tl.captions ?? `captions/${s.id}.json`} accent={s.accent} />
+      {mascot && tl.mouth ? (
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: -120, display: "flex", justifyContent: "center" }}>
+          <LynxMascot
+            size={540}
+            cues={{
+              mouth: tl.mouth,
+              beats: tl.music?.beats ?? [],
+              wave: [0.15, Math.min(2.2, tl.hookEnd)],
+              points: scenes.map((x) => x.t0 + 0.15),
+              questions: (tl.lines ?? []).filter((l) => l.text.includes("?")).map((l) => [l.t0, l.t1] as [number, number]),
+              cta: lastSceneEnd,
+            }}
+          />
+        </div>
+      ) : null}
+      <Captions file={tl.captions ?? `captions/${s.id}.json`} accent={s.accent} bottom={mascot ? 440 : 300} />
       {tl.music && tl.speech ? <MusicBed file={tl.music.file} speech={tl.speech} duration={tl.duration} /> : null}
       {tl.vo.map((v, i) => (
         <Audio key={v.file} name={`Voice ${i + 1}`} src={staticFile(v.file)} from={f(v.start)} durationInFrames={Math.ceil(v.duration * fps) + 2} />
