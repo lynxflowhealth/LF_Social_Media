@@ -15,7 +15,7 @@ import sfx  # noqa: E402
 from sfx import SR, t_, bp, lp, hp, noise, add, compress, whoosh  # noqa: E402
 
 EV = json.load(open(os.path.join(HERE, 'events.json')))['ev']
-DUR = 20.0; N = int(DUR * SR)
+DUR = 20.5; N = int(DUR * SR)
 hz = lambda m: 440.0 * 2 ** ((m - 69) / 12)
 db = lambda x: 10 ** (x / 20)
 buf = lambda: np.zeros((N, 2), np.float32)
@@ -88,19 +88,20 @@ st = first('stick'); add(fx, sfx.thump(0.5, 90), st, 0.5); add(fx, bp(noise(0.08
 add(amb, env(lp(noise(DUR), 300), 0.5, 1.0), 0, db(-44))
 
 # ── voice + duck (Circuit Board mix: voice leads, bed 15–18 dB under it) ──
-lines = json.load(open(os.path.join(HERE, 'lines.json'))); vox = buf(); vm = np.zeros(N)
-for L in lines:
-    y, sr = sf.read(os.path.join(HERE, 'voices', L['id'] + '.wav'))
-    if y.ndim > 1: y = y.mean(1)
-    if sr != SR: y = np.interp(np.arange(int(len(y) * SR / sr)) * sr / SR, np.arange(len(y)), y)
-    y = compress(y / np.abs(y).max() * .8, thr=.2, ratio=3.0); y = y / np.abs(y).max() * .9
-    add(vox, y, L['t']); a = int(L['t'] * SR); vm[a:a + len(y)] = 1
+# one continuous ElevenLabs take (vo/take1_edit.wav, checked with opuscar/tools/vo_critique.py), placed at 0.15 s
+vox = buf(); vm = np.zeros(N)
+y, sr = sf.read(os.path.join(HERE, 'vo', 'take1_edit.wav'))
+if y.ndim > 1: y = y.mean(1)
+if sr != SR: y = np.interp(np.arange(int(len(y) * SR / sr)) * sr / SR, np.arange(len(y)), y)
+y = compress(y / np.abs(y).max() * .8, thr=.25, ratio=2.5); y = y / np.abs(y).max() * .9
+add(vox, y, 0.15)
+for L in json.load(open(os.path.join(HERE, 'vo', 'timing.json'))).values(): a = int(L['t'] * SR); vm[a:a + int((L['d'] + 0.1) * SR)] = 1
 blk = 48; o = np.zeros(N // blk + 1); v = 0.
 for i in range(len(o)):
     x = vm[i * blk:(i + 1) * blk].max() if i * blk < N else 0
     c = np.exp(-blk / (.05 * SR)) if x > v else np.exp(-blk / (.3 * SR)); v = x + (v - x) * c; o[i] = v
 duck = np.repeat(o, blk)[:N][:, None]
-bed = (mus + amb) * (1 - duck * (1 - db(-9))) * db(-8)
+bed = (mus + amb) * (1 - duck * (1 - db(-9))) * db(-4)
 fxd = fx * (1 - duck * (1 - db(-6)))
 mix = hp_ = bed + fxd + vox
 mix = np.stack([hp(mix[:, 0], 55), hp(mix[:, 1], 55)], 1)

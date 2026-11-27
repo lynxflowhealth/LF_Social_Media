@@ -16,9 +16,17 @@ const post = makePost(W, H);
 document.fonts.add(await new FontFace('Sub', 'url(fonts/NotoSans.ttf)', { weight: '100 900' }).load());
 const LOGO = await new Promise(r => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = 'img/lynxflow-wordmark.png'; });
 const LINES = await fetch('lines.json').then(r => r.json());
-const DURS = await fetch('voices/dur.json').then(r => r.json()).catch(() => ({}));
+const TIMING = await fetch('vo/timing.json').then(r => r.json());          // the ElevenLabs take's line spans (vo_critique.py)
+LINES.forEach(L => { L.t = TIMING[L.id].t; });
+const DURS = Object.fromEntries(Object.entries(TIMING).map(([k, v]) => [k, v.d]));
+// The picture was cut to an earlier voice; WARP maps film time (this take) → picture time, anchored on the key words.
+const WARP = [[0, 0], [0.29, 0.28], [1.13, 0.96], [2.29, 1.76], [3.49, 2.44], [4.85, 3.4], [5.93, 4.12], [6.91, 4.8], [8.63, 6.4], [9.23, 7.1],
+  [10.29, 8.2], [10.69, 8.72], [11.41, 9.32], [12.51, 10.6], [15.11, 13.6], [16.15, 14.62], [17.67, 16.6], [20.5, 20.0]];
+const pw = (t, A, B) => { for (let i = 0; i < WARP.length - 1; i++) { const a = WARP[i], b = WARP[i + 1]; if (t <= b[A]) return a[B] + (b[B] - a[B]) * (t - a[A]) / ((b[A] - a[A]) || 1); } return WARP.at(-1)[B]; };
+const warp = t => pw(t, 0, 1), unwarp = t => pw(t, 1, 0);
 
-export const DUR = 20.0;
+export const DUR = 20.0;                 // picture time; the film runs FILM_DUR
+const FILM_DUR = 20.5;
 const T = WD.byId;
 const CY = { h: [228, 246, 252], g: [170, 214, 226] };                 // data light (silver-cyan)
 const RED = { h: [255, 214, 200], g: [230, 64, 52] };                  // the one fault
@@ -125,7 +133,7 @@ function scene(t) {
 }
 
 // ---------------- subtitles ----------------
-const SUBS = LINES.map((L, i) => { const nx = LINES[i + 1]; const end = L.t + (DURS[L.id] || 2.5) + 0.25; return { id: L.id, t0: L.t - 0.05, t1: nx ? Math.min(end, nx.t - 0.08) : Math.min(DUR, end + 0.6), text: L.text }; });
+const SUBS = LINES.map((L, i) => { const nx = LINES[i + 1]; const end = L.t + (DURS[L.id] || 2.5) + 0.25; return { id: L.id, t0: L.t - 0.05, t1: nx ? Math.min(end, nx.t - 0.08) : Math.min(FILM_DUR, end + 0.6), text: L.text }; });
 const SUB_SIZE = 42, SUB_Y = 1600;
 function wrapSub(text) {
   ctx.font = `600 ${SUB_SIZE}px Sub`; const words = text.split(' '), lines = ['']; for (const w of words) { const tryL = lines.at(-1) ? lines.at(-1) + ' ' + w : w; if (ctx.measureText(tryL).width > 900 && lines.at(-1)) lines.push(w); else lines[lines.length - 1] = tryL; }
@@ -151,8 +159,9 @@ function drawAt(t) { const cam = camAt(t); board.frame(cam, scene(t)); return ca
 function speedPx(t) { const a = camAt(Math.max(0, t - 1 / 60)), b = camAt(Math.min(DUR, t + 1 / 60)); return Math.hypot((a.x - b.x) * b.z, (a.y - b.y) * b.z) + Math.abs(Math.log(b.z / a.z)) * 600; }
 const CUTS = [0.9, 1.64];
 const Q = new URLSearchParams(location.search);
-window.DUR = DUR;
-window.render = t => {
+window.DUR = FILM_DUR;
+window.render = tf => {
+  const t = warp(tf);
   const v = speedPx(t), near = CUTS.some(c => Math.abs(t - c) < 1 / 45);
   const N = near ? 1 : Math.min(10, Math.max(1, Math.ceil(v / 4)));
   let cam;
@@ -163,9 +172,9 @@ window.render = t => {
     actx.globalAlpha = 1; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(acc, 0, 0);
   }
   post(ctx, { t, dof: dofAt(t), motes: 1, px: cam.x * cam.z * 0.6, py: cam.y * cam.z * 0.6 });
-  if (!Q.has('nosub')) drawSubs(t);
+  if (!Q.has('nosub')) drawSubs(tf);
 };
-window.TEXTS = t => board.texts(camAt(t), scene(t));
+window.TEXTS = tf => board.texts(camAt(warp(tf)), scene(warp(tf)));
 window.SUBS = SUBS;
 
 // ---------------- sound events ----------------
@@ -178,6 +187,7 @@ EV.push({ t: T_OUT - 0.1, type: 'conduct' }, { t: 10.3, type: 'pan' }, { t: 12.9
 for (const d of WD.DAYS) { const tArr = 10.3 + 1.1 * Math.min(1, Math.abs(d.x - 450) / 340); EV.push({ t: tArr, type: 'day', i: d.i }); }
 for (let i = 0; i < 7; i++) EV.push({ t: T_SPLIT + 0.14 * i, type: 'ridday', i });
 EV.push({ t: 16.5, type: 'pullout' }, { t: T_STICK, type: 'stick' }, { t: DUR, type: 'end' });
+for (const e of EV) { const t2 = unwarp(e.t); if (e.d) e.d = unwarp(e.t + e.d) - t2; e.t = Math.round(t2 * 1000) / 1000; }
 LINES.forEach(L => EV.push({ t: L.t, type: 'vo', id: L.id, d: DURS[L.id] || 2.5 }));
 window.EV = EV.sort((a, b) => a.t - b.t);
 window.READY = true;

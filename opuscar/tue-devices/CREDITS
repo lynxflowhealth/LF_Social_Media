@@ -3,7 +3,8 @@ Your devices don't talk — LynxFlow Health (Tuesday short), made in code with t
 Board, light, silkscreen font, camera, score and sound: made in code (Canvas 2D, numpy synthesis). src/render.js, geo.js, font.js,
   hanzi.js, parts.js, post.js, palette.js and the instrument voices in mix.py are adapted from the Lemo-Opuscar Circuit Board demo
   (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). src/world.js and src/main.js are this film's own.
-Voice: Kokoro-82M (kokoro-onnx), voice am_michael — Apache-2.0. Speech check: faster-whisper base.en.
+Voice: ElevenLabs through Higgsfield (Text to Speech V2, preset voice Mark), one take, job 7ffeaa9a-890b-43a8-8a82-e56c1aaff7da;
+  line 4 slowed 12% and the tail trimmed locally. Checked with opuscar/tools/vo_critique.py (faster-whisper base.en).
 Subtitle font: Noto Sans — SIL Open Font License 1.1 (fonts/notosans_OFL.txt).
 Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
 No generated images.
