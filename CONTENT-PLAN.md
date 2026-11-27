@@ -30,7 +30,35 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 - Hook with the viewer's problem in the first 2 seconds; avoid company-first openers (n = 3).
 - One clear CTA per video.
 
-## Production plan (v2)
+## Production plan (v3): Lemo-Opuscar first (owner's preference, 27 Nov 2026)
+
+**Every video is made in [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) by default**: picture, camera, on-screen text, captions, voice (Kokoro), score and sound effects are all made in code. Remotion and Higgsfield video generation (v2 below) are the fallback, used only when a video can't be made in Opuscar or the owner asks for it.
+
+- **Full code over generated images.** Prefer styles drawn entirely in code. When a style needs an image generator (✦ in the Opuscar list), use the owner's **OpenAI image generator** (being set up; free for the owner) instead of Higgsfield. Higgsfield images only if the owner asks for them for a specific video.
+- **Favored Opuscar categories** (pick each video's style from these):
+  - Painting & Illustration
+  - Sketch & Board
+  - Traditional Crafts
+  - Graphic & Type
+  - Line Diagrams
+  - Cartoons
+  - Light & Lines
+  - 3D & Miniature (3D styles render slowly in cloud sessions without a GPU; allow extra time)
+  - Data & Maps
+- **Format:** vertical 1080×1920, 24 fps, ~20 s (max 25), ~45–50 spoken words, captions burned in, −14 LUFS, LynxFlow logo in every video.
+- **Checks before upload:** the speech check (Whisper) passes on every voice line; voice about 10 dB over the music; no black frames; nothing on screen claims a clinical outcome; illustrative data is labelled.
+- **Where:** each video is a project folder in `opuscar/<day>-<topic>/` with `TREATMENT.md`, `CREDITS`, `build.sh` and the source. Renders, audio and generated images are git-ignored.
+- **Upload:** to Zernio as **drafts** dated for their posting day (8:00 AM ET on weekdays for now), Instagram + YouTube. Never scheduled or published without the owner's approval of that specific video.
+- **Opuscar videos so far:**
+
+| Day | Video | Style (category) | Folder |
+|---|---|---|---|
+| Tue | Your devices don't talk | Circuit Board (Light & Lines) | `opuscar/tue-devices/` |
+| Wed | Steps and your pulse | Data Storytelling (Data & Maps) | `opuscar/wed-steps-pulse/` |
+| Fri | The evening dose | Manga Panels (Cartoons; Higgsfield drawings, made before the code-first rule) | `opuscar/fri-missed-doses/` |
+| Sat | The weekend health check | Sketchnote (Sketch & Board) | `opuscar/sat-weekly-check/` |
+
+## Production plan (v2, fallback): Remotion + Higgsfield
 
 The week is split by cost:
 

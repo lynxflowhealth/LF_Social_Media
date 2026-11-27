@@ -1,6 +1,6 @@
 # LynxFlow Health — Social Media Shorts
 
-Weekly short-form videos for LynxFlow Health (Instagram @lynxflowrtm, YouTube @lynxflowhealth), built with [Remotion](https://www.remotion.dev/), voiced with ElevenLabs via Higgsfield, and posted through Zernio.
+Weekly short-form videos for LynxFlow Health (Instagram @lynxflowrtm, YouTube @lynxflowhealth), made fully in code with [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) (`opuscar/`), with [Remotion](https://www.remotion.dev/) + Higgsfield as the fallback, and posted through Zernio as drafts.
 
 Start with **[CONTENT-PLAN.md](CONTENT-PLAN.md)** (strategy, brand, weekly workflow, production rules) and **[CLAUDE.md](CLAUDE.md)** (standing rules, including: nothing is posted without the owner's approval).
 
