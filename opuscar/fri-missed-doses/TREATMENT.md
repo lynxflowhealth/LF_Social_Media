@@ -56,7 +56,7 @@ Three nights in a row, the same evening pill sits untouched in its orange box; o
 
 | Beat | Time | Event | Voice |
 |---|---|---|---|
-| 0 | 0.00 | チク slam | L1 "Missed doses usually happen at the same time every day." (0.2–2.9) |
+| 0 | 0.00 | チク slam | L1 "Most missed doses happen at the same time each day." (0.2–2.95) — reworded from the plan's "Missed doses usually happen…", which the voice read as "Ms. Doses" |
 | 1.5 | 0.56 | タク slam | |
 | 3 | 1.13 | panel 2 inks in | |
 | 7 | 2.63 | MON panel | L2 "Monday night. Tuesday night. Wednesday night." (3.0–5.6) |

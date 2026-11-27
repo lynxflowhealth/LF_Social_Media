@@ -1,0 +1,45 @@
+[
+ {
+  "id": "l1",
+  "t": 0.2,
+  "text": "Most missed doses happen at the same time each day.",
+  "voice": "am_michael",
+  "speed": 1.2
+ },
+ {
+  "id": "l2",
+  "t": 3.0,
+  "text": "Monday night. Tuesday night. Wednesday night.",
+  "voice": "am_michael",
+  "speed": 1.2
+ },
+ {
+  "id": "l3",
+  "t": 6.0,
+  "text": "Often it's the evening, not the morning.",
+  "voice": "am_michael",
+  "speed": 1.2
+ },
+ {
+  "id": "l4",
+  "t": 9.75,
+  "text": "LynxFlow spots the pattern and suggests a better reminder time.",
+  "voice": "am_michael",
+  "speed": 1.2,
+  "asr": "Links Flow spots the pattern and suggests a better reminder time."
+ },
+ {
+  "id": "l5",
+  "t": 13.875,
+  "text": "Talk to your doctor before changing when you take medication.",
+  "voice": "am_michael",
+  "speed": 1.2
+ },
+ {
+  "id": "l6",
+  "t": 17.625,
+  "text": "Morning or evening? Which one do you forget?",
+  "voice": "am_michael",
+  "speed": 1.2
+ }
+]

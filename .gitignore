@@ -17,3 +17,7 @@ opuscar/**/*.mp4
 opuscar/**/voices/
 opuscar/**/fonts/*.ttf
 opuscar/**/events.json
+# Friday's Higgsfield drawings and their screened copies (re-download via prompts/JOBS.md, rebuild with tools/prep_all.sh)
+opuscar/fri-missed-doses/gen/
+opuscar/fri-missed-doses/img/*.png
+!opuscar/fri-missed-doses/img/lynxflow-*.png

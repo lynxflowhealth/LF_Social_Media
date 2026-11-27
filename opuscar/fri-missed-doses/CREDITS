@@ -1,0 +1,10 @@
+The evening dose — LynxFlow Health (Friday short), made in code with the Lemo-Opuscar library, style "Manga Panels".
+
+Drawings: generated with Higgsfield (Nano Banana 2, 2K), from the prompts in prompts/ (job IDs in prompts/JOBS.md); a fictional
+  character and an original pill-organiser design. Screened into manga tone by tools/prep.py (adapted from the library).
+Panels, lettering, phone UI, camera, score, foley and ambience: made in code (Canvas 2D, numpy synthesis). kit.js, prep.py and the
+  instrument voices in mix.py are adapted from the Lemo-Opuscar Manga Panels demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE).
+Voice: Kokoro-82M (kokoro-onnx), voice am_michael — Apache-2.0. Speech check: faster-whisper base.en.
+Fonts: Noto Serif, Noto Sans, Dela Gothic One, Barlow Condensed — SIL Open Font License 1.1 (fonts/*_OFL.txt), from google/fonts.
+Logo: LynxFlow Health wordmark and icon (public/brand/), owned by LynxFlow Health.
+Content: general tip, not medical advice; the film tells viewers to talk to their doctor before changing medication timing.

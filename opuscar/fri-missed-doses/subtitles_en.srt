@@ -1,0 +1,23 @@
+1
+00:00:00,160 --> 00:00:02,950
+Most missed doses happen at the same time each day.
+
+2
+00:00:02,960 --> 00:00:05,950
+Monday night. Tuesday night. Wednesday night.
+
+3
+00:00:05,960 --> 00:00:09,700
+Often it's the evening, not the morning.
+
+4
+00:00:09,710 --> 00:00:13,825
+LynxFlow spots the pattern and suggests a better reminder time.
+
+5
+00:00:13,835 --> 00:00:17,575
+Talk to your doctor before changing when you take medication.
+
+6
+00:00:17,585 --> 00:00:20,250
+Morning or evening? Which one do you forget?
