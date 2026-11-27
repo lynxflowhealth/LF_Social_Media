@@ -1,0 +1,56 @@
+# Opuscar videos — status and how to resume
+
+Last updated: 27 Nov 2026 (session `claude/funny-brahmagupta-cvhb2d`). Owner's rules: `CLAUDE.md`; production plan v3 (Opuscar first, favored categories, code over Higgsfield): `CONTENT-PLAN.md`.
+
+## Task list
+
+| # | Task | Status |
+|---|---|---|
+| 1 | Wednesday "Steps and your pulse" — Data Storytelling | ✅ done, in Zernio as drafts |
+| 2 | Friday "The evening dose" — Manga Panels (Higgsfield drawings) | ✅ done, in Zernio as drafts |
+| 3 | CONTENT-PLAN.md / CLAUDE.md / README: Opuscar preferred, favored categories, OpenAI image generator over Higgsfield | ✅ committed |
+| 4 | Tuesday "Your devices don't talk" — Circuit Board (Light & Lines), full code | 🟡 rendered (`opuscar/tue-devices/tue-devices.mp4`, 20 s, 30 fps, −14.3 LUFS, speech check passed); final review sheet, CREDITS, build.sh and subtitles .srt still to do |
+| 5 | Saturday "Your 60-second weekend health check" — Sketchnote (Sketch & Board), full code | ⬜ not started (script below) |
+| 6 | Upload Tue + Sat to Zernio as drafts (IG + YT), dated Tue 1 Dec and Sat 5 Dec, 8:00 AM ET | ⬜ not started. Leave the Remotion Tue/Sat drafts alone unless the owner asks |
+| 7 | Commit and push | ongoing |
+
+Owner is setting up an **OpenAI image generator** (free for them) to replace Higgsfield for any style that needs images.
+
+## Zernio drafts (nothing scheduled or published)
+
+| Video | Platform | Draft ID | Dated |
+|---|---|---|---|
+| Wed (Opuscar) | Instagram | 6b09bf37f1be5e3bb62b7f78 | 2026-12-02 13:00 UTC (8 AM ET) |
+| Wed (Opuscar) | YouTube | 6b09bf47a9498f4d497e84d5 | 2026-12-02 13:00 UTC |
+| Fri (Opuscar) | Instagram | 6b09bf49ae63b009935bf4b8 | 2026-12-04 13:00 UTC |
+| Fri (Opuscar) | YouTube | 6b09bf4ba9498f4d497e84e8 | 2026-12-04 13:00 UTC |
+| Tue (Remotion) | IG / YT | 6b091c1267e1243ac77a61e9 / 6b091c1267e1243ac77a61ed | undated |
+| Sat (Remotion) | IG / YT | 6b091c1b7162480705b2025e / 6b091c1c67e1243ac77a6254 | undated |
+
+The Remotion Wed/Fri drafts were deleted at the owner's request. How drafts were made: `media_get_media_presigned_url` → `curl -X PUT` the MP4 → `posts_create` (`is_draft: true`, `account_id`, `media_urls`, YouTube needs `title`) → `posts_update` with `scheduled_for` (stays a draft; checked with `posts_get`). Accounts: Instagram `6b090410d409b2f3084d0203`, YouTube `6b09049463763cb6540cab03`.
+
+**Reaching Zernio from a cloud session:** the Zernio API key is a network secret on the "Social_media_agent" environment (host `mcp.zernio.com`). The Zernio plugin may show as disconnected; call the server directly with `.claude/skills/lynxflow-content-review/scripts/zernio_pull.py`'s `rpc()` / `tool()` (bearer `proxy-injected`).
+
+## Resume checklist
+
+1. Library: run the `lemo-opuscar` skill or `sh <skill>/scripts/setup.sh` → `LIB=/root/lemo-opuscar`; then `sh <skill>/scripts/setup.sh deps voice music` (a few minutes).
+2. ffmpeg 7+: the environment setup script now installs it to `/usr/local/bin` (fresh containers only). Check `ffmpeg -version`; if it says 6.x, rerun the lines from the setup script.
+3. Renders, voices, events and Higgsfield drawings are git-ignored. Rebuild a film with its `build.sh` (Wed, Fri) or the commands below. Friday's drawings: re-download by job ID from `fri-missed-doses/prompts/JOBS.md` (host `d8j0ntlcm91z4.cloudfront.net` is allowed).
+4. **Tuesday** (`opuscar/tue-devices/`): voice `cd $LIB && .venv/bin/python core/tts/tts.py <P>/lines.json <P>/voices && .venv/bin/python core/tts/asr_check.py <P>/lines.json <P>/voices` → `node core/render/events.mjs <P> --size 1080x1920` → `LIB=$LIB .venv/bin/python <P>/mix.py` → `node core/render/video.mjs <P> --fps 30 --workers 3 --size 1080x1920 --out <P>/out/video.mp4` → `sh core/render/mux.sh <P>/out/video.mp4 <P>/out/mix.wav <P>/tue-devices.mp4 30 1`. Still to do: contact-sheet review, CREDITS, build.sh, `subtitles_en.srt`, poster.
+5. **Saturday** (`opuscar/sat-weekly-check/`, not created yet): style **Sketchnote** (`styles/sketchnote/STYLE.md`, no image generator). Write TREATMENT.md first (3 candidate structures), then fetch the demo with `setup.sh demo sketchnote`. Female voice (Kokoro `af_heart`), ~48 words, 1080×1920, ~20 s. Script from `src/scripts.ts`:
+   - "Your 60-second weekend health check."
+   - "One: your average blood pressure for the week."
+   - "Two: is your resting pulse going up or down?"
+   - "Three: your total steps compared with last week."
+   - "Four: any missed readings or doses."
+   - "LynxFlow puts all four on one screen. Save this for Sunday."
+   - Caption: "The 60-second weekly health check. Save this for Sunday. 🔖 #selfcare #weeklyreset #healthhabits #wellness #lynxflow"
+6. Upload Tue + Sat as dated drafts (see above). Tue caption: "3 devices. 3 apps. 0 answers. LynxFlow puts it all on one timeline. Which devices do you use? 👇 #wearables #healthtech #fitnesstracker #lynxflow".
+
+## Lessons from these four films
+
+- Kokoro mispronounces/garbles some words; always run `asr_check.py`. "Missed doses" → "Ms. Doses": reword ("Most missed doses…"). "LynxFlow" transcribes as "Links Flow" (correct; put it in the line's `asr` field).
+- Keep the voice ~10 dB over the music (Circuit Board style: 15–18 dB).
+- Check every generated image for extra limbs, lettering and stray spot colour before using it (Friday's call panel had three hands).
+- Vertical frame: library engines are written for 1920×1080; pass `--size 1080x1920` everywhere and re-place UI (pencil length, subtitle band, tags) for the tall frame.
+- The auto-mode permission check blocks downloads over hosts the agent added itself until the owner approves in chat.

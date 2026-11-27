@@ -24,3 +24,4 @@ opuscar/fri-missed-doses/img/*.png
 
 # Python bytecode
 __pycache__/
+opuscar/**/fonts/*.ttf

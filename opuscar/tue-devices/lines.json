@@ -1,0 +1,8 @@
+[
+ {"id": "l1", "t": 0.2, "text": "Your watch, your cuff and your scale don't talk to each other.", "voice": "am_michael", "speed": 1.15},
+ {"id": "l2", "t": 3.4, "text": "Three apps. Three logins. Zero answers.", "voice": "am_michael", "speed": 1.15},
+ {"id": "l3", "t": 6.4, "text": "LynxFlow pulls blood pressure, pulse and steps into one place.", "voice": "am_michael", "speed": 1.15, "asr": "Links Flow pulls blood pressure, pulse and steps into one place."},
+ {"id": "l4", "t": 10.6, "text": "More devices are being added all the time.", "voice": "am_michael", "speed": 1.15},
+ {"id": "l5", "t": 13.6, "text": "One timeline. One place to look.", "voice": "am_michael", "speed": 1.15},
+ {"id": "l6", "t": 16.6, "text": "Which devices do you use? Tell us below.", "voice": "am_michael", "speed": 1.15}
+]
