@@ -207,7 +207,6 @@ function S8(t) {
   const z = lerp(1.07, 1, eio(seg(t, b(37), b(47))));
   cam(t, 540, 800, z, 0, () => {
     panel(t, P8, b(37), 'D', (x0, y0, w, h) => cover('call', x0, y0, w, h, { fu: .5, fv: .4 }), { slam: 30 });
-    if (t > b(37.5)) rings(640, 380, 70, 3, 26, boil(t, 8) + 3, INK, 4);    // the call, quietly ringing in
     tag(t, 'ASK FIRST', 125, 205, b(38));
   });
 }

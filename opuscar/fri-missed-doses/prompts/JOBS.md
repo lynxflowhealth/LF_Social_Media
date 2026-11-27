@@ -14,6 +14,8 @@ Download each job's result into `gen/` under these names, then run `tools/prep_a
 | phone.png | de885751-e269-4f70-b4e3-0fdd72543c13 | hand + phone, blank screen (green screen) |
 | dinner.png | 9fdb3273-edd8-4471-b56b-1be7ad6021df | dinner (rejected: lettering on the box, coloured sky) |
 | dinner2.png | 26f8bd10-54a2-48d2-8c2a-0d589ebdb283 | dinner, fixed (used) |
-| call.png | 6cf4487b-9142-4006-916a-4e825c77629f | on the phone with the doctor |
+| call.png | 6cf4487b-9142-4006-916a-4e825c77629f | on the phone (rejected: three hands, dark sweater) |
+| call2a.png | 0b634470-2dbb-4657-8fd4-e0ae3581aa3c | phone call redraw (rejected: drawn panel border) |
+| call2b.png | 1ef9636c-641b-4c0c-a512-3a6a9846dad8 | phone call redraw, two hands, light sweater (used) |
 
-Credits used: 22 (11 images × 2).
+Credits used: 26 (13 images × 2).

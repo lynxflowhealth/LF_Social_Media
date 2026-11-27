@@ -9,5 +9,5 @@ cd "$HERE"
 "$PY" tools/prep.py gen/eyes.png     eyes    --crop 0,255,2752,1295 --width 1250 --cell 8
 "$PY" tools/prep.py gen/phone.png    phone   --key --width 900 --cell 7
 "$PY" tools/prep.py gen/dinner2.png  dinner  --width 1100 --cell 7
-"$PY" tools/prep.py gen/call.png     call    --width 1050 --cell 7
+"$PY" tools/prep.py gen/call2b.png   call    --width 1050 --cell 7
 "$PY" tools/prep.py gen/char_ref.png hero    --key --width 900 --cell 7
