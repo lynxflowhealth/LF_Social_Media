@@ -21,3 +21,6 @@ opuscar/**/events.json
 opuscar/fri-missed-doses/gen/
 opuscar/fri-missed-doses/img/*.png
 !opuscar/fri-missed-doses/img/lynxflow-*.png
+
+# Python bytecode
+__pycache__/
