@@ -11,7 +11,7 @@ Last updated: 27 Nov 2026 (session `claude/funny-brahmagupta-cvhb2d`). Owner's r
 | 3 | CONTENT-PLAN.md / CLAUDE.md / README: Opuscar preferred, favored categories, OpenAI image generator over Higgsfield | ✅ committed |
 | 4 | Tuesday "Your devices don't talk" — Circuit Board (Light & Lines), full code | ✅ re-voiced with ElevenLabs (Higgsfield `text2speech_v2`, voice Mark, 0.9 credits), checked with `opuscar/tools/vo_critique.py` (no flags), picture re-timed to the take; `tue-devices.mp4` 20.5 s, 30 fps, −14.0 LUFS |
 | 5 | Saturday "Your 60-second weekend health check" — Sketchnote (Sketch & Board), full code | ⬜ not started (script below) |
-| 6 | Upload Tue + Sat to Zernio as drafts (IG + YT), dated Tue 1 Dec and Sat 5 Dec, 8:00 AM ET | ⬜ not started. Leave the Remotion Tue/Sat drafts alone unless the owner asks |
+| 6 | Tuesday: owner approved → **scheduled** IG `6b09c725ac132e16a42d5a87` + YT `6b09c73022cbd75b9c7a4094`, Tue 1 Dec 13:00 UTC. Saturday: owner will finish it in the evening; then draft for Sat 5 Dec | 🟡 |
 | 7 | Commit and push | ongoing |
 
 Owner is setting up an **OpenAI image generator** (free for them) to replace Higgsfield for any style that needs images.
@@ -30,6 +30,10 @@ Owner is setting up an **OpenAI image generator** (free for them) to replace Hig
 The Remotion Wed/Fri drafts were deleted at the owner's request. How drafts were made: `media_get_media_presigned_url` → `curl -X PUT` the MP4 → `posts_create` (`is_draft: true`, `account_id`, `media_urls`, YouTube needs `title`) → `posts_update` with `scheduled_for` (stays a draft; checked with `posts_get`). Accounts: Instagram `6b090410d409b2f3084d0203`, YouTube `6b09049463763cb6540cab03`.
 
 **Reaching Zernio from a cloud session:** the Zernio API key is a network secret on the "Social_media_agent" environment (host `mcp.zernio.com`). The Zernio plugin may show as disconnected; call the server directly with `.claude/skills/lynxflow-content-review/scripts/zernio_pull.py`'s `rpc()` / `tool()` (bearer `proxy-injected`).
+
+## Routine
+
+Use the **`lynxflow-opuscar-video` skill** (`.claude/skills/lynxflow-opuscar-video/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).
 
 ## Voice
 
