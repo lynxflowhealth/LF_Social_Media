@@ -60,7 +60,8 @@ The week is split by cost:
 - **Free audio checks (required before a video goes to Zernio):** `scripts/audio_check.py` measures length, loudness, peaks, speech pace, voice-over-music level while speaking (>= 15 dB), music energy in the speech band, scene changes on the beat and a clean music ending. Hard failures block the upload. Paid analysis tools (Higgsfield Virality Predictor / video analysis) are not used for now.
 - **Owner's music rating:** when approving a draft, the owner rates the music 1–5 with a short note. The review skill logs it next to the measurements.
 - **Video models (from now on):** use **MAGI-2** or **Seedance 2.5**; do not use Kling.
-  - **Resolution: 480p for everything, including posted videos (owner, 27 Nov).** No 720p renders.
+  - **Resolution: 480p for everything, including posted videos (owner, 27 Nov).** No 720p renders. Exception: MAGI-2 only renders at 1080p, and the owner approved using it at 1080p.
+  - **Presenter base clips must be longer than the voiceover** so Sync Lipsync never loops them (`sync_mode: cut_off`). A looped ("bounce") clip caused a visible break and lost lip-sync mid-video on Sunday (owner, 27 Nov).
   - **Presenter voice must match the character's apparent age and gender.**
   - Proofs and finals are both 480p, so an approved proof is the final; no re-render.
   - Seedance 2.5 `omni_reference` mode takes the presenter image as `start_image` and the voiceover as `audio_references`, up to 30s.
