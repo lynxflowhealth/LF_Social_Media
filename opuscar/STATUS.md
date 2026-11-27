@@ -24,10 +24,10 @@ Owner is setting up an **OpenAI image generator** (free for them) to replace Hig
 | Wed (Opuscar) | YouTube | 6b09bf47a9498f4d497e84d5 | 2026-12-02 13:00 UTC |
 | Fri (Opuscar) | Instagram | 6b09bf49ae63b009935bf4b8 | 2026-12-04 13:00 UTC |
 | Fri (Opuscar) | YouTube | 6b09bf4ba9498f4d497e84e8 | 2026-12-04 13:00 UTC |
-| Tue (Remotion) | IG / YT | 6b091c1267e1243ac77a61e9 / 6b091c1267e1243ac77a61ed | undated |
-| Sat (Remotion) | IG / YT | 6b091c1b7162480705b2025e / 6b091c1c67e1243ac77a6254 | undated |
+| Tue (Opuscar) | Instagram / YouTube | 6b09c725ac132e16a42d5a87 / 6b09c73022cbd75b9c7a4094 | **scheduled** 2026-12-01 13:00 UTC (approved) |
+| Mon (Remotion presenter) | Instagram / YouTube | 6b0913b092da30de90f1c049 / 6b0913b280794fac869fd77c | **scheduled** 2026-11-30 12:59 UTC (earlier session) |
 
-The Remotion Wed/Fri drafts were deleted at the owner's request. How drafts were made: `media_get_media_presigned_url` → `curl -X PUT` the MP4 → `posts_create` (`is_draft: true`, `account_id`, `media_urls`, YouTube needs `title`) → `posts_update` with `scheduled_for` (stays a draft; checked with `posts_get`). Accounts: Instagram `6b090410d409b2f3084d0203`, YouTube `6b09049463763cb6540cab03`.
+All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; only the scheduled Monday Remotion video remains. How drafts were made: `media_get_media_presigned_url` → `curl -X PUT` the MP4 → `posts_create` (`is_draft: true`, `account_id`, `media_urls`, YouTube needs `title`) → `posts_update` with `scheduled_for` (stays a draft; checked with `posts_get`). Accounts: Instagram `6b090410d409b2f3084d0203`, YouTube `6b09049463763cb6540cab03`.
 
 **Reaching Zernio from a cloud session:** the Zernio API key is a network secret on the "Social_media_agent" environment (host `mcp.zernio.com`). The Zernio plugin may show as disconnected; call the server directly with `.claude/skills/lynxflow-content-review/scripts/zernio_pull.py`'s `rpc()` / `tool()` (bearer `proxy-injected`).
 
