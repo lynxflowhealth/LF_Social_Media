@@ -62,7 +62,7 @@ The week is split by cost:
 - **Video models (from now on):** use **MAGI-2** or **Seedance 2.5**; do not use Kling.
   - **Resolution: 480p for everything, including posted videos (owner, 27 Nov).** No 720p renders.
   - **Presenter voice must match the character's apparent age and gender.**
-  - Proofs: run them on **Seedance 2.5 at 480p** (its `draft` option renders a 480p draft that can be finalized at 720p within 7 days, so an approved proof doesn't need re-rolling).
+  - Proofs and finals are both 480p, so an approved proof is the final; no re-render.
   - Seedance 2.5 `omni_reference` mode takes the presenter image as `start_image` and the voiceover as `audio_references`, up to 30s.
   - The Monday sample below was made before this rule, with Kling 3.0 + Sync Lipsync 3.
   - **Seedance 2.5's own lip-sync is NOT good enough** (owner, 27 Nov: Thu and Sun proofs were visibly off). It treats the voice as a loose reference. Always lip-sync with **Sync Lipsync 3** to the exact voice file.
