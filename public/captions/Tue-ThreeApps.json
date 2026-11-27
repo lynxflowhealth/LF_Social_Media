@@ -1,0 +1,442 @@
+[
+ {
+  "text": " Your",
+  "startMs": 300,
+  "endMs": 689,
+  "timestampMs": 494,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " watch,",
+  "startMs": 689,
+  "endMs": 1189,
+  "timestampMs": 939,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 1189,
+  "endMs": 1578,
+  "timestampMs": 1383,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " cuff",
+  "startMs": 1578,
+  "endMs": 1966,
+  "timestampMs": 1772,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 1966,
+  "endMs": 2300,
+  "timestampMs": 2133,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 2300,
+  "endMs": 2689,
+  "timestampMs": 2494,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " scale",
+  "startMs": 2689,
+  "endMs": 3133,
+  "timestampMs": 2911,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " don't",
+  "startMs": 3133,
+  "endMs": 3577,
+  "timestampMs": 3355,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " talk",
+  "startMs": 3577,
+  "endMs": 3966,
+  "timestampMs": 3772,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 3966,
+  "endMs": 4244,
+  "timestampMs": 4105,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " each",
+  "startMs": 4244,
+  "endMs": 4633,
+  "timestampMs": 4438,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " other.",
+  "startMs": 4633,
+  "endMs": 5133,
+  "timestampMs": 4883,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " That's",
+  "startMs": 5433,
+  "endMs": 6273,
+  "timestampMs": 5853,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " three",
+  "startMs": 6273,
+  "endMs": 7021,
+  "timestampMs": 6647,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " apps,",
+  "startMs": 7021,
+  "endMs": 7768,
+  "timestampMs": 7394,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " three",
+  "startMs": 7768,
+  "endMs": 8515,
+  "timestampMs": 8141,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " logins",
+  "startMs": 8515,
+  "endMs": 9356,
+  "timestampMs": 8935,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 9356,
+  "endMs": 9916,
+  "timestampMs": 9636,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " zero",
+  "startMs": 9916,
+  "endMs": 10570,
+  "timestampMs": 10243,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " answers.",
+  "startMs": 10570,
+  "endMs": 11598,
+  "timestampMs": 11084,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 11898,
+  "endMs": 12359,
+  "timestampMs": 12128,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pulls",
+  "startMs": 12359,
+  "endMs": 12695,
+  "timestampMs": 12527,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " blood",
+  "startMs": 12695,
+  "endMs": 13030,
+  "timestampMs": 12862,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pressure,",
+  "startMs": 13030,
+  "endMs": 13534,
+  "timestampMs": 13282,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pulse,",
+  "startMs": 13534,
+  "endMs": 13911,
+  "timestampMs": 13723,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " steps",
+  "startMs": 13911,
+  "endMs": 14247,
+  "timestampMs": 14079,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 14247,
+  "endMs": 14499,
+  "timestampMs": 14373,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 14499,
+  "endMs": 14792,
+  "timestampMs": 14646,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " watch",
+  "startMs": 14792,
+  "endMs": 15128,
+  "timestampMs": 14960,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " into",
+  "startMs": 15128,
+  "endMs": 15422,
+  "timestampMs": 15275,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " one",
+  "startMs": 15422,
+  "endMs": 15673,
+  "timestampMs": 15548,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " place.",
+  "startMs": 15673,
+  "endMs": 16051,
+  "timestampMs": 15862,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " With",
+  "startMs": 16351,
+  "endMs": 16617,
+  "timestampMs": 16484,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " new",
+  "startMs": 16617,
+  "endMs": 16844,
+  "timestampMs": 16730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " device",
+  "startMs": 16844,
+  "endMs": 17186,
+  "timestampMs": 17015,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " integrations",
+  "startMs": 17186,
+  "endMs": 17754,
+  "timestampMs": 17470,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " being",
+  "startMs": 17754,
+  "endMs": 18058,
+  "timestampMs": 17906,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " added",
+  "startMs": 18058,
+  "endMs": 18361,
+  "timestampMs": 18210,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " all",
+  "startMs": 18361,
+  "endMs": 18589,
+  "timestampMs": 18475,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 18589,
+  "endMs": 18817,
+  "timestampMs": 18703,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " time.",
+  "startMs": 18817,
+  "endMs": 19120,
+  "timestampMs": 18968,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " One",
+  "startMs": 19420,
+  "endMs": 19845,
+  "timestampMs": 19632,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " timeline.",
+  "startMs": 19845,
+  "endMs": 20695,
+  "timestampMs": 20270,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " One",
+  "startMs": 20695,
+  "endMs": 21120,
+  "timestampMs": 20907,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " place",
+  "startMs": 21120,
+  "endMs": 21686,
+  "timestampMs": 21403,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 21686,
+  "endMs": 22040,
+  "timestampMs": 21863,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " look.",
+  "startMs": 22040,
+  "endMs": 22607,
+  "timestampMs": 22324,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Which",
+  "startMs": 22907,
+  "endMs": 23259,
+  "timestampMs": 23083,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " devices",
+  "startMs": 23259,
+  "endMs": 23699,
+  "timestampMs": 23479,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " do",
+  "startMs": 23699,
+  "endMs": 23919,
+  "timestampMs": 23809,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 23919,
+  "endMs": 24183,
+  "timestampMs": 24051,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " use?",
+  "startMs": 24183,
+  "endMs": 24491,
+  "timestampMs": 24337,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Tell",
+  "startMs": 24491,
+  "endMs": 24799,
+  "timestampMs": 24645,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " us",
+  "startMs": 24799,
+  "endMs": 25019,
+  "timestampMs": 24909,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " below.",
+  "startMs": 25019,
+  "endMs": 25415,
+  "timestampMs": 25217,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

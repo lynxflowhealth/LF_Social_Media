@@ -1,0 +1,378 @@
+[
+ {
+  "text": " Your",
+  "startMs": 300,
+  "endMs": 786,
+  "timestampMs": 543,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " 60-second",
+  "startMs": 786,
+  "endMs": 1620,
+  "timestampMs": 1203,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " weekend",
+  "startMs": 1620,
+  "endMs": 2315,
+  "timestampMs": 1967,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " health",
+  "startMs": 2315,
+  "endMs": 2940,
+  "timestampMs": 2627,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " check.",
+  "startMs": 2940,
+  "endMs": 3565,
+  "timestampMs": 3253,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " One:",
+  "startMs": 3865,
+  "endMs": 4193,
+  "timestampMs": 4029,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 4193,
+  "endMs": 4521,
+  "timestampMs": 4357,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " average",
+  "startMs": 4521,
+  "endMs": 4990,
+  "timestampMs": 4756,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " blood",
+  "startMs": 4990,
+  "endMs": 5365,
+  "timestampMs": 5177,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pressure",
+  "startMs": 5365,
+  "endMs": 5880,
+  "timestampMs": 5622,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " for",
+  "startMs": 5880,
+  "endMs": 6161,
+  "timestampMs": 6021,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 6161,
+  "endMs": 6442,
+  "timestampMs": 6302,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " week.",
+  "startMs": 6442,
+  "endMs": 6817,
+  "timestampMs": 6630,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Two:",
+  "startMs": 7117,
+  "endMs": 7477,
+  "timestampMs": 7297,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " is",
+  "startMs": 7477,
+  "endMs": 7734,
+  "timestampMs": 7606,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 7734,
+  "endMs": 8094,
+  "timestampMs": 7914,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " resting",
+  "startMs": 8094,
+  "endMs": 8608,
+  "timestampMs": 8351,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pulse",
+  "startMs": 8608,
+  "endMs": 9020,
+  "timestampMs": 8814,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " going",
+  "startMs": 9020,
+  "endMs": 9431,
+  "timestampMs": 9225,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " up",
+  "startMs": 9431,
+  "endMs": 9688,
+  "timestampMs": 9559,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " or",
+  "startMs": 9688,
+  "endMs": 9945,
+  "timestampMs": 9816,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " down?",
+  "startMs": 9945,
+  "endMs": 10356,
+  "timestampMs": 10151,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Three:",
+  "startMs": 10656,
+  "endMs": 11300,
+  "timestampMs": 10978,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 11300,
+  "endMs": 11801,
+  "timestampMs": 11551,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " total",
+  "startMs": 11801,
+  "endMs": 12373,
+  "timestampMs": 12087,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " steps",
+  "startMs": 12373,
+  "endMs": 12945,
+  "timestampMs": 12659,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " compared",
+  "startMs": 12945,
+  "endMs": 13732,
+  "timestampMs": 13339,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " with",
+  "startMs": 13732,
+  "endMs": 14233,
+  "timestampMs": 13983,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " last",
+  "startMs": 14233,
+  "endMs": 14734,
+  "timestampMs": 14483,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " week.",
+  "startMs": 14734,
+  "endMs": 15306,
+  "timestampMs": 15020,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Four:",
+  "startMs": 15606,
+  "endMs": 16324,
+  "timestampMs": 15965,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " any",
+  "startMs": 16324,
+  "endMs": 16863,
+  "timestampMs": 16594,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " missed",
+  "startMs": 16863,
+  "endMs": 17671,
+  "timestampMs": 17267,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " readings",
+  "startMs": 17671,
+  "endMs": 18659,
+  "timestampMs": 18165,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " or",
+  "startMs": 18659,
+  "endMs": 19108,
+  "timestampMs": 18884,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " doses.",
+  "startMs": 19108,
+  "endMs": 19916,
+  "timestampMs": 19512,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 20216,
+  "endMs": 20707,
+  "timestampMs": 20462,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " puts",
+  "startMs": 20707,
+  "endMs": 21019,
+  "timestampMs": 20863,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " all",
+  "startMs": 21019,
+  "endMs": 21287,
+  "timestampMs": 21153,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " four",
+  "startMs": 21287,
+  "endMs": 21599,
+  "timestampMs": 21443,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " on",
+  "startMs": 21599,
+  "endMs": 21822,
+  "timestampMs": 21710,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " one",
+  "startMs": 21822,
+  "endMs": 22089,
+  "timestampMs": 21956,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " screen.",
+  "startMs": 22089,
+  "endMs": 22535,
+  "timestampMs": 22312,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Save",
+  "startMs": 22535,
+  "endMs": 22848,
+  "timestampMs": 22692,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " this",
+  "startMs": 22848,
+  "endMs": 23160,
+  "timestampMs": 23004,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " for",
+  "startMs": 23160,
+  "endMs": 23427,
+  "timestampMs": 23294,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Sunday.",
+  "startMs": 23427,
+  "endMs": 23873,
+  "timestampMs": 23650,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

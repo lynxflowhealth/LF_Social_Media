@@ -1,0 +1,434 @@
+[
+ {
+  "text": " Walked",
+  "startMs": 300,
+  "endMs": 598,
+  "timestampMs": 449,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " more",
+  "startMs": 598,
+  "endMs": 830,
+  "timestampMs": 714,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " this",
+  "startMs": 830,
+  "endMs": 1062,
+  "timestampMs": 946,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " week?",
+  "startMs": 1062,
+  "endMs": 1327,
+  "timestampMs": 1195,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Look",
+  "startMs": 1327,
+  "endMs": 1559,
+  "timestampMs": 1443,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " at",
+  "startMs": 1559,
+  "endMs": 1725,
+  "timestampMs": 1642,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " what",
+  "startMs": 1725,
+  "endMs": 1957,
+  "timestampMs": 1841,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 1957,
+  "endMs": 2188,
+  "timestampMs": 2073,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " resting",
+  "startMs": 2188,
+  "endMs": 2520,
+  "timestampMs": 2354,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pulse",
+  "startMs": 2520,
+  "endMs": 2785,
+  "timestampMs": 2652,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " did.",
+  "startMs": 2785,
+  "endMs": 3017,
+  "timestampMs": 2901,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " On",
+  "startMs": 3317,
+  "endMs": 3611,
+  "timestampMs": 3464,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " their",
+  "startMs": 3611,
+  "endMs": 4082,
+  "timestampMs": 3847,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " own,",
+  "startMs": 4082,
+  "endMs": 4494,
+  "timestampMs": 4288,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " step",
+  "startMs": 4494,
+  "endMs": 4906,
+  "timestampMs": 4700,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " counts",
+  "startMs": 4906,
+  "endMs": 5436,
+  "timestampMs": 5171,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " are",
+  "startMs": 5436,
+  "endMs": 5790,
+  "timestampMs": 5613,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " just",
+  "startMs": 5790,
+  "endMs": 6202,
+  "timestampMs": 5996,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 6202,
+  "endMs": 6437,
+  "timestampMs": 6320,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " number.",
+  "startMs": 6437,
+  "endMs": 7026,
+  "timestampMs": 6732,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " But",
+  "startMs": 7326,
+  "endMs": 7548,
+  "timestampMs": 7437,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " put",
+  "startMs": 7548,
+  "endMs": 7771,
+  "timestampMs": 7660,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " them",
+  "startMs": 7771,
+  "endMs": 8030,
+  "timestampMs": 7901,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " next",
+  "startMs": 8030,
+  "endMs": 8290,
+  "timestampMs": 8160,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 8290,
+  "endMs": 8475,
+  "timestampMs": 8382,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 8475,
+  "endMs": 8734,
+  "timestampMs": 8605,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " resting",
+  "startMs": 8734,
+  "endMs": 9105,
+  "timestampMs": 8920,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pulse,",
+  "startMs": 9105,
+  "endMs": 9438,
+  "timestampMs": 9272,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 9438,
+  "endMs": 9661,
+  "timestampMs": 9550,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 9661,
+  "endMs": 9809,
+  "timestampMs": 9735,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " story",
+  "startMs": 9809,
+  "endMs": 10105,
+  "timestampMs": 9957,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " appears.",
+  "startMs": 10105,
+  "endMs": 10513,
+  "timestampMs": 10309,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " This",
+  "startMs": 10813,
+  "endMs": 11069,
+  "timestampMs": 10941,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " is",
+  "startMs": 11069,
+  "endMs": 11252,
+  "timestampMs": 11160,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " an",
+  "startMs": 11252,
+  "endMs": 11435,
+  "timestampMs": 11343,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " illustrative",
+  "startMs": 11435,
+  "endMs": 11983,
+  "timestampMs": 11709,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " example.",
+  "startMs": 11983,
+  "endMs": 12386,
+  "timestampMs": 12184,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Your",
+  "startMs": 12386,
+  "endMs": 12642,
+  "timestampMs": 12514,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " own",
+  "startMs": 12642,
+  "endMs": 12861,
+  "timestampMs": 12751,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " data",
+  "startMs": 12861,
+  "endMs": 13117,
+  "timestampMs": 12989,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " will",
+  "startMs": 13117,
+  "endMs": 13373,
+  "timestampMs": 13245,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " look",
+  "startMs": 13373,
+  "endMs": 13629,
+  "timestampMs": 13501,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " different.",
+  "startMs": 13629,
+  "endMs": 14104,
+  "timestampMs": 13867,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 14404,
+  "endMs": 14883,
+  "timestampMs": 14644,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " shows",
+  "startMs": 14883,
+  "endMs": 15232,
+  "timestampMs": 15058,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 15232,
+  "endMs": 15493,
+  "timestampMs": 15362,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " relationship",
+  "startMs": 15493,
+  "endMs": 16146,
+  "timestampMs": 15819,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " behind",
+  "startMs": 16146,
+  "endMs": 16538,
+  "timestampMs": 16342,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 16538,
+  "endMs": 16799,
+  "timestampMs": 16668,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " numbers.",
+  "startMs": 16799,
+  "endMs": 17278,
+  "timestampMs": 17039,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Small",
+  "startMs": 17578,
+  "endMs": 17953,
+  "timestampMs": 17766,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " habits.",
+  "startMs": 17953,
+  "endMs": 18422,
+  "timestampMs": 18187,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Visible",
+  "startMs": 18422,
+  "endMs": 18891,
+  "timestampMs": 18656,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " results.",
+  "startMs": 18891,
+  "endMs": 19407,
+  "timestampMs": 19149,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
