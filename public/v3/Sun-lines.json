@@ -1,34 +1,34 @@
 {
- "duration": 21.080816,
+ "duration": 15.647347,
  "lines": [
   {
    "t0": 0.0,
-   "t1": 1.827,
+   "t1": 1.409,
    "text": "Why are we building LynxFlow?"
   },
   {
-   "t0": 2.707,
-   "t1": 5.352,
+   "t0": 2.105,
+   "t1": 4.279,
    "text": "Your health data lives in too many apps."
   },
   {
-   "t0": 5.944,
-   "t1": 8.779,
+   "t0": 4.598,
+   "t1": 6.868,
    "text": "And none of them say what the numbers mean together."
   },
   {
-   "t0": 9.587,
-   "t1": 13.793,
+   "t0": 7.536,
+   "t1": 10.498,
    "text": "We want self-care to feel clear, not confusing."
   },
   {
-   "t0": 14.692,
-   "t1": 17.406,
+   "t0": 11.209,
+   "t1": 13.115,
    "text": "LynxFlow Personal is launching soon."
   },
   {
-   "t0": 17.951,
-   "t1": 20.834,
+   "t0": 13.663,
+   "t1": 15.647,
    "text": "Follow along and be first to try it."
   }
  ]

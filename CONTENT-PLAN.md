@@ -39,10 +39,10 @@ The week is split by cost:
 | Mon | Lip-synced presenter | Roxie (F) | none (made before music was added) | ~85 credits |
 | Tue | Motion graphics | Brooks (M) | light modern pop, 108 BPM | ~4 credits |
 | Wed | Motion graphics | Skye (F) | warm acoustic, 100 BPM | ~4 credits |
-| Thu | Lip-synced presenter (Seedance 2.5) | Julian (M) | gentle piano + strings, 84 BPM | ~55 credits (480p proof) + 720p final |
+| Thu | Lip-synced presenter (Seedance 2.5 + Sync Lipsync 3) | Julian (M) | gentle piano + strings, 84 BPM | ~112 credits |
 | Fri | Motion graphics | Marcus (M) | lo-fi electric piano, 104 BPM | ~4 credits |
 | Sat | Motion graphics | Chloe (F) | bright marimba + claps, 112 BPM | ~4 credits |
-| Sun | Lip-synced presenter (Seedance 2.5) | Sienna (F) | reflective piano, 90 BPM | ~70 credits (480p proof) + 720p final |
+| Sun | Lip-synced presenter (Seedance 2.5 + Sync Lipsync 3) | Remy (F; Sienna sounded too old for the presenter) | reflective piano, 90 BPM | ~140 credits incl. the discarded first proof |
 
 - **Length: target ~20 seconds per short (hard max 25s).** The approved Monday sample ran 27s, which is too long.
 - **Voiceover:** one continuous ElevenLabs take per video, not stitched per-line clips. **Delivery must be faster and punchier than the Monday sample** (feedback 27 Nov). To get there:
@@ -59,11 +59,16 @@ The week is split by cost:
 - **Loudness:** every final is normalized to -14 LUFS with peaks under -1.5 dBFS (`scripts/normalize.py`).
 - **Free audio checks (required before a video goes to Zernio):** `scripts/audio_check.py` measures length, loudness, peaks, speech pace, voice-over-music level while speaking (>= 15 dB), music energy in the speech band, scene changes on the beat and a clean music ending. Hard failures block the upload. Paid analysis tools (Higgsfield Virality Predictor / video analysis) are not used for now.
 - **Owner's music rating:** when approving a draft, the owner rates the music 1–5 with a short note. The review skill logs it next to the measurements.
-- **Video models (from now on):** use **MAGI-2** or **Seedance 2.5** at **720p**; do not use Kling.
+- **Video models (from now on):** use **MAGI-2** or **Seedance 2.5**; do not use Kling.
+  - **Resolution: 480p for everything, including posted videos (owner, 27 Nov).** No 720p renders.
+  - **Presenter voice must match the character's apparent age and gender.**
   - Proofs: run them on **Seedance 2.5 at 480p** (its `draft` option renders a 480p draft that can be finalized at 720p within 7 days, so an approved proof doesn't need re-rolling).
   - Seedance 2.5 `omni_reference` mode takes the presenter image as `start_image` and the voiceover as `audio_references`, up to 30s.
   - The Monday sample below was made before this rule, with Kling 3.0 + Sync Lipsync 3.
-  - Seedance 2.5 lip-syncs to the voiceover on its own, so no separate lip-sync step is needed (about 3 credits per second at 480p).
+  - **Seedance 2.5's own lip-sync is NOT good enough** (owner, 27 Nov: Thu and Sun proofs were visibly off). It treats the voice as a loose reference. Always lip-sync with **Sync Lipsync 3** to the exact voice file.
+  - **Cost comparison (27 Nov, per 10s clip):** MAGI-2 1080p **25 credits** (5s: 12.5; same with native audio) · Seedance 2.5 480p 30 · 720p 70 · 1080p 160. Sync Lipsync 3 costs ~3.6 credits per second of input video at any resolution.
+  - **Next week: use MAGI-2 for presenter movement clips** (cheaper than Seedance 480p and full HD). Decide with the owner whether to post at 1080p, since cost no longer forces 480p.
+  - Previous cheapest presenter recipe: Seedance 2.5 480p, ~10s movement clip with no audio reference (~30 credits) → Sync Lipsync 3 to the voice (priced on the input video's length, ~3.6 credits/s, so keep the base clip short and let it loop).
   - Seedance needs the voiceover as a Higgsfield job or upload. This cloud environment can't reach Higgsfield's upload host, so presenter days use the untightened voice take directly.
 - **Motion graphics:** `src/DailyShort.tsx`.
 

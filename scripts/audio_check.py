@@ -85,8 +85,11 @@ if "music" in tl:
     offs = [min(abs(beats - s["t0"])) for s in tl["scenes"]] if len(beats) else []
     on_beat = sum(o <= 0.06 for o in offs)
     check("Scene changes on the beat", on_beat == len(offs), f"{on_beat}/{len(offs)} within 60 ms", "all", hard=False)
-    tail = rms_db(m_mixed[-int(0.3 * SR):]) - rms_db(m_mixed[int(0.5 * SR):-int(1.0 * SR)])
-    check("Music ending", tail <= -12, f"last 0.3s {tail:.1f} dB vs body", "fades out cleanly (<= -12 dB)")
+    # Compare the final 0.15s with the music's loudest second (not the ducked body, which is already quiet).
+    win = SR
+    loudest = max(rms_db(m_mixed[i:i + win]) for i in range(0, max(1, len(m_mixed) - win), SR // 10))
+    tail = rms_db(m_mixed[-int(0.15 * SR):]) - loudest
+    check("Music ending", tail <= -12, f"last 0.15s {tail:.1f} dB vs loudest", "fades out cleanly (<= -12 dB)")
     check("Music tempo", True, f"{tl['music']['tempo']} BPM", "matches mood", hard=False)
 
 fail = False

@@ -28,8 +28,8 @@ export const RemotionRoot: React.FC = () => {
     </Folder>
     <Folder name="Presenter-v2">
       <Composition id="Mon-Presenter" component={PresenterShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Mon-OneReading", video: "v2/mon-presenter-lipsync.mp4", audio: "v2/mon-roxie.mp3", captions: "v2/mon-captions.json" }} calculateMetadata={presenterMetadata} />
-      <Composition id="Thu-Presenter" component={PresenterShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Thu-Caregiver", video: "v3/thu-presenter-draft.mp4", audio: "v3/Thu-voice.mp3", captions: "v3/Thu-captions.json" }} calculateMetadata={presenterMetadata} />
-      <Composition id="Sun-Presenter" component={PresenterShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Sun-WhyWeBuild", video: "v3/sun-presenter-draft.mp4", audio: "v3/Sun-voice.mp3", captions: "v3/Sun-captions.json" }} calculateMetadata={presenterMetadata} />
+      <Composition id="Thu-Presenter" component={PresenterShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Thu-Caregiver", video: "v3/thu-presenter-lipsync.mp4", audio: "v3/Thu-voice.mp3", captions: "v3/Thu-captions.json" }} calculateMetadata={presenterMetadata} />
+      <Composition id="Sun-Presenter" component={PresenterShort} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ scriptId: "Sun-WhyWeBuild", video: "v3/sun-presenter-lipsync.mp4", audio: "v3/Sun-voice.mp3", captions: "v3/Sun-captions.json" }} calculateMetadata={presenterMetadata} />
     </Folder>
     </>
   );
