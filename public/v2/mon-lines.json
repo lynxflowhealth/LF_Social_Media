@@ -1,0 +1,35 @@
+{
+ "duration": 25.80898,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 2.903,
+   "text": "One blood pressure reading tells you almost nothing."
+  },
+  {
+   "t0": 3.752,
+   "t1": 8.968,
+   "text": "Coffee, stress, a rushed morning\u2026 they all move the number."
+  },
+  {
+   "t0": 9.848,
+   "t1": 13.092,
+   "text": "So a single high reading can scare you for no reason."
+  },
+  {
+   "t0": 13.383,
+   "t1": 16.818,
+   "text": "What matters is the pattern, over days and weeks."
+  },
+  {
+   "t0": 17.762,
+   "t1": 22.382,
+   "text": "LynxFlow lines up every reading, so you see the trend, not the noise."
+  },
+  {
+   "t0": 23.16,
+   "t1": 25.809,
+   "text": "Share the trend with your doctor, not the scare."
+  }
+ ]
+}

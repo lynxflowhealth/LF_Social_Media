@@ -1,0 +1,482 @@
+[
+ {
+  "text": " Missed",
+  "startMs": 300,
+  "endMs": 643,
+  "timestampMs": 472,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " doses",
+  "startMs": 643,
+  "endMs": 949,
+  "timestampMs": 796,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " usually",
+  "startMs": 949,
+  "endMs": 1330,
+  "timestampMs": 1139,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " happen",
+  "startMs": 1330,
+  "endMs": 1673,
+  "timestampMs": 1502,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " at",
+  "startMs": 1673,
+  "endMs": 1864,
+  "timestampMs": 1769,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 1864,
+  "endMs": 2093,
+  "timestampMs": 1979,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " same",
+  "startMs": 2093,
+  "endMs": 2360,
+  "timestampMs": 2227,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " time",
+  "startMs": 2360,
+  "endMs": 2627,
+  "timestampMs": 2494,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " every",
+  "startMs": 2627,
+  "endMs": 2933,
+  "timestampMs": 2780,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " day.",
+  "startMs": 2933,
+  "endMs": 3200,
+  "timestampMs": 3066,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " For",
+  "startMs": 3500,
+  "endMs": 3737,
+  "timestampMs": 3618,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 3737,
+  "endMs": 3895,
+  "timestampMs": 3816,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lot",
+  "startMs": 3895,
+  "endMs": 4132,
+  "timestampMs": 4013,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " of",
+  "startMs": 4132,
+  "endMs": 4329,
+  "timestampMs": 4231,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " people,",
+  "startMs": 4329,
+  "endMs": 4725,
+  "timestampMs": 4527,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " it's",
+  "startMs": 4725,
+  "endMs": 5001,
+  "timestampMs": 4863,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 5001,
+  "endMs": 5238,
+  "timestampMs": 5120,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " evening,",
+  "startMs": 5238,
+  "endMs": 5673,
+  "timestampMs": 5456,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " not",
+  "startMs": 5673,
+  "endMs": 5910,
+  "timestampMs": 5792,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 5910,
+  "endMs": 6147,
+  "timestampMs": 6029,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " morning.",
+  "startMs": 6147,
+  "endMs": 6582,
+  "timestampMs": 6365,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " When",
+  "startMs": 6882,
+  "endMs": 7110,
+  "timestampMs": 6996,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 7110,
+  "endMs": 7305,
+  "timestampMs": 7208,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " can",
+  "startMs": 7305,
+  "endMs": 7501,
+  "timestampMs": 7403,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " see",
+  "startMs": 7501,
+  "endMs": 7696,
+  "timestampMs": 7599,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 7696,
+  "endMs": 7892,
+  "timestampMs": 7794,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pattern,",
+  "startMs": 7892,
+  "endMs": 8250,
+  "timestampMs": 8071,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 8250,
+  "endMs": 8445,
+  "timestampMs": 8348,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " can",
+  "startMs": 8445,
+  "endMs": 8641,
+  "timestampMs": 8543,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " fix",
+  "startMs": 8641,
+  "endMs": 8836,
+  "timestampMs": 8738,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 8836,
+  "endMs": 9032,
+  "timestampMs": 8934,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " routine.",
+  "startMs": 9032,
+  "endMs": 9390,
+  "timestampMs": 9211,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 9690,
+  "endMs": 10162,
+  "timestampMs": 9926,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " spots",
+  "startMs": 10162,
+  "endMs": 10506,
+  "timestampMs": 10334,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " it",
+  "startMs": 10506,
+  "endMs": 10720,
+  "timestampMs": 10613,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 10720,
+  "endMs": 10978,
+  "timestampMs": 10849,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " suggests",
+  "startMs": 10978,
+  "endMs": 11450,
+  "timestampMs": 11214,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 11450,
+  "endMs": 11622,
+  "timestampMs": 11536,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " better",
+  "startMs": 11622,
+  "endMs": 12009,
+  "timestampMs": 11815,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reminder",
+  "startMs": 12009,
+  "endMs": 12481,
+  "timestampMs": 12245,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " time.",
+  "startMs": 12481,
+  "endMs": 12824,
+  "timestampMs": 12653,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Always",
+  "startMs": 13124,
+  "endMs": 13478,
+  "timestampMs": 13301,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " talk",
+  "startMs": 13478,
+  "endMs": 13754,
+  "timestampMs": 13616,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 13754,
+  "endMs": 13950,
+  "timestampMs": 13852,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 13950,
+  "endMs": 14226,
+  "timestampMs": 14088,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " doctor",
+  "startMs": 14226,
+  "endMs": 14580,
+  "timestampMs": 14403,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " before",
+  "startMs": 14580,
+  "endMs": 14934,
+  "timestampMs": 14757,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " changing",
+  "startMs": 14934,
+  "endMs": 15366,
+  "timestampMs": 15150,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " when",
+  "startMs": 15366,
+  "endMs": 15641,
+  "timestampMs": 15504,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 15641,
+  "endMs": 15877,
+  "timestampMs": 15759,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " take",
+  "startMs": 15877,
+  "endMs": 16153,
+  "timestampMs": 16015,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " medication.",
+  "startMs": 16153,
+  "endMs": 16703,
+  "timestampMs": 16428,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Morning",
+  "startMs": 17003,
+  "endMs": 17299,
+  "timestampMs": 17151,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " or",
+  "startMs": 17299,
+  "endMs": 17446,
+  "timestampMs": 17373,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " evening,",
+  "startMs": 17446,
+  "endMs": 17772,
+  "timestampMs": 17609,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " which",
+  "startMs": 17772,
+  "endMs": 18008,
+  "timestampMs": 17890,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " one",
+  "startMs": 18008,
+  "endMs": 18185,
+  "timestampMs": 18097,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " do",
+  "startMs": 18185,
+  "endMs": 18333,
+  "timestampMs": 18259,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 18333,
+  "endMs": 18510,
+  "timestampMs": 18422,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " forget?",
+  "startMs": 18510,
+  "endMs": 18806,
+  "timestampMs": 18658,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

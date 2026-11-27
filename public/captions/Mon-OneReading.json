@@ -1,0 +1,482 @@
+[
+ {
+  "text": " One",
+  "startMs": 300,
+  "endMs": 563,
+  "timestampMs": 432,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " blood",
+  "startMs": 563,
+  "endMs": 915,
+  "timestampMs": 739,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pressure",
+  "startMs": 915,
+  "endMs": 1398,
+  "timestampMs": 1156,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reading",
+  "startMs": 1398,
+  "endMs": 1837,
+  "timestampMs": 1617,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " tells",
+  "startMs": 1837,
+  "endMs": 2188,
+  "timestampMs": 2013,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 2188,
+  "endMs": 2452,
+  "timestampMs": 2320,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " almost",
+  "startMs": 2452,
+  "endMs": 2847,
+  "timestampMs": 2650,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nothing.",
+  "startMs": 2847,
+  "endMs": 3330,
+  "timestampMs": 3089,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Coffee,",
+  "startMs": 3630,
+  "endMs": 4303,
+  "timestampMs": 3967,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " stress,",
+  "startMs": 4303,
+  "endMs": 4976,
+  "timestampMs": 4639,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 4976,
+  "endMs": 5245,
+  "timestampMs": 5110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " rushed",
+  "startMs": 5245,
+  "endMs": 5850,
+  "timestampMs": 5547,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " morning.",
+  "startMs": 5850,
+  "endMs": 6590,
+  "timestampMs": 6220,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " They",
+  "startMs": 6590,
+  "endMs": 7061,
+  "timestampMs": 6825,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " all",
+  "startMs": 7061,
+  "endMs": 7464,
+  "timestampMs": 7263,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " move",
+  "startMs": 7464,
+  "endMs": 7935,
+  "timestampMs": 7700,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 7935,
+  "endMs": 8339,
+  "timestampMs": 8137,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " number.",
+  "startMs": 8339,
+  "endMs": 9011,
+  "timestampMs": 8675,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 9311,
+  "endMs": 9483,
+  "timestampMs": 9397,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 9483,
+  "endMs": 9621,
+  "timestampMs": 9552,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " single",
+  "startMs": 9621,
+  "endMs": 9930,
+  "timestampMs": 9775,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " high",
+  "startMs": 9930,
+  "endMs": 10171,
+  "timestampMs": 10050,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reading",
+  "startMs": 10171,
+  "endMs": 10514,
+  "timestampMs": 10343,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " can",
+  "startMs": 10514,
+  "endMs": 10721,
+  "timestampMs": 10618,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " scare",
+  "startMs": 10721,
+  "endMs": 10996,
+  "timestampMs": 10858,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 10996,
+  "endMs": 11202,
+  "timestampMs": 11099,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " for",
+  "startMs": 11202,
+  "endMs": 11408,
+  "timestampMs": 11305,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " no",
+  "startMs": 11408,
+  "endMs": 11580,
+  "timestampMs": 11494,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reason.",
+  "startMs": 11580,
+  "endMs": 11924,
+  "timestampMs": 11752,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " What",
+  "startMs": 12224,
+  "endMs": 12499,
+  "timestampMs": 12361,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " matters",
+  "startMs": 12499,
+  "endMs": 12893,
+  "timestampMs": 12696,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " is",
+  "startMs": 12893,
+  "endMs": 13090,
+  "timestampMs": 12992,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 13090,
+  "endMs": 13326,
+  "timestampMs": 13208,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " pattern",
+  "startMs": 13326,
+  "endMs": 13720,
+  "timestampMs": 13523,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " over",
+  "startMs": 13720,
+  "endMs": 13996,
+  "timestampMs": 13858,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " days",
+  "startMs": 13996,
+  "endMs": 14271,
+  "timestampMs": 14134,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 14271,
+  "endMs": 14508,
+  "timestampMs": 14389,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " weeks.",
+  "startMs": 14508,
+  "endMs": 14862,
+  "timestampMs": 14685,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 15162,
+  "endMs": 15622,
+  "timestampMs": 15392,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lines",
+  "startMs": 15622,
+  "endMs": 15956,
+  "timestampMs": 15789,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " up",
+  "startMs": 15956,
+  "endMs": 16165,
+  "timestampMs": 16061,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " every",
+  "startMs": 16165,
+  "endMs": 16500,
+  "timestampMs": 16332,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reading",
+  "startMs": 16500,
+  "endMs": 16917,
+  "timestampMs": 16708,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " so",
+  "startMs": 16917,
+  "endMs": 17126,
+  "timestampMs": 17022,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 17126,
+  "endMs": 17377,
+  "timestampMs": 17252,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " see",
+  "startMs": 17377,
+  "endMs": 17628,
+  "timestampMs": 17503,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 17628,
+  "endMs": 17879,
+  "timestampMs": 17753,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trend,",
+  "startMs": 17879,
+  "endMs": 18255,
+  "timestampMs": 18067,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " not",
+  "startMs": 18255,
+  "endMs": 18506,
+  "timestampMs": 18380,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 18506,
+  "endMs": 18756,
+  "timestampMs": 18631,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " noise.",
+  "startMs": 18756,
+  "endMs": 19133,
+  "timestampMs": 18945,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Share",
+  "startMs": 19433,
+  "endMs": 19760,
+  "timestampMs": 19596,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 19760,
+  "endMs": 20006,
+  "timestampMs": 19883,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " trend",
+  "startMs": 20006,
+  "endMs": 20333,
+  "timestampMs": 20170,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " with",
+  "startMs": 20333,
+  "endMs": 20620,
+  "timestampMs": 20477,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " your",
+  "startMs": 20620,
+  "endMs": 20906,
+  "timestampMs": 20763,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " doctor,",
+  "startMs": 20906,
+  "endMs": 21316,
+  "timestampMs": 21111,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " not",
+  "startMs": 21316,
+  "endMs": 21561,
+  "timestampMs": 21439,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 21561,
+  "endMs": 21807,
+  "timestampMs": 21684,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " scare.",
+  "startMs": 21807,
+  "endMs": 22176,
+  "timestampMs": 21991,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

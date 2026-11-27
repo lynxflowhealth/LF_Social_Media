@@ -11,3 +11,7 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+
+// Use the Chromium already installed in this environment instead of downloading one.
+Config.setBrowserExecutable("/opt/pw-browsers/chromium");
+Config.setChromeMode("chrome-for-testing");

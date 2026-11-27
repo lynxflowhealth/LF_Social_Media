@@ -1,54 +1,36 @@
-# Remotion video
+# LynxFlow Health — Social Media Shorts
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Weekly short-form videos for LynxFlow Health (Instagram @lynxflowrtm, YouTube @lynxflowhealth), built with [Remotion](https://www.remotion.dev/), voiced with ElevenLabs via Higgsfield, and posted through Zernio.
 
-Welcome to your Remotion project!
+Start with **[CONTENT-PLAN.md](CONTENT-PLAN.md)** (strategy, brand, weekly workflow, production rules) and **[CLAUDE.md](CLAUDE.md)** (standing rules, including: nothing is posted without the owner's approval).
+
+## Layout
+
+| Path | What |
+|---|---|
+| `src/scripts.ts` | The week's scripts: hooks, narration lines, on-screen visuals, CTAs, post captions |
+| `src/DailyShort.tsx` | Motion-graphics video layout |
+| `src/PresenterShort.tsx` | Lip-synced presenter video layout |
+| `src/Visuals.tsx`, `src/Captions.tsx`, `src/brand.ts` | Charts/cards, word-highlighted captions, brand tokens + logo |
+| `public/brand/` | LynxFlow Health logo |
+| `public/captions/`, `public/v2/` | Caption timings, voiceover and presenter assets (large `.mp4`s live in Higgsfield, not git) |
+| `scripts/align.py` | Aligns captions to a single-take voiceover using its pauses |
+| `scripts/build-timeline.mjs` | v1: timed per-line voiceover clips (superseded by single takes) |
+| `content/performance-log.md` | Weekly performance log written by the review skill |
+| `.claude/skills/lynxflow-content-review/` | Self-improvement skill: pulls Zernio analytics, finds what works, updates the plan |
 
 ## Commands
 
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+```bash
+npm ci
 ```
 
-**Start Preview**
-
-```console
-npm run dev
+```bash
+npx remotion studio
 ```
 
-**Render video**
-
-```console
-npx remotion render
+```bash
+npx remotion render Mon-Presenter out/Mon-OneReading-presenter.mp4
 ```
 
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+In a cloud session without Remotion's browser download, `remotion.config.ts` points at the pre-installed Chromium.
