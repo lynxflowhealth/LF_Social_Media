@@ -26,6 +26,8 @@ Owner is setting up an **OpenAI image generator** (free for them) to replace Hig
 | Fri (Opuscar) | YouTube | 6b09bf4ba9498f4d497e84e8 | 2026-12-04 13:00 UTC |
 | Tue (Opuscar) | Instagram / YouTube | 6b09c725ac132e16a42d5a87 / 6b09c73022cbd75b9c7a4094 | **scheduled** 2026-12-01 13:00 UTC (approved) |
 | Mon (Remotion presenter) | Instagram / YouTube | 6b0913b092da30de90f1c049 / 6b0913b280794fac869fd77c | **scheduled** 2026-11-30 12:59 UTC (earlier session) |
+| Thu (Remotion presenter, caregiver; made on branch `week-1-videos`) | Instagram / YouTube | 6b0a017a7522153c86b39f79 / 6b0a017cf198fe1c53e5ba35 | **scheduled** 2026-12-03 13:00 UTC (8 AM ET), approved by owner |
+| Sun (Remotion presenter, why we build; branch `week-1-videos`) | Instagram / YouTube | 6b0a01815b40f5e5e093a866 / 6b0a0183a57b97ff8ff3d934 | **scheduled** 2026-12-06 21:00 UTC (4 PM ET), approved by owner |
 
 All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; only the scheduled Monday Remotion video remains. How drafts were made: `media_get_media_presigned_url` → `curl -X PUT` the MP4 → `posts_create` (`is_draft: true`, `account_id`, `media_urls`, YouTube needs `title`) → `posts_update` with `scheduled_for` (stays a draft; checked with `posts_get`). Accounts: Instagram `6b090410d409b2f3084d0203`, YouTube `6b09049463763cb6540cab03`.
 
