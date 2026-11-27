@@ -6,6 +6,8 @@ import { FONT, LOGO_WORDMARK, MUTED } from "./brand";
 import { Captions } from "./Captions";
 import { VisualView } from "./Visuals";
 import presenterTimeline from "./presenter-timeline.json";
+import { MusicBed } from "./MusicBed";
+import type { SpeechWindow } from "./MusicBed";
 
 // v2 layout: a lip-synced presenter fills the frame; data cards, hook and
 // captions sit in the lower half so her face stays clear.
@@ -20,7 +22,13 @@ export type PresenterShortProps = {
   readonly captions: string; // aligned Caption JSON in public/
 };
 
-type PTimeline = { duration: number; hookEnd: number; scenes: { t0: number; t1: number }[] };
+type PTimeline = {
+  duration: number;
+  hookEnd: number;
+  scenes: { t0: number; t1: number }[];
+  speech?: SpeechWindow[];
+  music?: { file: string; tempo: number; beats: number[] };
+};
 export const getPresenterTimeline = (id: string) => (presenterTimeline as Record<string, PTimeline>)[id];
 
 const Header: React.FC<{ s: DayScript }> = () => (
@@ -144,6 +152,7 @@ export const PresenterShort: React.FC<PresenterShortProps> = ({ scriptId, video,
       <Header s={s} />
       <Captions file={captions} accent={s.accent} />
       <Audio src={staticFile(audio)} name="Voiceover" />
+      {tl.music && tl.speech ? <MusicBed file={tl.music.file} speech={tl.speech} duration={tl.duration} /> : null}
     </AbsoluteFill>
   );
 };

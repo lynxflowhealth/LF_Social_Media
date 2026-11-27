@@ -1,0 +1,354 @@
+[
+ {
+  "text": " Why",
+  "startMs": 0,
+  "endMs": 282,
+  "timestampMs": 141,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " are",
+  "startMs": 282,
+  "endMs": 564,
+  "timestampMs": 423,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " we",
+  "startMs": 564,
+  "endMs": 846,
+  "timestampMs": 705,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " building",
+  "startMs": 846,
+  "endMs": 1336,
+  "timestampMs": 1091,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " LynxFlow?",
+  "startMs": 1336,
+  "endMs": 1827,
+  "timestampMs": 1582,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Your",
+  "startMs": 2707,
+  "endMs": 2965,
+  "timestampMs": 2836,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " health",
+  "startMs": 2965,
+  "endMs": 3224,
+  "timestampMs": 3095,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " data",
+  "startMs": 3224,
+  "endMs": 3674,
+  "timestampMs": 3449,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lives",
+  "startMs": 3674,
+  "endMs": 4125,
+  "timestampMs": 3900,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " in",
+  "startMs": 4125,
+  "endMs": 4384,
+  "timestampMs": 4254,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " too",
+  "startMs": 4384,
+  "endMs": 4642,
+  "timestampMs": 4513,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " many",
+  "startMs": 4642,
+  "endMs": 5093,
+  "timestampMs": 4868,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " apps.",
+  "startMs": 5093,
+  "endMs": 5352,
+  "timestampMs": 5222,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 5944,
+  "endMs": 6176,
+  "timestampMs": 6060,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " none",
+  "startMs": 6176,
+  "endMs": 6408,
+  "timestampMs": 6292,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " of",
+  "startMs": 6408,
+  "endMs": 6640,
+  "timestampMs": 6524,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " them",
+  "startMs": 6640,
+  "endMs": 6872,
+  "timestampMs": 6756,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " say",
+  "startMs": 6872,
+  "endMs": 7104,
+  "timestampMs": 6988,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " what",
+  "startMs": 7104,
+  "endMs": 7335,
+  "timestampMs": 7220,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " the",
+  "startMs": 7335,
+  "endMs": 7567,
+  "timestampMs": 7451,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " numbers",
+  "startMs": 7567,
+  "endMs": 7971,
+  "timestampMs": 7769,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mean",
+  "startMs": 7971,
+  "endMs": 8203,
+  "timestampMs": 8087,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " together.",
+  "startMs": 8203,
+  "endMs": 8779,
+  "timestampMs": 8491,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " We",
+  "startMs": 9587,
+  "endMs": 9975,
+  "timestampMs": 9781,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " want",
+  "startMs": 9975,
+  "endMs": 10363,
+  "timestampMs": 10169,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " self-care",
+  "startMs": 10363,
+  "endMs": 11039,
+  "timestampMs": 10701,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 11039,
+  "endMs": 11427,
+  "timestampMs": 11233,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " feel",
+  "startMs": 11427,
+  "endMs": 11815,
+  "timestampMs": 11621,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " clear,",
+  "startMs": 11815,
+  "endMs": 12203,
+  "timestampMs": 12009,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " not",
+  "startMs": 12655,
+  "endMs": 12982,
+  "timestampMs": 12818,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " confusing.",
+  "startMs": 12982,
+  "endMs": 13793,
+  "timestampMs": 13387,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " LynxFlow",
+  "startMs": 14692,
+  "endMs": 15285,
+  "timestampMs": 14989,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " Personal",
+  "startMs": 15285,
+  "endMs": 16131,
+  "timestampMs": 15708,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " is",
+  "startMs": 16131,
+  "endMs": 16472,
+  "timestampMs": 16301,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " launching",
+  "startMs": 16472,
+  "endMs": 17065,
+  "timestampMs": 16769,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " soon.",
+  "startMs": 17065,
+  "endMs": 17406,
+  "timestampMs": 17236,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Follow",
+  "startMs": 17951,
+  "endMs": 18480,
+  "timestampMs": 18215,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " along",
+  "startMs": 18480,
+  "endMs": 19009,
+  "timestampMs": 18745,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " and",
+  "startMs": 19009,
+  "endMs": 19314,
+  "timestampMs": 19162,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " be",
+  "startMs": 19314,
+  "endMs": 19618,
+  "timestampMs": 19466,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " first",
+  "startMs": 19618,
+  "endMs": 19922,
+  "timestampMs": 19770,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 19922,
+  "endMs": 20226,
+  "timestampMs": 20074,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " try",
+  "startMs": 20226,
+  "endMs": 20530,
+  "timestampMs": 20378,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " it.",
+  "startMs": 20530,
+  "endMs": 20834,
+  "timestampMs": 20682,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

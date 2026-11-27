@@ -36,33 +36,48 @@ for li, text in enumerate(lines):
         if chunk:
             phrases.append((li, chunk.split()))
 
+def syl(w):
+    w = re.sub(r"[^a-z]", "", w.lower())
+    if not w:
+        return 1  # numbers etc.
+    n = len(re.findall(r"[aeiouy]+", w))
+    if w.endswith("e") and not w.endswith(("le", "ee")) and n > 1:
+        n -= 1
+    return max(1, n)
+
+
 def weight(ws):
-    return sum(len(re.sub(r"[^A-Za-z0-9]", "", w)) + 1.5 for w in ws)
+    # Spoken length ~ syllables, plus a little for each word boundary.
+    return sum(syl(w) + 0.35 for w in ws)
+
 
 W = [weight(p[1]) for p in phrases]
-D = [b - a for a, b in segs]
-k = sum(D) / sum(W)
 n, m = len(phrases), len(segs)
+k = sum(b - a for a, b in segs) / sum(W)
 INF = float("inf")
-# dp[i][j]: best cost putting first i phrases into first j segments (each segment >= 1 phrase).
+# Monotonic alignment: each step maps 1 phrase to 1+ segments, or 1+ phrases to 1 segment.
 dp = [[INF] * (m + 1) for _ in range(n + 1)]
-back = [[0] * (m + 1) for _ in range(n + 1)]
+back = [[None] * (m + 1) for _ in range(n + 1)]
 dp[0][0] = 0
-for j in range(1, m + 1):
-    for i in range(1, n + 1):
-        for p in range(j - 1, i):
-            if dp[p][j - 1] == INF:
+for i in range(n + 1):
+    for j in range(m + 1):
+        if dp[i][j] == INF:
+            continue
+        moves = [(i + a, j + 1) for a in range(1, n - i + 1)] + [(i + 1, j + b) for b in range(2, m - j + 1)]
+        for ni, nj in moves:
+            if ni > n or nj > m:
                 continue
-            c = dp[p][j - 1] + (D[j - 1] - k * sum(W[p:i])) ** 2
-            if c < dp[i][j]:
-                dp[i][j], back[i][j] = c, p
+            span = segs[nj - 1][1] - segs[j][0]
+            c = dp[i][j] + (span - k * sum(W[i:ni])) ** 2
+            if c < dp[ni][nj]:
+                dp[ni][nj], back[ni][nj] = c, (i, j)
 if dp[n][m] == INF:
     sys.exit(f"cannot align {n} phrases to {m} segments")
-bounds, i = [], n
-for j in range(m, 0, -1):
-    p = back[i][j]
-    bounds.append((p, i, segs[j - 1]))
-    i = p
+bounds, i, j = [], n, m
+while (i, j) != (0, 0):
+    pi, pj = back[i][j]
+    bounds.append((pi, i, (segs[pj][0], segs[j - 1][1])))
+    i, j = pi, pj
 bounds.reverse()
 
 caps, line_times = [], {}

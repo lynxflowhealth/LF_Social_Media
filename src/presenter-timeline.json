@@ -12,5 +12,225 @@
     "t1": 23.16
    }
   ]
+ },
+ "Thu-Caregiver": {
+  "duration": 16.44,
+  "hookEnd": 2.206,
+  "lines": [
+   {
+    "t0": 0.0,
+    "t1": 2.055,
+    "text": "Looking after a parent who lives far away?"
+   },
+   {
+    "t0": 2.36,
+    "t1": 4.694,
+    "text": "Instead of calling every night to ask about their reading,"
+   },
+   {
+    "t0": 4.912,
+    "t1": 7.388,
+    "text": "you see their check-in come through, with their permission."
+   },
+   {
+    "t0": 7.956,
+    "t1": 10.431,
+    "text": "If a reading is missed, you get a gentle nudge."
+   },
+   {
+    "t0": 10.774,
+    "t1": 12.763,
+    "text": "Less nagging. More peace of mind."
+   },
+   {
+    "t0": 13.397,
+    "t1": 15.137,
+    "text": "Tag someone who looks after a parent."
+   }
+  ],
+  "scenes": [
+   {
+    "t0": 2.206,
+    "t1": 7.918
+   },
+   {
+    "t0": 7.918,
+    "t1": 13.397
+   }
+  ],
+  "vo": [
+   {
+    "file": "v3/Thu-voice.mp3",
+    "start": 0,
+    "duration": 15.337
+   }
+  ],
+  "captions": "v3/Thu-captions.json",
+  "itemStarts": [
+   0.154,
+   2.706,
+   5.75,
+   8.568,
+   11.191
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 2.055
+   },
+   {
+    "t0": 2.36,
+    "t1": 4.694
+   },
+   {
+    "t0": 4.912,
+    "t1": 7.388
+   },
+   {
+    "t0": 7.956,
+    "t1": 10.431
+   },
+   {
+    "t0": 10.774,
+    "t1": 12.763
+   },
+   {
+    "t0": 13.397,
+    "t1": 15.137
+   }
+  ],
+  "music": {
+   "file": "v3/Thu-music.mp3",
+   "tempo": 83.4,
+   "beats": [
+    0.07,
+    0.789,
+    1.486,
+    2.206,
+    2.926,
+    3.646,
+    4.365,
+    5.062,
+    5.782,
+    6.502,
+    7.221,
+    7.918,
+    8.638,
+    9.358,
+    10.077,
+    10.774,
+    11.494
+   ]
+  }
+ },
+ "Sun-WhyWeBuild": {
+  "duration": 22.13,
+  "hookEnd": 2.74,
+  "lines": [
+   {
+    "t0": 0.0,
+    "t1": 1.827,
+    "text": "Why are we building LynxFlow?"
+   },
+   {
+    "t0": 2.707,
+    "t1": 5.352,
+    "text": "Your health data lives in too many apps."
+   },
+   {
+    "t0": 5.944,
+    "t1": 8.779,
+    "text": "And none of them say what the numbers mean together."
+   },
+   {
+    "t0": 9.587,
+    "t1": 13.793,
+    "text": "We want self-care to feel clear, not confusing."
+   },
+   {
+    "t0": 14.692,
+    "t1": 17.406,
+    "text": "LynxFlow Personal is launching soon."
+   },
+   {
+    "t0": 17.951,
+    "t1": 20.834,
+    "text": "Follow along and be first to try it."
+   }
+  ],
+  "scenes": [
+   {
+    "t0": 2.74,
+    "t1": 14.692
+   },
+   {
+    "t0": 14.692,
+    "t1": 17.951
+   }
+  ],
+  "vo": [
+   {
+    "file": "v3/Sun-voice.mp3",
+    "start": 0,
+    "duration": 21.034
+   }
+  ],
+  "captions": "v3/Sun-captions.json",
+  "itemStarts": [
+   -0.033,
+   3.204,
+   6.847,
+   11.952,
+   15.211
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 1.827
+   },
+   {
+    "t0": 2.707,
+    "t1": 5.352
+   },
+   {
+    "t0": 5.944,
+    "t1": 8.779
+   },
+   {
+    "t0": 9.587,
+    "t1": 13.793
+   },
+   {
+    "t0": 14.692,
+    "t1": 17.406
+   },
+   {
+    "t0": 17.951,
+    "t1": 20.834
+   }
+  ],
+  "music": {
+   "file": "v3/Sun-music.mp3",
+   "tempo": 89.1,
+   "beats": [
+    0.07,
+    0.743,
+    1.416,
+    2.067,
+    2.74,
+    3.413,
+    4.063,
+    4.737,
+    5.41,
+    6.084,
+    6.734,
+    7.407,
+    8.081,
+    8.731,
+    9.404,
+    10.077,
+    10.751
+   ]
+  }
  }
 }

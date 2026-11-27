@@ -1,0 +1,35 @@
+{
+ "duration": 17.893878,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 2.482,
+   "text": "Your one-minute weekend health check."
+  },
+  {
+   "t0": 2.733,
+   "t1": 4.767,
+   "text": "One: your average blood pressure."
+  },
+  {
+   "t0": 5.078,
+   "t1": 7.415,
+   "text": "Two: is your resting pulse going up or down?"
+  },
+  {
+   "t0": 8.065,
+   "t1": 10.46,
+   "text": "Three: your steps versus last week."
+  },
+  {
+   "t0": 11.003,
+   "t1": 13.419,
+   "text": "Four: any missed readings or doses."
+  },
+  {
+   "t0": 13.835,
+   "t1": 17.894,
+   "text": "LynxFlow puts all four on one screen. Save this for Sunday."
+  }
+ ]
+}

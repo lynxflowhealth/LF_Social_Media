@@ -34,15 +34,15 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 
 The week is split by cost:
 
-| Day | Format | Voice (ElevenLabs via Higgsfield) | Approx. cost |
-|---|---|---|---|
-| Mon | **Lip-synced presenter** | Roxie (female) | ~80 credits |
-| Tue | Motion graphics + voiceover | male | ~1 credit |
-| Wed | Motion graphics + voiceover | female | ~1 credit |
-| Thu | **Lip-synced presenter** | male | ~80 credits |
-| Fri | Motion graphics + voiceover | male | ~1 credit |
-| Sat | Motion graphics + voiceover | female | ~1 credit |
-| Sun | **Lip-synced presenter** | female | ~80 credits |
+| Day | Format | Voice (ElevenLabs via Higgsfield) | Music | Approx. cost |
+|---|---|---|---|---|
+| Mon | Lip-synced presenter | Roxie (F) | none (made before music was added) | ~85 credits |
+| Tue | Motion graphics | Brooks (M) | light modern pop, 108 BPM | ~4 credits |
+| Wed | Motion graphics | Skye (F) | warm acoustic, 100 BPM | ~4 credits |
+| Thu | Lip-synced presenter (Seedance 2.5) | Julian (M) | gentle piano + strings, 84 BPM | ~55 credits (480p proof) + 720p final |
+| Fri | Motion graphics | Marcus (M) | lo-fi electric piano, 104 BPM | ~4 credits |
+| Sat | Motion graphics | Chloe (F) | bright marimba + claps, 112 BPM | ~4 credits |
+| Sun | Lip-synced presenter (Seedance 2.5) | Sienna (F) | reflective piano, 90 BPM | ~70 credits (480p proof) + 720p final |
 
 - **Length: target ~20 seconds per short (hard max 25s).** The approved Monday sample ran 27s, which is too long.
 - **Voiceover:** one continuous ElevenLabs take per video, not stitched per-line clips. **Delivery must be faster and punchier than the Monday sample** (feedback 27 Nov). To get there:
@@ -51,10 +51,20 @@ The week is split by cost:
   - Check duration before making any video from it: script → voice → measure → then visuals and lip-sync, so expensive video generation is never done for an over-length take.
 - **Captions:** aligned to the real pauses in the take (`scripts/align.py`).
 - **Presenter videos:** Soul 2.0 portrait → video model → Sync Lipsync 3 with the voiceover (if the model does not lip-sync to the audio itself) → Remotion overlays (logo, hook, data card, captions, CTA). Layout: `src/PresenterShort.tsx`.
+- **No fake testimonials:** AI presenters speak to the viewer ("you", "we" as LynxFlow), never as a named customer or patient describing their own experience.
+- **Music (every video):** an instrumental bed from ElevenLabs Music v2.5 via Higgsfield (~3 credits), generated at the video's length with a mood and tempo picked for the topic (calm 84–92 BPM for personal stories, 100–112 BPM for tips and checklists), requested sparse and vocal-free.
+  - Mixed in Remotion by `src/MusicBed.tsx`: about -11 dB between lines, ducked to about -23 dB while someone speaks, with fade in/out.
+  - Scene changes snap to the nearest beat when one is within 0.25s (`scripts/build_v3.py`), so cards and cuts land on the rhythm.
+- **Voice tightening:** `scripts/tighten_voice.py` caps pauses at 0.3s and speeds a take up (max 15%, pitch kept) if it runs over 20s.
+- **Loudness:** every final is normalized to -14 LUFS with peaks under -1.5 dBFS (`scripts/normalize.py`).
+- **Free audio checks (required before a video goes to Zernio):** `scripts/audio_check.py` measures length, loudness, peaks, speech pace, voice-over-music level while speaking (>= 15 dB), music energy in the speech band, scene changes on the beat and a clean music ending. Hard failures block the upload. Paid analysis tools (Higgsfield Virality Predictor / video analysis) are not used for now.
+- **Owner's music rating:** when approving a draft, the owner rates the music 1–5 with a short note. The review skill logs it next to the measurements.
 - **Video models (from now on):** use **MAGI-2** or **Seedance 2.5** at **720p**; do not use Kling.
   - Proofs: run them on **Seedance 2.5 at 480p** (its `draft` option renders a 480p draft that can be finalized at 720p within 7 days, so an approved proof doesn't need re-rolling).
   - Seedance 2.5 `omni_reference` mode takes the presenter image as `start_image` and the voiceover as `audio_references`, up to 30s.
   - The Monday sample below was made before this rule, with Kling 3.0 + Sync Lipsync 3.
+  - Seedance 2.5 lip-syncs to the voiceover on its own, so no separate lip-sync step is needed (about 3 credits per second at 480p).
+  - Seedance needs the voiceover as a Higgsfield job or upload. This cloud environment can't reach Higgsfield's upload host, so presenter days use the untightened voice take directly.
 - **Motion graphics:** `src/DailyShort.tsx`.
 
 ## What the current content shows (via Zernio, pulled 27 Nov 2026)

@@ -85,170 +85,254 @@
   ]
  },
  "Tue-ThreeApps": {
-  "duration": 26.7,
-  "hookEnd": 5.433,
+  "duration": 21.36,
+  "hookEnd": 4.505,
   "lines": [
    {
-    "t0": 0.3,
-    "t1": 5.133,
+    "t0": 0.0,
+    "t1": 3.706,
     "text": "Your watch, your cuff and your scale don't talk to each other."
    },
    {
-    "t0": 5.433,
-    "t1": 11.598,
-    "text": "That's three apps, three logins and zero answers."
+    "t0": 4.287,
+    "t1": 7.484,
+    "text": "Three apps. Three logins. Zero answers."
    },
    {
-    "t0": 11.898,
-    "t1": 16.051,
-    "text": "LynxFlow pulls blood pressure, pulse, steps and your watch into one place."
+    "t0": 8.005,
+    "t1": 11.868,
+    "text": "LynxFlow pulls your blood pressure, pulse and steps into one place."
    },
    {
-    "t0": 16.351,
-    "t1": 19.12,
-    "text": "With new device integrations being added all the time."
+    "t0": 12.418,
+    "t1": 14.267,
+    "text": "New devices are added all the time."
    },
    {
-    "t0": 19.42,
-    "t1": 22.607,
+    "t0": 14.813,
+    "t1": 16.936,
     "text": "One timeline. One place to look."
    },
    {
-    "t0": 22.907,
-    "t1": 25.415,
+    "t0": 17.326,
+    "t1": 20.062,
     "text": "Which devices do you use? Tell us below."
    }
   ],
   "scenes": [
    {
-    "t0": 5.433,
-    "t1": 22.907
+    "t0": 4.505,
+    "t1": 17.276
    }
   ],
   "vo": [
    {
-    "file": "vo/trim/6.mp3",
-    "start": 0.3,
-    "duration": 4.833
-   },
-   {
-    "file": "vo/trim/7.mp3",
-    "start": 5.433,
-    "duration": 6.165
-   },
-   {
-    "file": "vo/trim/8.mp3",
-    "start": 11.898,
-    "duration": 4.153
-   },
-   {
-    "file": "vo/trim/9.mp3",
-    "start": 16.351,
-    "duration": 2.769
-   },
-   {
-    "file": "vo/trim/10.mp3",
-    "start": 19.42,
-    "duration": 3.187
-   },
-   {
-    "file": "vo/trim/11.mp3",
-    "start": 22.907,
-    "duration": 2.508
+    "file": "v3/Tue-voice.mp3",
+    "start": 0,
+    "duration": 20.262
    }
   ],
+  "captions": "v3/Tue-captions.json",
   "itemStarts": [
-   0,
-   6.465,
-   10.918,
-   13.987,
-   17.474
-  ]
+   -0.218,
+   3.5,
+   7.913,
+   10.308,
+   12.821
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 3.706
+   },
+   {
+    "t0": 4.287,
+    "t1": 7.484
+   },
+   {
+    "t0": 8.005,
+    "t1": 11.868
+   },
+   {
+    "t0": 12.418,
+    "t1": 14.267
+   },
+   {
+    "t0": 14.813,
+    "t1": 16.936
+   },
+   {
+    "t0": 17.326,
+    "t1": 20.062
+   }
+  ],
+  "music": {
+   "file": "v3/Tue-music.mp3",
+   "tempo": 107.7,
+   "beats": [
+    0.604,
+    1.161,
+    1.718,
+    2.276,
+    2.833,
+    3.39,
+    3.947,
+    4.505,
+    5.062,
+    5.619,
+    6.177,
+    6.734,
+    7.291,
+    7.825,
+    8.382,
+    8.94,
+    9.497,
+    10.054,
+    10.612,
+    11.169,
+    11.726,
+    12.283,
+    12.841,
+    13.398,
+    13.955,
+    14.512,
+    15.047,
+    15.604,
+    16.161,
+    16.718,
+    17.276
+   ]
+  }
  },
  "Wed-StepsPulse": {
-  "duration": 20.7,
-  "hookEnd": 3.317,
+  "duration": 17.89,
+  "hookEnd": 2.763,
   "lines": [
    {
-    "t0": 0.3,
-    "t1": 3.017,
-    "text": "Walked more this week? Look at what your resting pulse did."
+    "t0": 0.0,
+    "t1": 2.596,
+    "text": "Walked more this week? Check your resting pulse."
    },
    {
-    "t0": 3.317,
-    "t1": 7.026,
-    "text": "On their own, step counts are just a number."
+    "t0": 2.828,
+    "t1": 4.857,
+    "text": "Step counts alone are just a number."
    },
    {
-    "t0": 7.326,
-    "t1": 10.513,
-    "text": "But put them next to your resting pulse, and a story appears."
+    "t0": 5.312,
+    "t1": 7.692,
+    "text": "Put them next to your pulse, and a story appears."
    },
    {
-    "t0": 10.813,
-    "t1": 14.104,
-    "text": "This is an illustrative example. Your own data will look different."
+    "t0": 8.138,
+    "t1": 11.225,
+    "text": "This is an example. Your data will look different."
    },
    {
-    "t0": 14.404,
-    "t1": 17.278,
-    "text": "LynxFlow shows the relationship behind the numbers."
+    "t0": 11.671,
+    "t1": 14.045,
+    "text": "LynxFlow shows the link behind your numbers."
    },
    {
-    "t0": 17.578,
-    "t1": 19.407,
+    "t0": 14.421,
+    "t1": 16.588,
     "text": "Small habits. Visible results."
    }
   ],
   "scenes": [
    {
-    "t0": 3.317,
-    "t1": 10.813
+    "t0": 2.763,
+    "t1": 8.173
    },
    {
-    "t0": 10.813,
-    "t1": 17.578
+    "t0": 8.173,
+    "t1": 14.466
    }
   ],
   "vo": [
    {
-    "file": "vo/trim/12.mp3",
-    "start": 0.3,
-    "duration": 2.717
-   },
-   {
-    "file": "vo/trim/13.mp3",
-    "start": 3.317,
-    "duration": 3.709
-   },
-   {
-    "file": "vo/trim/14.mp3",
-    "start": 7.326,
-    "duration": 3.187
-   },
-   {
-    "file": "vo/trim/15.mp3",
-    "start": 10.813,
-    "duration": 3.291
-   },
-   {
-    "file": "vo/trim/16.mp3",
-    "start": 14.404,
-    "duration": 2.873
-   },
-   {
-    "file": "vo/trim/17.mp3",
-    "start": 17.578,
-    "duration": 1.829
+    "file": "v3/Wed-voice.mp3",
+    "start": 0,
+    "duration": 16.788
    }
   ],
+  "captions": "v3/Wed-captions.json",
   "itemStarts": [
-   0,
-   4.009,
-   7.496,
-   11.088,
-   14.261
-  ]
+   0.065,
+   2.549,
+   5.375,
+   8.908,
+   11.658
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 2.596
+   },
+   {
+    "t0": 2.828,
+    "t1": 4.857
+   },
+   {
+    "t0": 5.312,
+    "t1": 7.692
+   },
+   {
+    "t0": 8.138,
+    "t1": 11.225
+   },
+   {
+    "t0": 11.671,
+    "t1": 14.045
+   },
+   {
+    "t0": 14.421,
+    "t1": 16.588
+   }
+  ],
+  "music": {
+   "file": "v3/Wed-music.mp3",
+   "tempo": 136.0,
+   "beats": [
+    0.07,
+    0.511,
+    0.975,
+    1.416,
+    1.858,
+    2.322,
+    2.763,
+    3.204,
+    3.669,
+    4.11,
+    4.574,
+    5.016,
+    5.457,
+    5.898,
+    6.362,
+    6.803,
+    7.268,
+    7.709,
+    8.173,
+    8.615,
+    9.056,
+    9.52,
+    9.961,
+    10.403,
+    10.867,
+    11.308,
+    11.773,
+    12.214,
+    12.655,
+    13.119,
+    13.56,
+    14.025,
+    14.466,
+    14.907,
+    15.372,
+    15.813,
+    16.254
+   ]
+  }
  },
  "Thu-Caregiver": {
   "duration": 23.4,
@@ -336,170 +420,249 @@
   ]
  },
  "Fri-MissedDoses": {
-  "duration": 20.1,
-  "hookEnd": 3.5,
+  "duration": 20.45,
+  "hookEnd": 3.529,
   "lines": [
    {
-    "t0": 0.3,
-    "t1": 3.2,
-    "text": "Missed doses usually happen at the same time every day."
+    "t0": 0.0,
+    "t1": 3.442,
+    "text": "Most missed doses happen at the same time every day."
    },
    {
-    "t0": 3.5,
-    "t1": 6.582,
-    "text": "For a lot of people, it's the evening, not the morning."
+    "t0": 3.719,
+    "t1": 5.625,
+    "text": "For many people, it's the evening."
    },
    {
-    "t0": 6.882,
-    "t1": 9.39,
-    "text": "When you can see the pattern, you can fix the routine."
+    "t0": 6.068,
+    "t1": 8.825,
+    "text": "See the pattern, and you can fix the routine."
    },
    {
-    "t0": 9.69,
-    "t1": 12.824,
+    "t0": 9.144,
+    "t1": 12.946,
     "text": "LynxFlow spots it and suggests a better reminder time."
    },
    {
-    "t0": 13.124,
-    "t1": 16.703,
-    "text": "Always talk to your doctor before changing when you take medication."
+    "t0": 13.279,
+    "t1": 16.383,
+    "text": "Check with your doctor before changing medication timing."
    },
    {
-    "t0": 17.003,
-    "t1": 18.806,
-    "text": "Morning or evening, which one do you forget?"
+    "t0": 16.686,
+    "t1": 19.148,
+    "text": "Morning or evening: which do you forget?"
    }
   ],
   "scenes": [
    {
-    "t0": 3.5,
-    "t1": 9.69
+    "t0": 3.529,
+    "t1": 9.288
    },
    {
-    "t0": 9.69,
-    "t1": 17.003
+    "t0": 9.288,
+    "t1": 16.788
    }
   ],
   "vo": [
    {
-    "file": "vo/trim/24.mp3",
-    "start": 0.3,
-    "duration": 2.9
-   },
-   {
-    "file": "vo/trim/25.mp3",
-    "start": 3.5,
-    "duration": 3.082
-   },
-   {
-    "file": "vo/trim/26.mp3",
-    "start": 6.882,
-    "duration": 2.508
-   },
-   {
-    "file": "vo/trim/27.mp3",
-    "start": 9.69,
-    "duration": 3.135
-   },
-   {
-    "file": "vo/trim/28.mp3",
-    "start": 13.124,
-    "duration": 3.579
-   },
-   {
-    "file": "vo/trim/29.mp3",
-    "start": 17.003,
-    "duration": 1.802
+    "file": "v3/Fri-voice.mp3",
+    "start": 0,
+    "duration": 19.348
    }
   ],
+  "captions": "v3/Fri-captions.json",
   "itemStarts": [
-   0,
-   3.382,
-   6.19,
-   9.625,
-   13.504
-  ]
+   0.19,
+   2.539,
+   5.615,
+   9.75,
+   13.157
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 3.442
+   },
+   {
+    "t0": 3.719,
+    "t1": 5.625
+   },
+   {
+    "t0": 6.068,
+    "t1": 8.825
+   },
+   {
+    "t0": 9.144,
+    "t1": 12.946
+   },
+   {
+    "t0": 13.279,
+    "t1": 16.383
+   },
+   {
+    "t0": 16.686,
+    "t1": 19.148
+   }
+  ],
+  "music": {
+   "file": "v3/Fri-music.mp3",
+   "tempo": 103.4,
+   "beats": [
+    0.627,
+    1.207,
+    1.788,
+    2.368,
+    2.926,
+    3.529,
+    4.087,
+    4.667,
+    5.248,
+    5.828,
+    6.409,
+    6.989,
+    7.546,
+    8.15,
+    8.707,
+    9.288,
+    9.868,
+    10.449,
+    11.029,
+    11.61,
+    12.167,
+    12.748,
+    13.328,
+    13.909,
+    14.466,
+    15.07,
+    15.627,
+    16.208,
+    16.788,
+    17.369,
+    17.949
+   ]
+  }
  },
  "Sat-WeeklyCheck": {
-  "duration": 25.1,
-  "hookEnd": 3.865,
+  "duration": 19.19,
+  "hookEnd": 2.74,
   "lines": [
    {
-    "t0": 0.3,
-    "t1": 3.565,
-    "text": "Your 60-second weekend health check."
+    "t0": 0.0,
+    "t1": 2.482,
+    "text": "Your one-minute weekend health check."
    },
    {
-    "t0": 3.865,
-    "t1": 6.817,
-    "text": "One: your average blood pressure for the week."
+    "t0": 2.733,
+    "t1": 4.767,
+    "text": "One: your average blood pressure."
    },
    {
-    "t0": 7.117,
-    "t1": 10.356,
+    "t0": 5.078,
+    "t1": 7.415,
     "text": "Two: is your resting pulse going up or down?"
    },
    {
-    "t0": 10.656,
-    "t1": 15.306,
-    "text": "Three: your total steps compared with last week."
+    "t0": 8.065,
+    "t1": 10.46,
+    "text": "Three: your steps versus last week."
    },
    {
-    "t0": 15.606,
-    "t1": 19.916,
+    "t0": 11.003,
+    "t1": 13.419,
     "text": "Four: any missed readings or doses."
    },
    {
-    "t0": 20.216,
-    "t1": 23.873,
+    "t0": 13.835,
+    "t1": 17.894,
     "text": "LynxFlow puts all four on one screen. Save this for Sunday."
    }
   ],
   "scenes": [
    {
-    "t0": 3.865,
-    "t1": 21.773
+    "t0": 2.74,
+    "t1": 15.581
    }
   ],
   "vo": [
    {
-    "file": "vo/trim/30.mp3",
-    "start": 0.3,
-    "duration": 3.265
-   },
-   {
-    "file": "vo/trim/31.mp3",
-    "start": 3.865,
-    "duration": 2.952
-   },
-   {
-    "file": "vo/trim/32.mp3",
-    "start": 7.117,
-    "duration": 3.239
-   },
-   {
-    "file": "vo/trim/33.mp3",
-    "start": 10.656,
-    "duration": 4.65
-   },
-   {
-    "file": "vo/trim/34.mp3",
-    "start": 15.606,
-    "duration": 4.31
-   },
-   {
-    "file": "vo/trim/35.mp3",
-    "start": 20.216,
-    "duration": 3.657
+    "file": "v3/Sat-voice.mp3",
+    "start": 0,
+    "duration": 18.094
    }
   ],
+  "captions": "v3/Sat-captions.json",
   "itemStarts": [
-   0,
-   3.252,
-   6.791,
-   11.741,
-   16.351
-  ]
+   -0.007,
+   2.338,
+   5.325,
+   8.263,
+   11.095
+  ],
+  "speech": [
+   {
+    "t0": 0.0,
+    "t1": 2.482
+   },
+   {
+    "t0": 2.733,
+    "t1": 4.767
+   },
+   {
+    "t0": 5.078,
+    "t1": 7.415
+   },
+   {
+    "t0": 8.065,
+    "t1": 10.46
+   },
+   {
+    "t0": 11.003,
+    "t1": 13.419
+   },
+   {
+    "t0": 13.835,
+    "t1": 17.894
+   }
+  ],
+  "music": {
+   "file": "v3/Sat-music.mp3",
+   "tempo": 112.3,
+   "beats": [
+    0.604,
+    1.138,
+    1.672,
+    2.206,
+    2.74,
+    3.274,
+    3.808,
+    4.342,
+    4.876,
+    5.41,
+    5.944,
+    6.478,
+    7.012,
+    7.546,
+    8.081,
+    8.615,
+    9.172,
+    9.706,
+    10.24,
+    10.774,
+    11.308,
+    11.842,
+    12.376,
+    12.91,
+    13.444,
+    13.978,
+    14.512,
+    15.047,
+    15.581,
+    16.138,
+    16.672,
+    17.206
+   ]
+  }
  },
  "Sun-WhyWeBuild": {
   "duration": 19.6,

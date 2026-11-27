@@ -10,3 +10,6 @@ out
 # Large generated media: keep in Higgsfield / Zernio, not in git.
 public/vo/
 public/v2/*.mp4
+public/v3/*.mp4
+public/v3/raw/
+__pycache__/

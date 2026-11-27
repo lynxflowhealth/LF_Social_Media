@@ -1,0 +1,402 @@
+[
+ {
+  "text": " Looking",
+  "startMs": 0,
+  "endMs": 306,
+  "timestampMs": 153,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " after",
+  "startMs": 306,
+  "endMs": 611,
+  "timestampMs": 459,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 611,
+  "endMs": 787,
+  "timestampMs": 699,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " parent",
+  "startMs": 787,
+  "endMs": 1093,
+  "timestampMs": 940,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " who",
+  "startMs": 1093,
+  "endMs": 1268,
+  "timestampMs": 1180,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " lives",
+  "startMs": 1268,
+  "endMs": 1574,
+  "timestampMs": 1421,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " far",
+  "startMs": 1574,
+  "endMs": 1750,
+  "timestampMs": 1662,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " away?",
+  "startMs": 1750,
+  "endMs": 2055,
+  "timestampMs": 1902,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Instead",
+  "startMs": 2360,
+  "endMs": 2641,
+  "timestampMs": 2500,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " of",
+  "startMs": 2641,
+  "endMs": 2803,
+  "timestampMs": 2722,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " calling",
+  "startMs": 2803,
+  "endMs": 3084,
+  "timestampMs": 2943,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " every",
+  "startMs": 3084,
+  "endMs": 3485,
+  "timestampMs": 3284,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " night",
+  "startMs": 3485,
+  "endMs": 3647,
+  "timestampMs": 3566,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " to",
+  "startMs": 3647,
+  "endMs": 3808,
+  "timestampMs": 3727,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " ask",
+  "startMs": 3808,
+  "endMs": 3970,
+  "timestampMs": 3889,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " about",
+  "startMs": 3970,
+  "endMs": 4251,
+  "timestampMs": 4110,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " their",
+  "startMs": 4251,
+  "endMs": 4413,
+  "timestampMs": 4332,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reading,",
+  "startMs": 4413,
+  "endMs": 4694,
+  "timestampMs": 4553,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " you",
+  "startMs": 4912,
+  "endMs": 5133,
+  "timestampMs": 5023,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " see",
+  "startMs": 5133,
+  "endMs": 5354,
+  "timestampMs": 5243,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " their",
+  "startMs": 5354,
+  "endMs": 5574,
+  "timestampMs": 5464,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " check-in",
+  "startMs": 5574,
+  "endMs": 5958,
+  "timestampMs": 5766,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " come",
+  "startMs": 5958,
+  "endMs": 6179,
+  "timestampMs": 6068,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " through,",
+  "startMs": 6179,
+  "endMs": 6399,
+  "timestampMs": 6289,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " with",
+  "startMs": 6399,
+  "endMs": 6620,
+  "timestampMs": 6510,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " their",
+  "startMs": 6620,
+  "endMs": 6840,
+  "timestampMs": 6730,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " permission.",
+  "startMs": 6840,
+  "endMs": 7388,
+  "timestampMs": 7114,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " If",
+  "startMs": 7956,
+  "endMs": 8159,
+  "timestampMs": 8057,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 8159,
+  "endMs": 8361,
+  "timestampMs": 8260,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " reading",
+  "startMs": 8361,
+  "endMs": 8714,
+  "timestampMs": 8537,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " is",
+  "startMs": 8714,
+  "endMs": 8916,
+  "timestampMs": 8815,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " missed,",
+  "startMs": 8916,
+  "endMs": 9269,
+  "timestampMs": 9092,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " you",
+  "startMs": 9269,
+  "endMs": 9471,
+  "timestampMs": 9370,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " get",
+  "startMs": 9471,
+  "endMs": 9674,
+  "timestampMs": 9572,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 9674,
+  "endMs": 9876,
+  "timestampMs": 9775,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " gentle",
+  "startMs": 9876,
+  "endMs": 10229,
+  "timestampMs": 10052,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nudge.",
+  "startMs": 10229,
+  "endMs": 10431,
+  "timestampMs": 10330,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Less",
+  "startMs": 10774,
+  "endMs": 11058,
+  "timestampMs": 10916,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " nagging.",
+  "startMs": 11058,
+  "endMs": 11554,
+  "timestampMs": 11306,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " More",
+  "startMs": 11754,
+  "endMs": 12006,
+  "timestampMs": 11880,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " peace",
+  "startMs": 12006,
+  "endMs": 12259,
+  "timestampMs": 12132,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " of",
+  "startMs": 12259,
+  "endMs": 12511,
+  "timestampMs": 12385,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " mind.",
+  "startMs": 12511,
+  "endMs": 12763,
+  "timestampMs": 12637,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Tag",
+  "startMs": 13397,
+  "endMs": 13585,
+  "timestampMs": 13491,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " someone",
+  "startMs": 13585,
+  "endMs": 13914,
+  "timestampMs": 13750,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " who",
+  "startMs": 13914,
+  "endMs": 14103,
+  "timestampMs": 14008,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " looks",
+  "startMs": 14103,
+  "endMs": 14291,
+  "timestampMs": 14197,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " after",
+  "startMs": 14291,
+  "endMs": 14620,
+  "timestampMs": 14455,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " a",
+  "startMs": 14620,
+  "endMs": 14808,
+  "timestampMs": 14714,
+  "confidence": null,
+  "pageBreakAfter": false
+ },
+ {
+  "text": " parent.",
+  "startMs": 14808,
+  "endMs": 15137,
+  "timestampMs": 14973,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

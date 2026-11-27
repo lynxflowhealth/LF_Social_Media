@@ -1,0 +1,35 @@
+{
+ "duration": 19.147755,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.442,
+   "text": "Most missed doses happen at the same time every day."
+  },
+  {
+   "t0": 3.719,
+   "t1": 5.625,
+   "text": "For many people, it's the evening."
+  },
+  {
+   "t0": 6.068,
+   "t1": 8.825,
+   "text": "See the pattern, and you can fix the routine."
+  },
+  {
+   "t0": 9.144,
+   "t1": 12.946,
+   "text": "LynxFlow spots it and suggests a better reminder time."
+  },
+  {
+   "t0": 13.279,
+   "t1": 16.383,
+   "text": "Check with your doctor before changing medication timing."
+  },
+  {
+   "t0": 16.686,
+   "t1": 19.148,
+   "text": "Morning or evening: which do you forget?"
+  }
+ ]
+}

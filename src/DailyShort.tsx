@@ -1,6 +1,8 @@
 import { AbsoluteFill, Easing, Img, Interactive, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import timeline from "./timeline.json";
+import { MusicBed } from "./MusicBed";
+import type { SpeechWindow } from "./MusicBed";
 import { scripts } from "./scripts";
 import type { DayScript, Scene } from "./scripts";
 import { BG_BOTTOM, BG_TOP, FONT, LOGO_WORDMARK, MUTED } from "./brand";
@@ -97,6 +99,9 @@ export type Timeline = {
   hookEnd: number;
   scenes: { t0: number; t1: number }[];
   vo: { file: string; start: number; duration: number }[];
+  captions?: string;
+  speech?: SpeechWindow[];
+  music?: { file: string; tempo: number; beats: number[] };
   itemStarts: number[];
 };
 
@@ -127,7 +132,8 @@ export const DailyShort: React.FC<DailyShortProps> = ({ scriptId }) => {
         <Cta s={s} />
       </Sequence>
       <Header s={s} />
-      <Captions file={`captions/${s.id}.json`} accent={s.accent} />
+      <Captions file={tl.captions ?? `captions/${s.id}.json`} accent={s.accent} />
+      {tl.music && tl.speech ? <MusicBed file={tl.music.file} speech={tl.speech} duration={tl.duration} /> : null}
       {tl.vo.map((v, i) => (
         <Audio key={v.file} name={`Voice ${i + 1}`} src={staticFile(v.file)} from={f(v.start)} durationInFrames={Math.ceil(v.duration * fps) + 2} />
       ))}

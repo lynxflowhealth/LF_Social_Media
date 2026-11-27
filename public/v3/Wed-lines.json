@@ -1,0 +1,35 @@
+{
+ "duration": 16.587755,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 2.596,
+   "text": "Walked more this week? Check your resting pulse."
+  },
+  {
+   "t0": 2.828,
+   "t1": 4.857,
+   "text": "Step counts alone are just a number."
+  },
+  {
+   "t0": 5.312,
+   "t1": 7.692,
+   "text": "Put them next to your pulse, and a story appears."
+  },
+  {
+   "t0": 8.138,
+   "t1": 11.225,
+   "text": "This is an example. Your data will look different."
+  },
+  {
+   "t0": 11.671,
+   "t1": 14.045,
+   "text": "LynxFlow shows the link behind your numbers."
+  },
+  {
+   "t0": 14.421,
+   "t1": 16.588,
+   "text": "Small habits. Visible results."
+  }
+ ]
+}

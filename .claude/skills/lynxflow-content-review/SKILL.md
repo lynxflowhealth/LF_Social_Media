@@ -32,6 +32,8 @@ Match each posted video to its script in `src/scripts.ts` (by day, hook text or 
 | Voice + gender | `CONTENT-PLAN.md` production table |
 | Length (s), word count | rendered file / script |
 | Posted day + hour (ET), platform | Zernio |
+| Music mood, tempo, voice/music level | `src/timeline.json` / `src/presenter-timeline.json` and `out/*-audiocheck.txt` (from `scripts/audio_check.py`) |
+| Owner's music rating (1–5 + note) | given at approval time, recorded in `content/performance-log.md` |
 
 ## 3. Score each video
 
@@ -49,6 +51,7 @@ Judge only videos at least 72 hours old (or note that numbers are still settling
 - **Small-sample honesty:** with fewer than ~3 videos per group, call it a *signal to test*, not a finding. Say how many videos each conclusion rests on.
 - Look for the best and worst video of the week and say concretely why (hook clarity, first 2 seconds, length, topic, CTA).
 - Check the comments for questions or objections that could become next week's topics.
+- **Music:** compare hold and skip rate by music mood and tempo, and against the owner's music ratings. Adjust the default levels in `src/MusicBed.tsx` (keep `scripts/audio_check.py` in sync) or the mood/tempo choices only when the evidence points the same way. Consider a with/without-music experiment once there are enough posts.
 
 ## 5. Write it down
 
