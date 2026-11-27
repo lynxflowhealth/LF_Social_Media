@@ -1,0 +1,8 @@
+[
+ {"id": "l1", "t": 0.15, "text": "Walked more this week? Look at what your resting pulse did.", "voice": "af_heart", "speed": 1.12},
+ {"id": "l2", "t": 3.1, "text": "Here's a week of steps, climbing day by day.", "voice": "af_heart", "speed": 1.12},
+ {"id": "l3", "t": 8.8, "text": "Now your resting pulse, same week.", "voice": "af_heart", "speed": 1.12},
+ {"id": "l4", "t": 11.0, "text": "It drifts down as the steps go up.", "voice": "af_heart", "speed": 1.12},
+ {"id": "l5", "t": 13.5, "text": "Illustrative example. Your numbers will differ.", "voice": "af_heart", "speed": 1.12},
+ {"id": "l6", "t": 16.1, "text": "LynxFlow shows them side by side. Save this for your next walk.", "voice": "af_heart", "speed": 1.12}
+]

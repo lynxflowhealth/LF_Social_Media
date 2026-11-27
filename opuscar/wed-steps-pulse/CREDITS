@@ -1,0 +1,8 @@
+Steps and your pulse — LynxFlow Health (Wednesday short), made in code with the Lemo-Opuscar library, style "Data Storytelling".
+
+Picture, chart engine, score, foley and ambience: made in code (Canvas 2D, numpy synthesis). Engine adapted from the
+  Lemo-Opuscar library's Data Storytelling engine (github.com/lemomo-ai/lemo-opuscar; see its LICENSE).
+Data: illustrative example from the LynxFlow weekly content plan (not real patient data); labelled on screen and in the voice-over.
+Voice: Kokoro-82M (kokoro-onnx), voice af_heart — Apache-2.0.
+Fonts: Newsreader, Caveat, IBM Plex Mono — SIL Open Font License 1.1 (fonts/*_OFL.txt), fetched by tools/fonts.sh from google/fonts.
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.

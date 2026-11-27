@@ -1,0 +1,23 @@
+1
+00:00:00,100 --> 00:00:03,000
+Walked more this week? Look at what your resting pulse did.
+
+2
+00:00:03,050 --> 00:00:05,857
+Here's a week of steps, climbing day by day.
+
+3
+00:00:08,750 --> 00:00:10,900
+Now your resting pulse, same week.
+
+4
+00:00:10,950 --> 00:00:13,399
+It drifts down as the steps go up.
+
+5
+00:00:13,450 --> 00:00:16,000
+Illustrative example. Your numbers will differ.
+
+6
+00:00:16,050 --> 00:00:20,309
+LynxFlow shows them side by side. Save this for your next walk.

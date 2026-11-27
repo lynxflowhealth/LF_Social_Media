@@ -10,3 +10,10 @@ out
 # Large generated media: keep in Higgsfield / Zernio, not in git.
 public/vo/
 public/v2/*.mp4
+
+# Lemo-Opuscar films: keep source, not renders, audio or fetched fonts
+opuscar/**/out/
+opuscar/**/*.mp4
+opuscar/**/voices/
+opuscar/**/fonts/*.ttf
+opuscar/**/events.json

@@ -1,0 +1,13 @@
+import { renderFilm, setCaptions, setLogo, subs, buildEvents, DUR } from './film.js';
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+await Promise.all(['400 40px Newsreader', '500 40px Newsreader', '500 40px Caveat', '400 20px "IBM Plex Mono"', '500 20px "IBM Plex Mono"'].map(f => document.fonts.load(f)));
+const logo = new Image(); logo.src = 'img/lynxflow-wordmark.png'; await logo.decode(); setLogo(logo);
+const lines = await (await fetch('lines.json')).json();
+const get = async u => { try { const r = await fetch(u); return r.ok ? await r.json() : null; } catch { return null; } };
+setCaptions(lines, await get('voices/dur.json'), await get('voices/words_rel.json'));
+window.DUR = DUR;
+window.EV = buildEvents();
+window.SUBS = subs();
+const Q = new URLSearchParams(location.search);
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.READY = true;
