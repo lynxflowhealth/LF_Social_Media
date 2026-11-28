@@ -27,3 +27,4 @@ __pycache__/
 opuscar/**/fonts/*.ttf
 opuscar/**/vo/*.wav
 opuscar/**/fonts/EMS*.svg
+opuscar/**/vo/*_lvl.wav

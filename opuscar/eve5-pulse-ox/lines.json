@@ -1,0 +1,11 @@
+[
+ {"id": "l1", "text": "Look at this red light."},
+ {"id": "l2", "text": "It's reading the oxygen in your blood... without a single drop."},
+ {"id": "l3", "text": "Here's how."},
+ {"id": "l4", "text": "The clip shines red and infrared light through your fingertip."},
+ {"id": "l5", "text": "Blood rich in oxygen absorbs more infrared."},
+ {"id": "l6", "text": "Blood low in oxygen absorbs more red."},
+ {"id": "l7", "text": "A sensor on the other side compares the two with every pulse, and turns it into one number: your SpO2."},
+ {"id": "l8", "text": "Cold fingers, nail polish, and movement can throw it off."},
+ {"id": "l9", "text": "Follow to learn how your devices really work."}
+]
