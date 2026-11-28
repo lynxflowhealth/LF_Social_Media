@@ -1,0 +1,6 @@
+What heart rate really tells you — LynxFlow Health (evening lesson 3), made fully in code in the style "Oscilloscope Math" (Light & Lines) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). The demo is Manim; this film re-implements the style's grammar in Canvas 2D (film.js) for a vertical frame: beam/text/hot/amber light layers with bloom, a dotted graticule, readouts computed from the drawn signal (HR = 60 / RR between drawn R peaks; the 7-day average from the plotted points).
+Data: the pulse waveform and the six weeks of daily readings are synthetic and labelled ILLUSTRATIVE on screen. The 60–100 bpm adult resting range is the American Heart Association's general guidance.
+Sound: signal tones, plucks, bells, bass, relay clacks, blips and hum synthesized in numpy (mix.py).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job d46da139-2391-47a5-89c9-40b491cc3cca, 2.3 credits); levels matched, the last line eased 0.85x with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+Fonts: JetBrains Mono and STIX Two Text (SIL OFL 1.1, fonts/OFL-*.txt). Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general education, not medical advice; no clinical-outcome claims.

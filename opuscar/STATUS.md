@@ -39,7 +39,7 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 |---|---|---|---|---|---|
 | E1 | Mon 30 Nov · BP numbers | Chalkboard | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a6a517ceb2676da6b2a11` / `6b0a6a537ceb2676da6b2a25` (draft, 2026-12-01 00:00 UTC) |
 | E2 | Tue 1 Dec · cellular device → web app | Transit Map | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a6eaea5989e9a2950dc54` / `6b0a6eb0f0cb05f814365d16` (draft, 2026-12-02 00:00 UTC) |
-| E3 | Wed 2 Dec · heart rate | Oscilloscope Math | Mark | ⏳ | |
+| E3 | Wed 2 Dec · heart rate | Oscilloscope Math (Canvas re-implementation) | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a70c8e98f0be5c6e7cba7` / `6b0a70ca3b985d7fb47e3062` (draft, 2026-12-03 00:00 UTC) |
 | E4 | Thu 3 Dec · BP morning vs night | Swiss Motion | Roxie | ⏳ | |
 | E5 | Fri 4 Dec · pulse oximeter | Blueprint | Roxie | ⏳ | |
 | E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark | ⏳ | |

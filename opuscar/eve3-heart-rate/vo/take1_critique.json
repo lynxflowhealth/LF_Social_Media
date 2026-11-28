@@ -1,0 +1,111 @@
+{
+ "take": "vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 24.921,
+ "lufs": -21.8,
+ "true_peak": -4.3,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Your heart rate is simple: how many times your heart beats in a minute.",
+   "start": 0.0,
+   "end": 3.28,
+   "film_start": 0.15,
+   "film_end": 3.43,
+   "words": 14,
+   "wps": 4.27,
+   "sps": 5.49,
+   "rms_db": -20.7,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l2",
+   "text": "But the number your watch flashes all day isn't the one that tells the story.",
+   "start": 3.82,
+   "end": 7.6,
+   "film_start": 3.97,
+   "film_end": 7.75,
+   "words": 15,
+   "wps": 3.97,
+   "sps": 4.76,
+   "rms_db": -20.7,
+   "match": 1.0,
+   "gap_after": 0.64
+  },
+  {
+   "id": "l3",
+   "text": "The one to watch is your resting heart rate, taken sitting still, first thing in the morning.",
+   "start": 8.24,
+   "end": 12.58,
+   "film_start": 8.39,
+   "film_end": 12.73,
+   "words": 17,
+   "wps": 3.92,
+   "sps": 4.84,
+   "rms_db": -19.9,
+   "match": 0.94,
+   "gap_after": 0.56
+  },
+  {
+   "id": "l4",
+   "text": "For most adults, it sits between sixty and one hundred.",
+   "start": 13.14,
+   "end": 15.82,
+   "film_start": 13.29,
+   "film_end": 15.97,
+   "words": 10,
+   "wps": 3.73,
+   "sps": 5.22,
+   "rms_db": -22.5,
+   "match": 1.0,
+   "gap_after": 0.92
+  },
+  {
+   "id": "l5",
+   "text": "Fitness, sleep, stress and caffeine all move it.",
+   "start": 16.74,
+   "end": 19.82,
+   "film_start": 16.89,
+   "film_end": 19.97,
+   "words": 8,
+   "wps": 2.6,
+   "sps": 3.25,
+   "rms_db": -21.7,
+   "match": 1.0,
+   "gap_after": 0.52
+  },
+  {
+   "id": "l6",
+   "text": "Watch the trend over weeks, not one reading.",
+   "start": 20.34,
+   "end": 22.52,
+   "film_start": 20.49,
+   "film_end": 22.67,
+   "words": 8,
+   "wps": 3.67,
+   "sps": 4.59,
+   "rms_db": -21.9,
+   "match": 1.0,
+   "gap_after": 0.0
+  },
+  {
+   "id": "l7",
+   "text": "Save this for tomorrow morning.",
+   "start": 22.52,
+   "end": 24.36,
+   "film_start": 22.67,
+   "film_end": 24.51,
+   "words": 5,
+   "wps": 2.72,
+   "sps": 4.35,
+   "rms_db": -22.0,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l6: gap",
+  "stray sound after the last word (0.56 s at -38 dB): trim it"
+ ]
+}
