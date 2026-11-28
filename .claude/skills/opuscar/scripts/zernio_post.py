@@ -63,7 +63,7 @@ def status():
         ids = re.findall(r'ID: (\w+)', Z.tool('posts_list', {'status': st, 'limit': 50}).get('text', ''))
         print(f'-- {st} ({len(ids)})')
         for pid in ids:
-            p = get(pid); print(f"{p['id']} | {p['platform']:9} | {p['at'] or '-':16} | {p['text']}")
+            p = get(pid); print(f"{p['id']} | {str(p['platform'] or '-'):9} | {str(p['at'] or '-'):16} | {p['text']}")
 
 
 if __name__ == '__main__':

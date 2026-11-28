@@ -37,13 +37,13 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 
 | # | Evening | Style | Voice | Status | Zernio drafts (IG / YT) |
 |---|---|---|---|---|---|
-| E1 | Mon 30 Nov · BP numbers | Chalkboard | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a6a517ceb2676da6b2a11` / `6b0a6a537ceb2676da6b2a25` (draft, 2026-12-01 00:00 UTC) |
-| E2 | Tue 1 Dec · cellular device → web app | Transit Map | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a6eaea5989e9a2950dc54` / `6b0a6eb0f0cb05f814365d16` (draft, 2026-12-02 00:00 UTC) |
-| E3 | Wed 2 Dec · heart rate | Oscilloscope Math (Canvas re-implementation) | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a70c8e98f0be5c6e7cba7` / `6b0a70ca3b985d7fb47e3062` (draft, 2026-12-03 00:00 UTC) |
-| E4 | Thu 3 Dec · BP morning vs night | Swiss Motion | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a71c97881834d5a740466` / `6b0a71cb7881834d5a74046d` (draft, 2026-12-04 00:00 UTC) |
-| E5 | Fri 4 Dec · pulse oximeter | Blueprint (Canvas) | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a736f7a486098c44ec149` / `6b0a7370ca4442749e2855d9` (draft, 2026-12-05 00:00 UTC) |
-| E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark v4 (2.07 cr) | ✅ made, **awaiting owner review** | `6b0a74e0814da01f1a3d8fde` / `6b0a74e2230d3483fa7ed479` (draft, 2026-12-06 00:00 UTC) |
-| E7 | Sun 6 Dec · body clock | Mid-century Cartoon | Mark v4 (2.07 cr) | ✅ made, **awaiting owner review** | `6b0a76073aa220e0d909c71d` / `6b0a76093aa220e0d909c725` (draft, 2026-12-07 00:00 UTC) |
+| E1 | Mon 30 Nov · BP numbers | Chalkboard | Mark v4 (2.3 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aeee665c46febbe5a33c8` / `6b0aeee80093135448ac9436` (scheduled, 2026-12-01 00:00 UTC = 7 PM ET; drafts deleted) |
+| E2 | Tue 1 Dec · cellular device → web app | Transit Map | Roxie v4 (2.3 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aeefe0c83329a8b0083bf` / `6b0aef000c83329a8b0083cb` (scheduled, 2026-12-02 00:00 UTC = 7 PM ET; drafts deleted) |
+| E3 | Wed 2 Dec · heart rate | Oscilloscope Math (Canvas re-implementation) | Mark v4 (2.3 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aef0465c46febbe5a3407` / `6b0aef054068efb1e84e4ca0` (scheduled, 2026-12-03 00:00 UTC = 7 PM ET; drafts deleted) |
+| E4 | Thu 3 Dec · BP morning vs night | Swiss Motion | Roxie v4 (2.3 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aef09dabe39f90770aa1a` / `6b0aef0a4068efb1e84e4cbb` (scheduled, 2026-12-04 00:00 UTC = 7 PM ET; drafts deleted) |
+| E5 | Fri 4 Dec · pulse oximeter | Blueprint (Canvas) | Roxie v4 (2.3 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aef0fdabe39f90770aa2f` / `6b0aef110c83329a8b00842f` (scheduled, 2026-12-05 00:00 UTC = 7 PM ET; drafts deleted) |
+| E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark v4 (2.07 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aef140093135448ac951f` / `6b0aef1665c46febbe5a342a` (scheduled, 2026-12-06 00:00 UTC = 7 PM ET; drafts deleted) |
+| E7 | Sun 6 Dec · body clock | Mid-century Cartoon | Mark v4 (2.07 cr) | ✅ **approved 28 Nov → scheduled** | `6b0aef1a0c83329a8b008465` / `6b0aef1cdabe39f90770aaa0` (scheduled, 2026-12-07 00:00 UTC = 7 PM ET; drafts deleted) |
 
 Notes: Wikimedia (chalk recordings) is blocked from this environment → foley synthesized in numpy. Higgsfield calls are pre-approved in `.claude/settings.json` (owner, 28 Nov). Number aliases for the critique: `--alias "...,120=one twenty,80=eighty"`.
 

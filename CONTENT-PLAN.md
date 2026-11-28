@@ -76,7 +76,7 @@ A second daily slot, owner-approved 28 Nov: 30-second lessons (an exception to t
 | Sat 5 Dec | Cuff set-up (why readings don't match) | Instruction Manual | `opuscar/eve6-cuff-setup/` |
 | Sun 6 Dec | Late nights and your body clock | Mid-century Cartoon | `opuscar/eve7-body-clock/` |
 
-All seven are Zernio drafts awaiting the owner's review (IDs in `opuscar/STATUS.md`).
+All seven approved by the owner on 28 Nov and scheduled for 7 PM ET (IDs in `opuscar/STATUS.md`).
 
 ## Production plan (v2, fallback): Remotion + Higgsfield
 
