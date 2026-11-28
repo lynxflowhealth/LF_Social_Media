@@ -42,7 +42,7 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 | E3 | Wed 2 Dec · heart rate | Oscilloscope Math (Canvas re-implementation) | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a70c8e98f0be5c6e7cba7` / `6b0a70ca3b985d7fb47e3062` (draft, 2026-12-03 00:00 UTC) |
 | E4 | Thu 3 Dec · BP morning vs night | Swiss Motion | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a71c97881834d5a740466` / `6b0a71cb7881834d5a74046d` (draft, 2026-12-04 00:00 UTC) |
 | E5 | Fri 4 Dec · pulse oximeter | Blueprint (Canvas) | Roxie v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a736f7a486098c44ec149` / `6b0a7370ca4442749e2855d9` (draft, 2026-12-05 00:00 UTC) |
-| E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark | ⏳ | |
+| E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark v4 (2.07 cr) | ✅ made, **awaiting owner review** | `6b0a74e0814da01f1a3d8fde` / `6b0a74e2230d3483fa7ed479` (draft, 2026-12-06 00:00 UTC) |
 | E7 | Sun 6 Dec · body clock | Mid-century Cartoon | Mark | ⏳ | |
 
 Notes: Wikimedia (chalk recordings) is blocked from this environment → foley synthesized in numpy. Higgsfield calls are pre-approved in `.claude/settings.json` (owner, 28 Nov). Number aliases for the critique: `--alias "...,120=one twenty,80=eighty"`.
