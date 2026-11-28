@@ -11,10 +11,7 @@
       "Bash(node core/render/video.mjs:*)",
       "Bash(node core/render/events.mjs:*)",
       "Bash(sh core/render/mux.sh:*)",
-      "mcp__Higgsfield__estimate_audio_cost",
-      "mcp__Higgsfield__generate_audio",
-      "mcp__Higgsfield__jobs_wait",
-      "mcp__Higgsfield__list_voices"
+      "mcp__Higgsfield__*"
     ]
   }
 }

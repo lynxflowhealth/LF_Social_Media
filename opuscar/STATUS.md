@@ -33,6 +33,20 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 
 **Reaching Zernio from a cloud session:** the Zernio API key is a network secret on the "Social_media_agent" environment (host `mcp.zernio.com`). The Zernio plugin may show as disconnected; call the server directly with `.claude/skills/lynxflow-content-review/scripts/zernio_pull.py`'s `rpc()` / `tool()` (bearer `proxy-injected`).
 
+## Evening teaching series (30 s, 7 PM ET = 00:00 UTC next day) — scripts approved 28 Nov, see `opuscar/EVENING-SCRIPTS.md`
+
+| # | Evening | Style | Voice | Status | Zernio drafts (IG / YT) |
+|---|---|---|---|---|---|
+| E1 | Mon 30 Nov · BP numbers | Chalkboard | Mark v4 (2.3 cr) | ✅ made, **awaiting owner review** | `6b0a6a517ceb2676da6b2a11` / `6b0a6a537ceb2676da6b2a25` (draft, 2026-12-01 00:00 UTC) |
+| E2 | Tue 1 Dec · cellular device → web app | Transit Map | Roxie | ⏳ | |
+| E3 | Wed 2 Dec · heart rate | Oscilloscope Math | Mark | ⏳ | |
+| E4 | Thu 3 Dec · BP morning vs night | Swiss Motion | Roxie | ⏳ | |
+| E5 | Fri 4 Dec · pulse oximeter | Blueprint | Roxie | ⏳ | |
+| E6 | Sat 5 Dec · cuff setup | Instruction Manual | Mark | ⏳ | |
+| E7 | Sun 6 Dec · body clock | Mid-century Cartoon | Mark | ⏳ | |
+
+Notes: Wikimedia (chalk recordings) is blocked from this environment → foley synthesized in numpy. Higgsfield calls are pre-approved in `.claude/settings.json` (owner, 28 Nov). Number aliases for the critique: `--alias "...,120=one twenty,80=eighty"`.
+
 ## Routine
 
 Use the **`opuscar` skill** (`.claude/skills/opuscar/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).

@@ -1,0 +1,7 @@
+What your blood pressure numbers mean — LynxFlow Health (evening lesson 1), made fully in code with the Lemo-Opuscar library, style "Chalkboard" (Sketch & Board).
+Picture: Canvas 2D chalk engine, board, wall and post pass adapted from the Lemo-Opuscar Chalkboard demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE): js/chalk.js, hand.js, r2d.js, post.js, props.js (front glow removed), stage.js (one tall board), app.js (vertical compositor); film.js written for this film.
+Sound: chalk foley, felt wipe, heartbeat, shutter and score (nylon pluck, marimba, pizzicato) synthesized in numpy (mix.py); no recordings.
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job a3efb1a7-f030-4a5c-942d-e8f39f6b08a2, 2.3 credits); five lines eased 0.84–0.94x and levels matched with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+Fonts: EMS Delight and EMS Casual Hand single-line SVG fonts (SIL OFL 1.1, fonts/OFL-EMS.txt); Patrick Hand (SIL OFL 1.1, Google Fonts) for subtitles.
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general education (normal adult BP under 120/80 mmHg, American Heart Association); not medical advice; no clinical-outcome claims.
