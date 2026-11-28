@@ -1,0 +1,6 @@
+How your reading travels — LynxFlow Health (evening lesson 2), made fully in code with the Lemo-Opuscar library, style "Transit Map" (Data & Maps).
+Picture: film.js (engine) and gl.js (paper sheet, light, depth of field) from the Lemo-Opuscar Transit Map demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE), with the camera made aspect-aware for a vertical 1080x1920 frame and a subtitle hook added; net.js and timeline.js written for this film. An explanatory diagram, not a map of any real network.
+Sound: station chime, tuned percussion, ostinato, felt-tip glide, stamps and clicks synthesized in numpy (mix.py).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Roxie, one take (job 17adeb69-7e04-40a0-b166-9b0654409894, 2.3 credits); four short lines eased 0.9–0.95x and levels matched with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+Font: Inter (SIL OFL 1.1, fonts/OFL-Inter.txt). Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: how LynxFlow cellular-connected devices send readings (wording confirmed by the owner, 28 Nov 2026): a cellular chip in the device, no Wi-Fi or phone pairing, the mobile network to a secure cloud server, the LynxFlow web app, shared with people the user chooses.
