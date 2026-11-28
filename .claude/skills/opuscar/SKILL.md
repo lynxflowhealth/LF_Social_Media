@@ -59,7 +59,7 @@ Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line 
 - **Draft** (always, right after making a video):
   `python3 .claude/skills/opuscar/scripts/zernio_post.py draft <video.mp4> --at <YYYY-MM-DD>T13:00:00Z --caption "<post caption from scripts.ts>" --title "<YouTube title> #shorts"`
   (8:00 AM ET weekdays for now; Instagram + YouTube.)
-- **Schedule** only when the owner says yes to *that* video: `zernio_post.py schedule ...` (same arguments), then delete that video's drafts only if the owner asks (`zernio_post.py delete <ids>`).
+- **Schedule** only when the owner says yes to *that* video: `zernio_post.py schedule ...` (same arguments), then delete that video's now-duplicate drafts (`zernio_post.py delete <ids>`) — approval moves a draft to scheduled. A bare "approved" applies to the video just delivered only; ask about any others.
 - **Status** for the owner: `zernio_post.py status` → summarise which posts are scheduled (date, platform) and which drafts are pending approval.
 
 ## Lessons

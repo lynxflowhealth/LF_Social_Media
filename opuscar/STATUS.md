@@ -10,7 +10,7 @@ Last updated: 27 Nov 2026 (session `claude/funny-brahmagupta-cvhb2d`). Owner's r
 | 2 | Friday "The evening dose" — Manga Panels (Higgsfield drawings) | ✅ done, in Zernio as drafts |
 | 3 | CONTENT-PLAN.md / CLAUDE.md / README: Opuscar preferred, favored categories, OpenAI image generator over Higgsfield | ✅ committed |
 | 4 | Tuesday "Your devices don't talk" — Circuit Board (Light & Lines), full code | ✅ re-voiced with ElevenLabs (Higgsfield `text2speech_v2`, voice Mark, 0.9 credits), checked with `opuscar/tools/vo_critique.py` (no flags), picture re-timed to the take; `tue-devices.mp4` 20.5 s, 30 fps, −14.0 LUFS |
-| 5 | Saturday "Do you own…?" — Sketchnote (Sketch & Board), full code, ElevenLabs v4 Roxie (1.61 credits), owner-approved script | ✅ `opuscar/sat-devices-quiz/sat-devices-quiz.mp4` 21 s; Zernio **drafts** IG `6b0a5f3b7ceb2676da6b1407` / YT `6b0a5f3c7ceb2676da6b140b` dated Sat 5 Dec 13:00 UTC, waiting for approval |
+| 5 | Saturday "Do you own…?" — Sketchnote (Sketch & Board), full code, ElevenLabs v4 Roxie (1.61 credits), owner-approved script | ✅ `opuscar/sat-devices-quiz/sat-devices-quiz.mp4` 21 s; approved → **scheduled** IG `6b0a5fbdab7264fe9cd24ef3` / YT `6b0a5fc0ab7264fe9cd24f07`, Sat 5 Dec 13:00 UTC (8 AM ET) |
 | 6 | Tuesday: owner approved → **scheduled** IG `6b09c725ac132e16a42d5a87` + YT `6b09c73022cbd75b9c7a4094`, Tue 1 Dec 13:00 UTC. Saturday: owner will finish it in the evening; then draft for Sat 5 Dec | 🟡 |
 | 7 | Commit and push | ongoing |
 

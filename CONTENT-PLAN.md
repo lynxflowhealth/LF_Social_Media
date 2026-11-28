@@ -60,7 +60,7 @@ The full routine, step by step, is the **`opuscar` skill** (`.claude/skills/opus
 | Tue | Your devices don't talk | Circuit Board (Light & Lines); ElevenLabs voice; **approved and scheduled** for 1 Dec 8 AM ET | `opuscar/tue-devices/` |
 | Wed | Steps and your pulse | Data Storytelling (Data & Maps) | `opuscar/wed-steps-pulse/` |
 | Fri | The evening dose | Manga Panels (Cartoons; Higgsfield drawings, made before the code-first rule) | `opuscar/fri-missed-doses/` |
-| Sat | Do you own…? (device question chain → "Never." → one timeline → comment your number) | Sketchnote (Sketch & Board); ElevenLabs v4 Roxie; draft for 5 Dec | `opuscar/sat-devices-quiz/` |
+| Sat | Do you own…? (device question chain → "Never." → one timeline → comment your number) | Sketchnote (Sketch & Board); ElevenLabs v4 Roxie; **approved and scheduled** for 5 Dec 8 AM ET | `opuscar/sat-devices-quiz/` |
 
 ## Production plan (v2, fallback): Remotion + Higgsfield
 
