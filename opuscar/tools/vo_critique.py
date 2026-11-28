@@ -11,7 +11,7 @@ Writes a JSON of the line spans (for placing captions and picture cues) and exit
 
 usage: python vo_critique.py TAKE.mp3 LINES.json OUT.json [--offset 0.15] [--alias "linksflow=lynxflow,links flow=lynxflow"]
 LINES.json = [{"id": "l1", "text": "..."}, ...]   (the on-screen spelling; the voice text may differ)
-Pace range: 3.0–6.0 syllables/s (natural speech). Loudness: each line within ±3 dB of the median. Gaps: 0.25–1.4 s between lines.
+Pace range: 3.0–6.0 syllables/s (natural speech), checked on lines of 5+ syllables. Fix flags with vo_fix.py. Loudness: each line within ±3 dB of the median. Gaps: 0.25–1.4 s between lines.
 Run it with the Lemo-Opuscar venv (faster-whisper): $LIB/.venv/bin/python vo_critique.py ...
 Run it twice: on the raw take (fix pace with a local atempo on one line, trim tails) and on the finished film (offset 0)
 to confirm every word still reads over the music. On a finished film the 'stray sound' flag only means the score rings on.
@@ -85,7 +85,7 @@ for n_, o in enumerate(out):
     gap = (nxt - o['end']) if nxt is not None else None; o['gap_after'] = None if gap is None else round(gap, 2)
     d = o['rms_db'] - med
     f = []
-    if not 3.0 <= o['sps'] <= 6.0: f.append('pace')
+    if sum(syl(w) for w in canon(o['text'])) >= 5 and not 3.0 <= o['sps'] <= 6.0: f.append('pace')   # short lines are too short to time
     if abs(d) > 3: f.append('level')
     if o['match'] < 0.9: f.append('words')
     if gap is not None and not 0.25 <= gap <= 1.4: f.append('gap')

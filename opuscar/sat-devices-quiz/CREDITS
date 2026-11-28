@@ -1,0 +1,8 @@
+Do you own…? — LynxFlow Health (Saturday short), made in code with the Lemo-Opuscar library, style "Sketchnote".
+
+Page, pens, marker, lettering, camera, score and foley: made in code (Canvas 2D, numpy synthesis). engine.part.js and glyphs.json
+  are copied from the Lemo-Opuscar Sketchnote demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE); page.js and mix.py are this film's own.
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Roxie, one take (job 4297fbc2-3da0-4858-8e4f-f85905d5bea8, 1.61 credits);
+  line levels matched and line 1 eased 0.88x locally with opuscar/tools/vo_fix.py, checked with opuscar/tools/vo_critique.py.
+Fonts: Kalam Bold, Patrick Hand — SIL Open Font License 1.1 (fonts/OFL-*.txt), from google/fonts.
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health. Hook modelled on the owner's reference (triple hook + comment tactics).

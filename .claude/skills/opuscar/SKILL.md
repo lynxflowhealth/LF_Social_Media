@@ -36,7 +36,7 @@ From the owner's favored Opuscar categories only: Painting & Illustration · Ske
 ```
 $LIB/.venv/bin/python opuscar/tools/vo_critique.py <project>/vo/take1.mp3 <project>/lines.json <project>/vo/take1_critique.json --offset 0.15
 ```
-Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line (±3 dB), word match (sound-alikes like "Links flow" = LynxFlow are allowed); plus LUFS, true peak, stray sound after the last word. Fix flags **locally**: slow a rushed line with `atempo` 0.85–0.95 on just that span, trim tails, then rerun until it reports `flags: none`. Only regenerate (more credits) if words are wrong or the read is bad. Write the line spans to `vo/timing.json` (`{id: {t, d}}`) for captions and picture cues.
+Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line (±3 dB), word match (sound-alikes like "Links flow" = LynxFlow are allowed); plus LUFS, true peak, stray sound after the last word. Fix flags **locally** with `opuscar/tools/vo_fix.py <take> <critique.json> <out.wav> --level --slow l1=0.9 --trim-tail` (level-matches every line to the median, eases a rushed line, trims the tail), then rerun the critique until it reports `flags: none`. Pace is only judged on lines of 5+ syllables. Only regenerate (more credits) if words are wrong or the read is bad. Write the line spans to `vo/timing.json` (`{id: {t, d}}`) for captions and picture cues.
 
 ## 5. Picture, timed to the take
 
@@ -64,6 +64,7 @@ Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line 
 
 ## Lessons
 
+- Pen/foley noise can mask a soft consonant over the mix (Saturday: "cuff" heard as "cut"): duck foley ~12 dB under the voice and keep ticks/scratches off key words.
 - Kokoro garbled words ("Missed doses" → "Ms. Doses"); ElevenLabs takes run naturally but can rush one line — the critique catches it.
 - Check every generated image for extra limbs, lettering and stray spot colour (Friday's call panel had three hands).
 - `posts_update scheduled_for` on a draft keeps it a draft; `posts_create` with `schedule_minutes` then `posts_update scheduled_for` sets an exact scheduled time.

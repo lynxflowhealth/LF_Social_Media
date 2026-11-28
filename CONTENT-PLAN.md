@@ -49,7 +49,7 @@ The full routine, step by step, is the **`opuscar` skill** (`.claude/skills/opus
   - Data & Maps
 - **Format:** vertical 1080×1920, 24 fps, ~20 s (max 25), ~45–50 spoken words, captions burned in, −14 LUFS, LynxFlow logo in every video.
 - **Voice:** ElevenLabs **v4** through Higgsfield (`elevenlabs_v4`, owner's choice from 27 Nov), the whole script as **one take** (~1.4 credits for 20 s; `text2speech_v2` + `variant: elevenlabs` is the cheaper fallback at ~0.9). Male days: preset "Mark"; female days: "Roxie". Write the brand as "Linksflow" in the voice text so it is said as one word; "LynxFlow" on screen. Not the offline Kokoro voice (owner didn't like it).
-- **Voice check: [`opuscar/tools/vo_critique.py`](opuscar/tools/vo_critique.py)** (local, no Higgsfield credits). It lines the take up against the script with Whisper word timings and reports per line: start/end, gap, pace (3–6 syllables/s), loudness against the other lines (±3 dB), word match; plus LUFS, true peak and stray sound after the last word. Run it on the raw take, fix flags locally (slow one rushed line with `atempo`, trim tails), run it again, use its line spans for captions and picture cues, and run it once more on the finished film. Example: `$LIB/.venv/bin/python opuscar/tools/vo_critique.py vo/take1_edit.wav lines.json vo/critique.json --offset 0.15`.
+- **Voice check: [`opuscar/tools/vo_critique.py`](opuscar/tools/vo_critique.py)** (local, no Higgsfield credits). It lines the take up against the script with Whisper word timings and reports per line: start/end, gap, pace (3–6 syllables/s), loudness against the other lines (±3 dB), word match; plus LUFS, true peak and stray sound after the last word. Run it on the raw take, fix flags locally with [`opuscar/tools/vo_fix.py`](opuscar/tools/vo_fix.py) (`--level` matches line loudness, `--slow l1=0.9` eases a rushed line, `--trim-tail`), run it again, use its line spans for captions and picture cues, and run it once more on the finished film. Example: `$LIB/.venv/bin/python opuscar/tools/vo_critique.py vo/take1_edit.wav lines.json vo/critique.json --offset 0.15`.
 - **Checks before upload:** `vo_critique.py` reports no flags; voice about 10 dB over the music (15–18 dB in Circuit Board); no black frames; −14 LUFS; nothing on screen claims a clinical outcome; illustrative data is labelled.
 - **Where:** each video is a project folder in `opuscar/<day>-<topic>/` with `TREATMENT.md`, `CREDITS`, `build.sh` and the source. Renders, audio and generated images are git-ignored.
 - **Upload:** to Zernio as **drafts** dated for their posting day (8:00 AM ET on weekdays for now), Instagram + YouTube. Never scheduled or published without the owner's approval of that specific video.
@@ -60,7 +60,7 @@ The full routine, step by step, is the **`opuscar` skill** (`.claude/skills/opus
 | Tue | Your devices don't talk | Circuit Board (Light & Lines); ElevenLabs voice; **approved and scheduled** for 1 Dec 8 AM ET | `opuscar/tue-devices/` |
 | Wed | Steps and your pulse | Data Storytelling (Data & Maps) | `opuscar/wed-steps-pulse/` |
 | Fri | The evening dose | Manga Panels (Cartoons; Higgsfield drawings, made before the code-first rule) | `opuscar/fri-missed-doses/` |
-| Sat | The weekend health check | Sketchnote (Sketch & Board) | `opuscar/sat-weekly-check/` |
+| Sat | Do you own…? (device question chain → "Never." → one timeline → comment your number) | Sketchnote (Sketch & Board); ElevenLabs v4 Roxie; draft for 5 Dec | `opuscar/sat-devices-quiz/` |
 
 ## Production plan (v2, fallback): Remotion + Higgsfield
 
