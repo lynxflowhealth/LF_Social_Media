@@ -11,8 +11,15 @@ sys.path.insert(0, os.path.join(LIB, 'core', 'audio'))
 from sfx import SR, t_, env_exp, bp, lp, hp, noise, norm, add, compress, whoosh, thump, heartbeat
 
 EV = json.load(open(os.path.join(HERE, 'events.json')))['ev']
-B = 60 / 160; DUR = 54 * B; N = int((DUR + .4) * SR)
-Bt = lambda n: n * B
+B = 60 / 160
+# the score is written on the picture's 160 BPM grid; warp.json maps it onto the film (the ElevenLabs take)
+WJ = json.load(open(os.path.join(HERE, 'warp.json'))); WP = WJ['pts']
+def unwarp(t):
+    for a, b in zip(WP, WP[1:]):
+        if t <= b[1]: return a[0] + (b[0] - a[0]) * (t - a[1]) / ((b[1] - a[1]) or 1)
+    return WP[-1][0]
+DUR = WJ['film_dur']; N = int((DUR + .4) * SR)
+Bt = lambda n: unwarp(n * B)
 mus = np.zeros((N, 2)); drm = np.zeros((N, 2)); fx = np.zeros((N, 2)); amb = np.zeros((N, 2)); vox = np.zeros((N, 2))
 mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
 db = lambda x: 10 ** (x / 20)
@@ -52,7 +59,7 @@ def keys(ns, d, v=1.):       # soft electric-piano-ish chord for the calm panel
 
 E, G, Am, C, D, Bn = 40, 43, 45, 48, 50, 47
 # 0–8: the clock alone (b0–3), then a soft low E under the couch panel
-for i in range(8): A(drm, tick(i % 2 == 0), Bt(i), .5 if i < 3 else .35, -.25 if i % 2 == 0 else .25)
+for i in range(8): A(drm, tick(i % 2 == 0), Bt(i), .22 if i < 3 else .3, -.25 if i % 2 == 0 else .25)
 A(mus, bass(E - 12, Bt(5)), Bt(3), .35)
 # 8–22: quiet cue: palm-muted eighths, bass, kick/snare, ticks as the hats
 prog = [E, E, C, D, E, E, Am, Bn]
@@ -127,20 +134,21 @@ A(amb, tv * db(-42), Bt(3), 1., -.4)
 d = Bt(10); tt = t_(d); kit = lp(noise(d), 1200) * np.minimum(1, tt / .6) * np.minimum(1, (d - tt) / .8); A(amb, kit * db(-46), Bt(37))
 
 # ── narration ──
-lines = json.load(open(os.path.join(HERE, 'lines.json'))); vm = np.zeros(N)
-for L in lines:
-    y, sr = sf.read(os.path.join(HERE, 'voices', L['id'] + '.wav'))
-    if y.ndim > 1: y = y.mean(1)
-    if sr != SR: y = np.interp(np.arange(int(len(y) * SR / sr)) * sr / SR, np.arange(len(y)), y)
-    y = compress(y / np.abs(y).max() * .8, thr=.2, ratio=3.0); y = y / np.abs(y).max() * .9
-    A(vox, y, L['t']); a = int(L['t'] * SR); vm[a:a + len(y)] = 1
+# one ElevenLabs take (vo/take1_edit.wav: Mark, fixed with opuscar/tools/vo_fix.py, checked with vo_critique.py) at 0.15 s
+vm = np.zeros(N)
+y, sr = sf.read(os.path.join(HERE, 'vo', 'take1_edit.wav'))
+if y.ndim > 1: y = y.mean(1)
+if sr != SR: y = np.interp(np.arange(int(len(y) * SR / sr)) * sr / SR, np.arange(len(y)), y)
+y = compress(y / np.abs(y).max() * .8, thr=.25, ratio=2.5); y = y / np.abs(y).max() * .9
+A(vox, y, 0.15)
+for L in json.load(open(os.path.join(HERE, 'vo', 'timing.json'))).values(): a = int(L['t'] * SR); vm[a:a + int((L['d'] + 0.1) * SR)] = 1
 blk = 48; o = np.zeros(N // blk + 1); v = 0.
 for i in range(len(o)):
     x = vm[i * blk:(i + 1) * blk].max() if i * blk < N else 0
     c = np.exp(-blk / (.05 * SR)) if x > v else np.exp(-blk / (.25 * SR)); v = x + (v - x) * c; o[i] = v
 duck = np.repeat(o, blk)[:N]
 music = (mus + drm) * (1 - duck * (1 - db(-12)))[:, None]
-mix = music * db(-6) + fx * db(-3) + amb + vox
+mix = music * db(-6) + fx * db(-3) * (1 - duck * (1 - db(-8)))[:, None] + amb + vox
 # the freeze and the silence: music stops at beat 24, everything is silent 25–26
 i24 = int(Bt(24) * SR); mix[i24:int(Bt(26) * SR)] -= (music * db(-6))[i24:int(Bt(26) * SR)]
 i0, i1, nf = int(Bt(25) * SR), int(Bt(26) * SR) - 120, 240

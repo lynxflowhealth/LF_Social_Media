@@ -29,13 +29,13 @@ if a.level:
         if i: ramp[:r] = np.linspace(1 if i == 0 else 10 ** ((med - L[i - 1]['rms_db']) / 20), g, r)
         segs[i] *= ramp
         print(f"{l['id']}: {20 * np.log10(g):+.1f} dB")
-slow = dict(s.split('=') for s in a.slow)
+if a.trim_tail:
+    end = int((L[-1]['end'] - (cuts[-2] / SR) + 0.12) * SR); s = segs[-1][:end]; n = int(0.08 * SR); s[-n:] *= np.linspace(1, 0, n); segs[-1] = s
+slow = dict(s.split('=') for s in a.slow)   # trim first: the spans refer to the unstretched take
 for i, l in enumerate(L):
     if l['id'] in slow:
         f = float(slow[l['id']]); segs[i].astype(np.float32).tofile('/tmp/_vofix.f32')
         out = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '/tmp/_vofix.f32', '-af', f'atempo={f:.4f}', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
         segs[i] = np.frombuffer(out, np.float32).astype(np.float64); print(f"{l['id']}: slowed to {f:.2f}x")
-if a.trim_tail:
-    end = int((L[-1]['end'] - (cuts[-2] / SR) + 0.12) * SR); s = segs[-1][:end]; n = int(0.08 * SR); s[-n:] *= np.linspace(1, 0, n); segs[-1] = s
 y = np.concatenate(segs); y = y / max(1e-9, np.abs(y).max()) * 0.9
 sf.write(a.out, y.astype(np.float32), SR); print(f"wrote {a.out}: {len(y) / SR:.2f} s")

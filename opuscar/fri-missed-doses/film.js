@@ -23,7 +23,7 @@ function words(L) {
 // ── caption: a narration box at the bottom (paper box, ink border, offset ink shadow), words ink in on the voice ──
 function caption(t) {
   for (let i = 0; i < LINES.length; i++) {
-    const L = LINES[i], nx = LINES[i + 1], t1 = nx ? nx.t - .05 : DUR;
+    const L = LINES[i], nx = LINES[i + 1], t1 = nx ? nx.t - .05 : (window.DUR || DUR);
     if (t < L.t - .04 || t > t1) continue;
     const ws = words(L), size = 44, maxW = 880, lh = size * 1.22;
     X.save(); X.setTransform(1, 0, 0, 1, 0, 0);
@@ -244,7 +244,7 @@ function S9(t) {
 
 const SCENES = [[0, S1], [b(3), S2], [b(8), S3], [b(16), S4], [b(22), S5], [b(26), S6], [b(33), S7], [b(37), S8], [b(47), S9]];
 const FLASHES = [[b(3), false], [b(16), true], [b(22), true], [b(26), false]];
-function render(t) {
+function render(t, tf = t) {
   TX.length = 0;
   X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over';
   let fn = S1; for (const [t0, f] of SCENES) if (t >= t0) fn = f;
@@ -252,7 +252,7 @@ function render(t) {
   X.setTransform(1, 0, 0, 1, 0, 0);
   for (const [at, inv] of FLASHES) if (flash(t, at, inv)) { TX.length = 0; break; }
   X.setTransform(1, 0, 0, 1, 0, 0);
-  caption(t);
+  caption(tf);
   grain();
 }
 
@@ -276,17 +276,22 @@ function buildEvents() {
 
 (async () => {
   LINES = await (await fetch('lines.json')).json();
-  try { const d = await (await fetch('voices/dur.json')).json(); LINES.forEach(L => L.d = d[L.id]); } catch { }
-  try { WORDS = await (await fetch('voices/words.json')).json(); } catch { }
-  window.DUR = DUR;
+  // the ElevenLabs take (vo/take1_edit.wav, checked with opuscar/tools/vo_critique.py): captions follow its line spans
+  const TM = await (await fetch('vo/timing.json')).json(); LINES.forEach(L => { L.t = TM[L.id].t; L.d = TM[L.id].d; });
+  WORDS = {};
+  // the picture is on a 160 BPM grid cut to an earlier voice: map film time -> picture time through warp.json
+  const WJ = await (await fetch('warp.json')).json(), WP = WJ.pts;
+  const pw = (t, A, B_) => { for (let i = 0; i < WP.length - 1; i++) { const a = WP[i], b2 = WP[i + 1]; if (t <= b2[A]) return a[B_] + (b2[B_] - a[B_]) * (t - a[A]) / ((b2[A] - a[A]) || 1); } return WP.at(-1)[B_]; };
+  const warp = t => pw(t, 0, 1), unwarp = t => pw(t, 1, 0);
+  window.DUR = WJ.film_dur;
   await Promise.all(['couch', 'box', 'morning', 'eyes', 'phone', 'dinner', 'call'].map(load));
   for (const [n, f] of [['logo', 'lynxflow-wordmark'], ['icon', 'lynxflow-icon']]) await new Promise(r => { const im = new Image(); im.onload = () => { IMG[n] = im; r(); }; im.onerror = r; im.src = `img/${f}.png`; });
   for (const f of [`900 40px ${SERIF}`, `600 40px ${SERIF}`, `900 40px ${SANS}`, '40px Dela', 'italic 800 40px Barlow', '600 40px Barlow']) await document.fonts.load(f, 'チクタクグーシンハッピゴaA');
   await document.fonts.ready;
   if (IMG.phone) IMG.phoneH = halo(IMG.phone, 12);
   makeGrain();
-  window.EV = buildEvents();
+  window.EV = buildEvents().map(e => ({ ...e, t: +unwarp(e.t).toFixed(4) }));
   window.TEXTS = () => TX.slice();
-  window.render = render;
+  window.render = tf => render(warp(tf), tf);
   window.READY = true;
 })();

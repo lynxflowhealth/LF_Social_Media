@@ -1,0 +1,98 @@
+{
+ "take": "/home/user/LF_Social_Media/opuscar/fri-missed-doses/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 19.409,
+ "lufs": -20.6,
+ "true_peak": -4.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Most missed doses happen at the same time each day.",
+   "start": 0.0,
+   "end": 2.92,
+   "film_start": 0.15,
+   "film_end": 3.07,
+   "words": 10,
+   "wps": 3.42,
+   "sps": 4.45,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.74
+  },
+  {
+   "id": "l2",
+   "text": "Monday night. Tuesday night. Wednesday night.",
+   "start": 3.66,
+   "end": 6.46,
+   "film_start": 3.81,
+   "film_end": 6.61,
+   "words": 6,
+   "wps": 2.14,
+   "sps": 3.57,
+   "rms_db": -21.1,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l3",
+   "text": "Often it's the evening, not the morning.",
+   "start": 7.18,
+   "end": 9.32,
+   "film_start": 7.33,
+   "film_end": 9.47,
+   "words": 7,
+   "wps": 3.27,
+   "sps": 5.14,
+   "rms_db": -21.2,
+   "match": 1.0,
+   "gap_after": 0.86
+  },
+  {
+   "id": "l4",
+   "text": "LynxFlow spots the pattern and suggests a better reminder time.",
+   "start": 10.18,
+   "end": 13.22,
+   "film_start": 10.33,
+   "film_end": 13.37,
+   "words": 10,
+   "wps": 3.29,
+   "sps": 5.26,
+   "rms_db": -19.7,
+   "match": 1.0,
+   "gap_after": 0.66
+  },
+  {
+   "id": "l5",
+   "text": "Talk to your doctor before changing when you take medication.",
+   "start": 13.88,
+   "end": 16.1,
+   "film_start": 14.03,
+   "film_end": 16.25,
+   "words": 10,
+   "wps": 4.5,
+   "sps": 7.21,
+   "rms_db": -18.7,
+   "match": 1.0,
+   "gap_after": 1.0
+  },
+  {
+   "id": "l6",
+   "text": "Morning or evening? Which one do you forget?",
+   "start": 17.1,
+   "end": 19.0,
+   "film_start": 17.25,
+   "film_end": 19.15,
+   "words": 8,
+   "wps": 4.21,
+   "sps": 6.32,
+   "rms_db": -20.2,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l5: pace",
+  "l6: pace",
+  "stray sound after the last word (0.41 s at -31 dB): trim it"
+ ]
+}

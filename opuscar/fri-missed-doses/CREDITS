@@ -4,7 +4,9 @@ Drawings: generated with Higgsfield (Nano Banana 2, 2K), from the prompts in pro
   character and an original pill-organiser design. Screened into manga tone by tools/prep.py (adapted from the library).
 Panels, lettering, phone UI, camera, score, foley and ambience: made in code (Canvas 2D, numpy synthesis). kit.js, prep.py and the
   instrument voices in mix.py are adapted from the Lemo-Opuscar Manga Panels demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE).
-Voice: Kokoro-82M (kokoro-onnx), voice am_michael — Apache-2.0. Speech check: faster-whisper base.en.
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job 08b25493-6ab3-48e0-a848-d12b43161bad, 1.84 credits);
+  levels matched, the doctor line eased 0.82x and the last line 0.88x locally with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+  The picture's 160 BPM grid is mapped onto the take with warp.json. (Earlier version: Kokoro am_michael.)
 Fonts: Noto Serif, Noto Sans, Dela Gothic One, Barlow Condensed — SIL Open Font License 1.1 (fonts/*_OFL.txt), from google/fonts.
 Logo: LynxFlow Health wordmark and icon (public/brand/), owned by LynxFlow Health.
 Content: general tip, not medical advice; the film tells viewers to talk to their doctor before changing medication timing.
