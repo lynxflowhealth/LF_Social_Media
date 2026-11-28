@@ -73,3 +73,8 @@ The owner doesn't want tool-permission prompts for this routine. `.claude/settin
 - Check every generated image for extra limbs, lettering and stray spot colour (Friday's call panel had three hands).
 - `posts_update scheduled_for` on a draft keeps it a draft; `posts_create` with `schedule_minutes` then `posts_update scheduled_for` sets an exact scheduled time.
 - Don't widen the network yourself and then download over it without the owner's OK in chat (the auto-mode check blocks it).
+- Vertical frames: several library engines assume 1920×1080. Transit Map's camera needed an aspect-aware virtual window (see `opuscar/eve2-cellular/film.js`, `VW`/`VX0`). Manim- or WebGL-heavy demos (Oscilloscope Math, Blueprint) were re-implemented in Canvas 2D on the style's grammar; that is faster and renders well without a GPU.
+- Wikimedia (the Chalkboard chalk recordings) is blocked from this environment. Synthesize foley in numpy instead (`eve1-bp-numbers/mix.py`).
+- Normalise any noise bed before adding it: an un-normalised `cumsum(noise)` bed once came out louder than the voice. Check "fx under voice" in the mix printout, which should be 30 dB or more below.
+- Whisper writes numbers as digits ("120 over 80"), splits hyphenated words ("Wi-Fi") and can misplace a pause inside the next word. Add `--alias` pairs, and check the waveform before "fixing" a gap.
+- For a take that runs long, `ffmpeg -af atempo=1.05` on the levelled take keeps it natural (evening 5).

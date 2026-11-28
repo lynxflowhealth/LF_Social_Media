@@ -62,6 +62,22 @@ The full routine, step by step, is the **`opuscar` skill** (`.claude/skills/opus
 | Fri | The evening dose | Manga Panels (Cartoons; Higgsfield drawings, made before the code-first rule) | `opuscar/fri-missed-doses/` |
 | Sat | Do you own…? (device question chain → "Never." → one timeline → comment your number) | Sketchnote (Sketch & Board); ElevenLabs v4 Roxie; **approved and scheduled** for 5 Dec 8 AM ET | `opuscar/sat-devices-quiz/` |
 
+### Evening teaching series (from 30 Nov 2026, 7 PM ET)
+
+A second daily slot, owner-approved 28 Nov: 30-second lessons (an exception to the 20–25 s rule, for this series only), each opening with a hook built on the owner's hook transcripts: name the topic and pull the viewer in, then a "But…" line, then a line that flips the expected answer, with a 3–5-word on-screen text hook. Scripts: `opuscar/EVENING-SCRIPTS.md`. All made fully in code; the evening voice is the opposite of that morning's voice.
+
+| Evening | Lesson | Style | Folder |
+|---|---|---|---|
+| Mon 30 Nov | What your BP numbers mean | Chalkboard | `opuscar/eve1-bp-numbers/` |
+| Tue 1 Dec | How a LynxFlow cellular device reaches the web app | Transit Map | `opuscar/eve2-cellular/` |
+| Wed 2 Dec | Resting heart rate | Oscilloscope Math | `opuscar/eve3-heart-rate/` |
+| Thu 3 Dec | BP morning vs night | Swiss Motion | `opuscar/eve4-bp-rhythm/` |
+| Fri 4 Dec | How a pulse oximeter works | Blueprint | `opuscar/eve5-pulse-ox/` |
+| Sat 5 Dec | Cuff set-up (why readings don't match) | Instruction Manual | `opuscar/eve6-cuff-setup/` |
+| Sun 6 Dec | Late nights and your body clock | Mid-century Cartoon | `opuscar/eve7-body-clock/` |
+
+All seven are Zernio drafts awaiting the owner's review (IDs in `opuscar/STATUS.md`).
+
 ## Production plan (v2, fallback): Remotion + Higgsfield
 
 The week is split by cost:

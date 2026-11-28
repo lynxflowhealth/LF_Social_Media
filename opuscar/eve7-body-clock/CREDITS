@@ -1,0 +1,5 @@
+Monday sends the bill — LynxFlow Health (evening lesson 7), made fully in code in the style "Mid-century Cartoon" (Cartoons) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). engine/toon.js and engine/chars.js (the presenter) copied from the demo; film.js written for this film (night, body clock, the bill, light, screens, the week strip, the steady wake-up, end card).
+Content: general sleep-hygiene education (the body clock is set by light; bright screens late delay sleepiness; shifting sleep on weekends is often called "social jet lag"; a steady wake time and morning light help). Not medical advice; no clinical-outcome claims.
+Sound: vibraphone, pizzicato walking bass, brushes, flute, stamp, slide whistle, room tone and clock tick synthesized in numpy (mix.py).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job f6c11c55-4269-4ed6-880e-d5b8903ec478, 2.07 credits); levels matched with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+Fonts: Oleo Script, Alfa Slab One, Jost (SIL OFL 1.1, fonts/OFL-*.txt). Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.

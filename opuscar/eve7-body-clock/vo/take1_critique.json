@@ -1,0 +1,111 @@
+{
+ "take": "vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 23.406,
+ "lufs": -19.8,
+ "true_peak": -4.1,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Going to bed late on the weekend feels harmless.",
+   "start": 0.0,
+   "end": 2.28,
+   "film_start": 0.15,
+   "film_end": 2.43,
+   "words": 9,
+   "wps": 3.95,
+   "sps": 4.82,
+   "rms_db": -18.1,
+   "match": 1.0,
+   "gap_after": 0.78
+  },
+  {
+   "id": "l2",
+   "text": "But your body runs on a clock of its own... and Monday morning is when it sends the bill.",
+   "start": 3.06,
+   "end": 7.34,
+   "film_start": 3.21,
+   "film_end": 7.49,
+   "words": 19,
+   "wps": 4.44,
+   "sps": 5.14,
+   "rms_db": -18.1,
+   "match": 1.0,
+   "gap_after": 0.76
+  },
+  {
+   "id": "l3",
+   "text": "That clock sets itself by light.",
+   "start": 8.1,
+   "end": 9.68,
+   "film_start": 8.25,
+   "film_end": 9.83,
+   "words": 6,
+   "wps": 3.8,
+   "sps": 4.43,
+   "rms_db": -20.6,
+   "match": 1.0,
+   "gap_after": 0.58
+  },
+  {
+   "id": "l4",
+   "text": "Bright screens late at night tell it it's still daytime, so sleepiness arrives later.",
+   "start": 10.26,
+   "end": 14.5,
+   "film_start": 10.41,
+   "film_end": 14.65,
+   "words": 14,
+   "wps": 3.3,
+   "sps": 4.72,
+   "rms_db": -19.2,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l5",
+   "text": "Shift it every weekend, and you get jet lag without the trip.",
+   "start": 15.2,
+   "end": 18.04,
+   "film_start": 15.35,
+   "film_end": 18.19,
+   "words": 12,
+   "wps": 4.23,
+   "sps": 5.63,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l6",
+   "text": "Keep your wake-up time steady, and get some morning light.",
+   "start": 18.76,
+   "end": 21.16,
+   "film_start": 18.91,
+   "film_end": 21.31,
+   "words": 11,
+   "wps": 4.58,
+   "sps": 5.42,
+   "rms_db": -20.1,
+   "match": 1.0,
+   "gap_after": 0.0
+  },
+  {
+   "id": "l7",
+   "text": "Comment your usual bedtime.",
+   "start": 21.16,
+   "end": 23.02,
+   "film_start": 21.31,
+   "film_end": 23.17,
+   "words": 4,
+   "wps": 2.15,
+   "sps": 3.76,
+   "rms_db": -17.9,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l6: gap",
+  "stray sound after the last word (0.39 s at -36 dB): trim it"
+ ]
+}
