@@ -9,6 +9,12 @@ ZERNIO_API_KEY.
   python3 zernio_post.py draft    VIDEO.mp4 --at 2026-12-05T13:00:00Z --caption "..." --title "... #shorts"
   python3 zernio_post.py schedule VIDEO.mp4 --at 2026-12-05T13:00:00Z --caption "..." --title "... #shorts"   # ONLY after the owner approves this video
   python3 zernio_post.py delete POST_ID [POST_ID ...]                                                       # ONLY when the owner asks
+  python3 zernio_post.py retag IG_POST_ID YT_POST_ID --caption "..." --ig-tags "..." --yt-tags "..."       # new hashtags on scheduled/draft posts
+
+Hashtags are per platform (owner's rule, 28 Nov 2026): pass the caption body without tags, plus --ig-tags and --yt-tags.
+  Instagram: 3-5 niche tags tied to the topic, always ending in #lynxflow (Instagram's own guidance is 3-5 relevant tags).
+  YouTube:   #Shorts first, then 2 topic tags (YouTube shows the first three above the title, and ignores all tags past 15).
+Never generic or off-topic tags (#funny, #fyp, #momlife). Any hashtags left at the end of --caption are stripped and replaced.
 
 draft/schedule post to Instagram (@lynxflowrtm) and YouTube (@lynxflowhealth); --at is UTC (8:00 AM ET = 13:00Z in winter).
 A draft keeps its date (posts_update scheduled_for) and stays a draft; the nightly review task reads that date.
@@ -43,10 +49,15 @@ def get(pid):
     return {'id': pid, 'status': st and st.group(1), 'at': sf and sf.group(1)[:16], 'platform': pl and pl.group(1), 'text': c and c.group(1)[:60]}
 
 
-def post(mode, path, at, caption, title):
+def compose(caption, tags):
+    body = re.sub(r'(\s+#\w+)+\s*$', '', caption.strip())
+    return body + ('\n\n' + tags.strip() if tags and tags.strip() else '')
+
+
+def post(mode, path, at, caption, title, tags):
     url = upload(path); when = datetime.fromisoformat(at.replace('Z', '+00:00'))
     for plat, acc in ACCOUNTS.items():
-        a = {'content': caption, 'platform': plat, 'account_id': acc, 'media_urls': url}
+        a = {'content': compose(caption, tags[plat]), 'platform': plat, 'account_id': acc, 'media_urls': url}
         if plat == 'youtube': a['title'] = title
         if mode == 'draft': a['is_draft'] = True
         else: a['schedule_minutes'] = max(5, round((when - datetime.now(timezone.utc)).total_seconds() / 60))
@@ -67,12 +78,19 @@ def status():
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['status', 'draft', 'schedule', 'delete']); ap.add_argument('args', nargs='*')
+    ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['status', 'draft', 'schedule', 'delete', 'retag']); ap.add_argument('args', nargs='*')
     ap.add_argument('--at'); ap.add_argument('--caption'); ap.add_argument('--title', default='')
+    ap.add_argument('--ig-tags', default=''); ap.add_argument('--yt-tags', default='#Shorts')
     o = ap.parse_args(); init()
+    tags = {'instagram': o.ig_tags, 'youtube': o.yt_tags}
     if o.cmd == 'status': status()
     elif o.cmd == 'delete':
         for pid in o.args: print(pid, Z.tool('posts_delete', {'post_id': pid}))
+    elif o.cmd == 'retag':
+        if len(o.args) != 2 or not o.caption: sys.exit('need IG_POST_ID YT_POST_ID --caption (+ --ig-tags, --yt-tags)')
+        for pid, plat in zip(o.args, ('instagram', 'youtube')):
+            print(plat, pid, Z.tool('posts_update', {'post_id': pid, 'content': compose(o.caption, tags[plat])}).get('text', '')[:80])
     else:
         if not (o.args and o.at and o.caption): sys.exit('need VIDEO, --at and --caption (and --title for YouTube)')
-        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90])
+        if not o.ig_tags: sys.exit('need --ig-tags (3-5 niche tags ending in #lynxflow) and --yt-tags (#Shorts + 2 topic tags)')
+        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90], tags)

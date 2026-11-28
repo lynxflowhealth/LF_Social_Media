@@ -26,6 +26,8 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 
 ## Learnings (current best rules, updated by the review skill)
 
+- **Hashtags are per platform** (owner, 28 Nov 2026). Instagram gets 3–5 niche topic tags ending in #lynxflow. YouTube gets #Shorts plus 2 topic tags in the description, and #shorts in the title. No generic tags. `zernio_post.py` enforces this.
+
 - ~20s beats 40s (n = 3 posts; signal to keep testing).
 - Hook with the viewer's problem in the first 2 seconds; avoid company-first openers (n = 3).
 - One clear CTA per video.
