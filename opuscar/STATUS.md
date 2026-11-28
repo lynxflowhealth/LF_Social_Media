@@ -7,7 +7,7 @@ Last updated: 27 Nov 2026 (session `claude/funny-brahmagupta-cvhb2d`). Owner's r
 | # | Task | Status |
 |---|---|---|
 | 1 | Wednesday "Steps and your pulse" — Data Storytelling | ✅ approved → **scheduled** IG `6b0a604e4b2df15c6e3fc4eb` / YT `6b0a6050ab7264fe9cd2504c`, Wed 2 Dec 13:00 UTC (Kokoro voice, approved as is) |
-| 2 | Friday "The evening dose" — Manga Panels (Higgsfield drawings) | ✅ re-voiced with ElevenLabs v4 (Mark, 1.84 credits), picture warped to the take; new Zernio drafts dated Fri 4 Dec, waiting for approval |
+| 2 | Friday "The evening dose" — Manga Panels (Higgsfield drawings) | ✅ re-voiced with ElevenLabs v4 (Mark, 1.84 credits), approved → **scheduled** IG `6b0a624418254796e253020b` / YT `6b0a62464b2df15c6e3fca10`, Fri 4 Dec 13:00 UTC |
 | 3 | CONTENT-PLAN.md / CLAUDE.md / README: Opuscar preferred, favored categories, OpenAI image generator over Higgsfield | ✅ committed |
 | 4 | Tuesday "Your devices don't talk" — Circuit Board (Light & Lines), full code | ✅ re-voiced with ElevenLabs (Higgsfield `text2speech_v2`, voice Mark, 0.9 credits), checked with `opuscar/tools/vo_critique.py` (no flags), picture re-timed to the take; `tue-devices.mp4` 20.5 s, 30 fps, −14.0 LUFS |
 | 5 | Saturday "Do you own…?" — Sketchnote (Sketch & Board), full code, ElevenLabs v4 Roxie (1.61 credits), owner-approved script | ✅ `opuscar/sat-devices-quiz/sat-devices-quiz.mp4` 21 s; approved → **scheduled** IG `6b0a5fbdab7264fe9cd24ef3` / YT `6b0a5fc0ab7264fe9cd24f07`, Sat 5 Dec 13:00 UTC (8 AM ET) |

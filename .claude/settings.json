@@ -1,5 +1,20 @@
 {
   "permissions": {
-    "allow": ["mcp__claude-code-remote__add_repo"]
+    "allow": [
+      "mcp__claude-code-remote__add_repo",
+      "Bash(python3 .claude/skills/opuscar/scripts/zernio_post.py:*)",
+      "Bash(python3 /home/user/LF_Social_Media/.claude/skills/opuscar/scripts/zernio_post.py:*)",
+      "Bash(/root/lemo-opuscar/.venv/bin/python /home/user/LF_Social_Media/opuscar/tools/vo_critique.py:*)",
+      "Bash(/root/lemo-opuscar/.venv/bin/python /home/user/LF_Social_Media/opuscar/tools/vo_fix.py:*)",
+      "Bash(/root/lemo-opuscar/.venv/bin/python /home/user/LF_Social_Media/opuscar/tools/:*)",
+      "Bash(node core/render/still.mjs:*)",
+      "Bash(node core/render/video.mjs:*)",
+      "Bash(node core/render/events.mjs:*)",
+      "Bash(sh core/render/mux.sh:*)",
+      "mcp__Higgsfield__estimate_audio_cost",
+      "mcp__Higgsfield__generate_audio",
+      "mcp__Higgsfield__jobs_wait",
+      "mcp__Higgsfield__list_voices"
+    ]
   }
 }

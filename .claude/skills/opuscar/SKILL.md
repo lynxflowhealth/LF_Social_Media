@@ -62,6 +62,10 @@ Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line 
 - **Schedule** only when the owner says yes to *that* video: `zernio_post.py schedule ...` (same arguments), then delete that video's now-duplicate drafts (`zernio_post.py delete <ids>`) — approval moves a draft to scheduled. A bare "approved" applies to the video just delivered only; ask about any others.
 - **Status** for the owner: `zernio_post.py status` → summarise which posts are scheduled (date, platform) and which drafts are pending approval.
 
+## Permissions (owner, 28 Nov)
+
+The owner doesn't want tool-permission prompts for this routine. `.claude/settings.json` (committed) pre-allows the Zernio helper (`zernio_post.py`: status, draft, schedule, delete), `opuscar/tools/vo_critique.py` and `vo_fix.py`, the Opuscar render tools (`still`, `video`, `events`, `mux`) and the Higgsfield voice calls (`estimate_audio_cost`, `generate_audio`, `jobs_wait`, `list_voices`). Run those commands as plain single commands (not chained with `&&` or `cd`) so the allow rules match. This does **not** change rule 1 in `CLAUDE.md`: a video is scheduled only after the owner says "approved" for it in chat.
+
 ## Lessons
 
 - Pen/foley noise can mask a soft consonant over the mix (Saturday: "cuff" heard as "cut"): duck foley ~12 dB under the voice and keep ticks/scratches off key words.
