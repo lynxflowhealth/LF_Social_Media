@@ -1,0 +1,5 @@
+Morning or night? — LynxFlow Health (evening lesson 4), made fully in code in the style "Swiss Motion Graphics" (Graphic & Type) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). Canvas 2D (film.js) written for this film on the style's grammar: a 6-column grid, one typeface, one signal colour (LynxFlow orange) for the one exception, clip-reveal type, knife cuts, a 24-row timetable.
+Data: the daily blood-pressure bars are an ILLUSTRATIVE pattern with no units (labelled on screen): lower in sleep, a rise on waking, as described by the American Heart Association. No clinical-outcome claims.
+Sound: grid pulse, marimba, bass, print foley and the exception's sine glide synthesized in numpy (mix.py).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Roxie, one take (job 0b89e928-ec1d-47d7-82df-506ec78446cf, 2.3 credits); levels matched with opuscar/tools/vo_fix.py; checked with vo_critique.py; word times (faster-whisper) drive the captions.
+Font: Inter (SIL OFL 1.1). Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
