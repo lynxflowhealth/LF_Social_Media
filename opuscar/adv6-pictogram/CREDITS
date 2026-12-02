@@ -1,0 +1,7 @@
+Three things to bring to every appointment — LynxFlow Health (midday advocacy 6), made fully in code with the Lemo-Opuscar library, style "Pictogram Motion" (Graphic & Type). Replaces the first Chalkboard cut at the owner's request (2 Dec).
+Picture: engine.js (grid pattern, motifs, mask-slide type) from the Lemo-Opuscar Pictogram Motion demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE), re-sized for 1080x1920 with a "care" motif set; film.js (cards, pictograms, transitions, HUD, subtitles) written for this film.
+Sound: kick, shaker, pizzicato, marimba, bells, whooshes and pops synthesized in numpy (mix.py); no recordings. Music ducked 12 dB under the voice (voice ~16 dB over the music).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job 933701ff-50af-48cc-949c-cfa3f6e8e828); levels matched with opuscar/tools/vo_fix.py; every line matches in the final mix (vo_critique.py).
+Fonts: Inter Tight and DM Mono (SIL OFL 1.1, Google Fonts; fonts/OFL-*.txt).
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general education about preparing for appointments; the trend lines are illustrative; not medical advice; no asks.

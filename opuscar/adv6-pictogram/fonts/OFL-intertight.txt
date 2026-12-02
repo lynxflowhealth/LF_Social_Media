@@ -1,10 +1,8 @@
-EMS Delight and EMS Casual Hand (single-stroke SVG fonts) - SIL Open Font License 1.1
-EMS Delight: derivative of "Delius" by Natalia Raices. EMS Casual Hand: derivative of "Covered By Your Grace" by Kimberly Geswein.
-SVG single-stroke conversion: Sheldon B. Michaels, Windell H. Oskay (Evil Mad Scientist, https://gitlab.com/oskay/svg-fonts). Metadata kept inside each .svg.
+Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://openfontlicense.org
+https://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
