@@ -47,6 +47,12 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 
 Notes: Wikimedia (chalk recordings) is blocked from this environment → foley synthesized in numpy. Higgsfield calls are pre-approved in `.claude/settings.json` (owner, 28 Nov). Number aliases for the critique: `--alias "...,120=one twenty,80=eighty"`.
 
+**2 Dec 2026: Thursday and Sunday morning presenter videos pulled at the owner's request.** A similar video was flagged by Instagram for violating community guidelines. All four posts were moved back to **draft**, keeping their dates; nothing was deleted:
+- Thu caregiver: IG `6b0a017a7522153c86b39f79`, YT `6b0a017cf198fe1c53e5ba35`
+- Sun why-we-build: IG `6b0a01815b40f5e5e093a866`, YT `6b0a0183a57b97ff8ff3d934`
+
+Re-schedule them only with the owner's approval. Monday's presenter video (IG `6b0913b092da30de90f1c049`, YT `6b0913b280794fac869fd77c`) is published; Zernio shows no failed posts.
+
 ## Routine
 
 Use the **`opuscar` skill** (`.claude/skills/opuscar/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).
