@@ -1,0 +1,3 @@
+Know. Track. Report. — LynxFlow Health midday advocacy 2, made fully in code in the style "Mid-century Cartoon" (Cartoons) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). engine/toon.js and engine/chars.js from the demo; film.js written for this film, built from opuscar/eve7-body-clock.
+Sound: cool-jazz combo and foley synthesized in numpy (mix.py). Voice: ElevenLabs Eleven v4 via Higgsfield, preset Mark (job abd4e349-7e98-4b91-a263-e09042123b3e); levelled with vo_fix.py, checked with vo_critique.py ("Know" is heard as "No": a homophone).
+Fonts: Oleo Script, Alfa Slab One, Jost (SIL OFL 1.1). Logo: LynxFlow Health wordmark. Content: general education; trend dots are illustrative; no product claims or calls to action.

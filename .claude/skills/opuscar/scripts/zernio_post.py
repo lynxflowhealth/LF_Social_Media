@@ -54,9 +54,10 @@ def compose(caption, tags):
     return body + ('\n\n' + tags.strip() if tags and tags.strip() else '')
 
 
-def post(mode, path, at, caption, title, tags):
+def post(mode, path, at, caption, title, tags, only=None):
     url = upload(path); when = datetime.fromisoformat(at.replace('Z', '+00:00'))
     for plat, acc in ACCOUNTS.items():
+        if only and plat not in only: continue
         a = {'content': compose(caption, tags[plat]), 'platform': plat, 'account_id': acc, 'media_urls': url}
         if plat == 'youtube': a['title'] = title
         if mode == 'draft': a['is_draft'] = True
@@ -80,7 +81,7 @@ def status():
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['status', 'draft', 'schedule', 'delete', 'retag']); ap.add_argument('args', nargs='*')
     ap.add_argument('--at'); ap.add_argument('--caption'); ap.add_argument('--title', default='')
-    ap.add_argument('--ig-tags', default=''); ap.add_argument('--yt-tags', default='#Shorts')
+    ap.add_argument('--ig-tags', default=''); ap.add_argument('--yt-tags', default='#Shorts'); ap.add_argument('--only', default='', help='instagram or youtube (default: both)')
     o = ap.parse_args(); init()
     tags = {'instagram': o.ig_tags, 'youtube': o.yt_tags}
     if o.cmd == 'status': status()
@@ -92,5 +93,5 @@ if __name__ == '__main__':
             print(plat, pid, Z.tool('posts_update', {'post_id': pid, 'content': compose(o.caption, tags[plat])}).get('text', '')[:80])
     else:
         if not (o.args and o.at and o.caption): sys.exit('need VIDEO, --at and --caption (and --title for YouTube)')
-        if not o.ig_tags: sys.exit('need --ig-tags (3-5 niche tags ending in #lynxflow) and --yt-tags (#Shorts + 2 topic tags)')
-        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90], tags)
+        if not o.ig_tags and o.only != 'youtube': sys.exit('need --ig-tags (3-5 niche tags ending in #lynxflow) and --yt-tags (#Shorts + 2 topic tags)')
+        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90], tags, [p for p in o.only.split(',') if p])
