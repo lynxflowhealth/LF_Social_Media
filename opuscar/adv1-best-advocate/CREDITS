@@ -1,0 +1,5 @@
+The best advocate for your health is you — LynxFlow Health midday advocacy 1, made fully in code in the style "Swiss Motion Graphics" (Graphic & Type) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). film.js written on the style's grammar (grid, one typeface, one signal colour for YOU, clip-reveal type, word-timed captions), built from opuscar/eve4-bp-rhythm.
+Sound: grid pulse, marimba, bass, print foley and the "YOU" sine glide synthesized in numpy (mix.py).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Roxie (job 0904a2fc-2f71-4401-aceb-e28a88bbcf75); levels matched and one line eased with opuscar/tools/vo_fix.py; checked with vo_critique.py.
+Font: Inter (SIL OFL 1.1). Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general health-advocacy education; no product claims, no calls to action.

@@ -1,0 +1,111 @@
+{
+ "take": "adv7-three-questions/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 24.033,
+ "lufs": -19.0,
+ "true_peak": -1.0,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Before you leave the doctor's office, ask three questions.",
+   "start": 0.0,
+   "end": 2.94,
+   "film_start": 0.15,
+   "film_end": 3.09,
+   "words": 9,
+   "wps": 3.06,
+   "sps": 4.42,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": 0.98
+  },
+  {
+   "id": "l2",
+   "text": "One: what's my next step?",
+   "start": 3.92,
+   "end": 5.5,
+   "film_start": 4.07,
+   "film_end": 5.65,
+   "words": 5,
+   "wps": 3.16,
+   "sps": 3.16,
+   "rms_db": -20.5,
+   "match": 1.0,
+   "gap_after": 0.78
+  },
+  {
+   "id": "l3",
+   "text": "Two: what should I watch for at home?",
+   "start": 6.28,
+   "end": 8.24,
+   "film_start": 6.43,
+   "film_end": 8.39,
+   "words": 8,
+   "wps": 4.08,
+   "sps": 4.08,
+   "rms_db": -20.2,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l4",
+   "text": "Three: when should I call you, and how?",
+   "start": 9.06,
+   "end": 11.44,
+   "film_start": 9.21,
+   "film_end": 11.59,
+   "words": 8,
+   "wps": 3.36,
+   "sps": 3.36,
+   "rms_db": -19.6,
+   "match": 1.0,
+   "gap_after": 1.04
+  },
+  {
+   "id": "l5",
+   "text": "Then repeat back what you heard, in your own words, so nothing gets lost on the drive home.",
+   "start": 12.48,
+   "end": 17.08,
+   "film_start": 12.63,
+   "film_end": 17.23,
+   "words": 18,
+   "wps": 3.91,
+   "sps": 4.35,
+   "rms_db": -18.9,
+   "match": 1.0,
+   "gap_after": 0.9
+  },
+  {
+   "id": "l6",
+   "text": "Next step. What to watch. When to call.",
+   "start": 17.98,
+   "end": 20.72,
+   "film_start": 18.13,
+   "film_end": 20.87,
+   "words": 8,
+   "wps": 2.92,
+   "sps": 2.92,
+   "rms_db": -18.8,
+   "match": 1.0,
+   "gap_after": 0.74
+  },
+  {
+   "id": "l7",
+   "text": "Before you leave, ask three questions.",
+   "start": 21.46,
+   "end": 23.44,
+   "film_start": 21.61,
+   "film_end": 23.59,
+   "words": 6,
+   "wps": 3.03,
+   "sps": 4.04,
+   "rms_db": -16.8,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l6: pace",
+  "stray sound after the last word (0.59 s at -29 dB): trim it"
+ ]
+}

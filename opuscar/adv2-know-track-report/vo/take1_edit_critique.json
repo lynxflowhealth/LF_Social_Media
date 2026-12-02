@@ -1,0 +1,111 @@
+{
+ "take": "adv2-know-track-report/vo/take1_edit.wav",
+ "offset": 0.15,
+ "duration": 24.12,
+ "lufs": -19.0,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Being your own health advocate takes three habits.",
+   "start": 0.0,
+   "end": 2.64,
+   "film_start": 0.15,
+   "film_end": 2.79,
+   "words": 8,
+   "wps": 3.03,
+   "sps": 4.55,
+   "rms_db": -18.4,
+   "match": 1.0,
+   "gap_after": 0.74
+  },
+  {
+   "id": "l2",
+   "text": "Know. Track. Report.",
+   "start": 3.38,
+   "end": 4.96,
+   "film_start": 3.53,
+   "film_end": 5.11,
+   "words": 3,
+   "wps": 1.9,
+   "sps": 2.53,
+   "rms_db": -21.7,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l3",
+   "text": "Know your numbers: blood pressure, pulse, weight, and your medications.",
+   "start": 5.78,
+   "end": 9.88,
+   "film_start": 5.93,
+   "film_end": 10.03,
+   "words": 10,
+   "wps": 2.44,
+   "sps": 3.66,
+   "rms_db": -18.4,
+   "match": 1.0,
+   "gap_after": 0.96
+  },
+  {
+   "id": "l4",
+   "text": "Track them the same way, at the same times, so a trend can show.",
+   "start": 10.84,
+   "end": 14.08,
+   "film_start": 10.99,
+   "film_end": 14.23,
+   "words": 14,
+   "wps": 4.32,
+   "sps": 4.63,
+   "rms_db": -18.4,
+   "match": 1.0,
+   "gap_after": 0.86
+  },
+  {
+   "id": "l5",
+   "text": "Report them: share the pattern with your care team, not just one reading.",
+   "start": 14.94,
+   "end": 18.36,
+   "film_start": 15.09,
+   "film_end": 18.51,
+   "words": 13,
+   "wps": 3.8,
+   "sps": 4.68,
+   "rms_db": -18.3,
+   "match": 1.0,
+   "gap_after": 0.88
+  },
+  {
+   "id": "l6",
+   "text": "Know. Track. Report.",
+   "start": 19.24,
+   "end": 20.8,
+   "film_start": 19.39,
+   "film_end": 20.95,
+   "words": 3,
+   "wps": 1.92,
+   "sps": 2.56,
+   "rms_db": -17.3,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l7",
+   "text": "Three habits that make you your own best advocate.",
+   "start": 21.48,
+   "end": 23.86,
+   "film_start": 21.63,
+   "film_end": 24.01,
+   "words": 9,
+   "wps": 3.78,
+   "sps": 5.04,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: level",
+  "stray sound after the last word (0.26 s at -34 dB): trim it"
+ ]
+}

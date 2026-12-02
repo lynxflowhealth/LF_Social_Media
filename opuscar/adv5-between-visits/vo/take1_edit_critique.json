@@ -1,0 +1,111 @@
+{
+ "take": "adv5-between-visits/vo/take1_edit.wav",
+ "offset": 0.15,
+ "duration": 25.685,
+ "lufs": -19.5,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Don't save everything for your next appointment.",
+   "start": 0.0,
+   "end": 2.16,
+   "film_start": 0.15,
+   "film_end": 2.31,
+   "words": 7,
+   "wps": 3.24,
+   "sps": 5.56,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.88
+  },
+  {
+   "id": "l2",
+   "text": "Most clinics have a patient portal.",
+   "start": 3.04,
+   "end": 4.54,
+   "film_start": 3.19,
+   "film_end": 4.69,
+   "words": 6,
+   "wps": 4.0,
+   "sps": 6.0,
+   "rms_db": -19.2,
+   "match": 1.0,
+   "gap_after": 0.66
+  },
+  {
+   "id": "l3",
+   "text": "Use it: send a message when something changes, instead of waiting months.",
+   "start": 5.2,
+   "end": 8.92,
+   "film_start": 5.35,
+   "film_end": 9.07,
+   "words": 12,
+   "wps": 3.23,
+   "sps": 4.84,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": 0.8
+  },
+  {
+   "id": "l4",
+   "text": "And if you're on blood pressure medication, keep a one-page summary: your blood pressure and pulse trend, morning and evening, week by week.",
+   "start": 9.72,
+   "end": 17.14,
+   "film_start": 9.87,
+   "film_end": 17.29,
+   "words": 24,
+   "wps": 3.23,
+   "sps": 4.58,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.52
+  },
+  {
+   "id": "l5",
+   "text": "It turns, I think it's fine, into a clear picture.",
+   "start": 17.66,
+   "end": 20.8,
+   "film_start": 17.81,
+   "film_end": 20.95,
+   "words": 10,
+   "wps": 3.18,
+   "sps": 3.82,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.98
+  },
+  {
+   "id": "l6",
+   "text": "Between visits counts.",
+   "start": 21.78,
+   "end": 22.68,
+   "film_start": 21.93,
+   "film_end": 22.83,
+   "words": 3,
+   "wps": 3.33,
+   "sps": 5.56,
+   "rms_db": -19.3,
+   "match": 1.0,
+   "gap_after": 0.9
+  },
+  {
+   "id": "l7",
+   "text": "Don't save everything for your next appointment.",
+   "start": 23.58,
+   "end": 25.44,
+   "film_start": 23.73,
+   "film_end": 25.59,
+   "words": 7,
+   "wps": 3.76,
+   "sps": 6.45,
+   "rms_db": -18.9,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l7: pace",
+  "stray sound after the last word (0.25 s at -25 dB): trim it"
+ ]
+}
