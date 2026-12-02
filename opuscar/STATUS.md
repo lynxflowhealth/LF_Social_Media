@@ -51,7 +51,7 @@ Notes: Wikimedia (chalk recordings) is blocked from this environment → foley s
 - Thu caregiver: IG `6b0a017a7522153c86b39f79`, YT `6b0a017cf198fe1c53e5ba35`
 - Sun why-we-build: IG `6b0a01815b40f5e5e093a866`, YT `6b0a0183a57b97ff8ff3d934`
 
-Re-schedule them only with the owner's approval. Monday's presenter video (IG `6b0913b092da30de90f1c049`, YT `6b0913b280794fac869fd77c`) is published; Zernio shows no failed posts.
+Owner's follow-up the same day: **YouTube only.** Both YouTube posts are re-scheduled (Thu 3 Dec 13:00 UTC; Sun 6 Dec 21:00 UTC), retagged `#Shorts` + 2 topic tags, and "Tag someone" changed to "Share this" / "Subscribe". The Instagram posts stay **draft**: do not publish presenter (AI-avatar) videos to Instagram. Monday's presenter post must also come off Instagram (IG `6b0913b092da30de90f1c049`). Zernio cannot unpublish from Instagram, so the owner deletes it in the app; it stays on YouTube (`6b0913b280794fac869fd77c`).
 
 ## Routine
 
