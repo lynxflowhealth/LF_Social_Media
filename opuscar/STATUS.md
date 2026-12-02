@@ -53,6 +53,22 @@ Notes: Wikimedia (chalk recordings) is blocked from this environment → foley s
 
 Owner's follow-up the same day: **YouTube only.** Both YouTube posts are re-scheduled (Thu 3 Dec 13:00 UTC; Sun 6 Dec 21:00 UTC), retagged `#Shorts` + 2 topic tags, and "Tag someone" changed to "Share this" / "Subscribe". The Instagram posts stay **draft**: do not publish presenter (AI-avatar) videos to Instagram. Monday's presenter post must also come off Instagram (IG `6b0913b092da30de90f1c049`). Zernio cannot unpublish from Instagram, so the owner deletes it in the app; it stays on YouTube (`6b0913b280794fac869fd77c`).
 
+## Midday health-advocacy series (2 Dec 2026) — scripts in `opuscar/ADVOCACY-SCRIPTS.md`
+Purely educational: no statements about how LynxFlow helps, no asks or follows; LynxFlow branding only. 24–30 s, hook in the first 3 s and repeated. Music ducked 12 dB, voice ~16–18 dB over it. **All drafts; each needs the owner's approval before scheduling.**
+
+| # | Airs (ET) | Topic | Style | Voice | Folder | Zernio drafts |
+|---|---|---|---|---|---|---|
+| A1 | Wed 2 Dec 12 PM (17:00Z) | The best advocate is you | Swiss Motion | Roxie | `adv1-best-advocate/` | IG `6b0f87a45974ea8bcd7c7970` · YT `6b0f87a5f1037d815dde9af8` |
+| A2 | Thu 3 Dec 8 AM (13:00Z) | Know. Track. Report. | Mid-century Cartoon | Mark | `adv2-know-track-report/` | IG only `6b0f883e3b11f75538ee58c6` |
+| A3 | Thu 3 Dec 12 PM | 3, 6, 12 months vs every hour | Oscilloscope | Roxie | `adv3-every-hour/` | IG `6b0f8be39535836b147ede97` · YT `6b0f8be553a6ea0774b46129` |
+| A4 | Fri 4 Dec 12 PM | Your memory is not a medical record | Sketchnote | Mark | `adv4-timeline/` | IG `6b0f8cf38a5a0cdeca58921d` · YT `6b0f8cf69535836b147ee133` |
+| A5 | Sat 5 Dec 12 PM | Don't save everything for your next appointment | Instruction Manual | Roxie | `adv5-between-visits/` | IG `6b0f8cf94bb46dda7739c671` · YT `6b0f8cfa8d3051031edd3b3f` |
+| A6 | Sun 6 Dec 12 PM | Three things to bring to every appointment | **Pictogram Motion** (chalkboard cut rejected by owner) | Mark | `adv6-pictogram/` | IG `6b0f9020bf9949d1a1d22ef0` · YT `6b0f90218995129add12a1fb` |
+| A7 | Sun 6 Dec 4 PM (21:00Z) | Three questions before you leave | Blueprint | Roxie | `adv7-three-questions/` | IG only `6b0f90b87eaf2272b0b1dc0e` |
+
+A2 and A7 fill the Instagram slots of the pulled Thu/Sun presenter videos (YouTube keeps the presenters there).
+
+
 ## Routine
 
 Use the **`opuscar` skill** (`.claude/skills/opuscar/`) for every video: style, ElevenLabs **v4** voice (owner's choice going forward), `vo_critique.py`, picture, mix, Zernio (`scripts/zernio_post.py status|draft|schedule`).

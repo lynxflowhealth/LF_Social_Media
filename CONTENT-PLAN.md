@@ -80,6 +80,10 @@ A second daily slot, owner-approved 28 Nov: 30-second lessons (an exception to t
 
 All seven approved by the owner on 28 Nov and scheduled for 7 PM ET (IDs in `opuscar/STATUS.md`).
 
+### Midday health-advocacy series (from 2 Dec 2026, 12 PM ET)
+
+Seven shorts on being your own health advocate (`opuscar/ADVOCACY-SCRIPTS.md`): purely educational, no claims about LynxFlow, no asks or follows, LynxFlow branding only. 24–30 s, hook in the first 3 s and repeated through the film. Wed–Sun at 12 PM ET on Instagram + YouTube, plus two Instagram-only slots (Thu 8 AM, Sun 4 PM) replacing the pulled presenter videos. Styles: Swiss Motion, Mid-century Cartoon, Oscilloscope, Sketchnote, Instruction Manual, Pictogram Motion, Blueprint. Draft IDs and approval state in `opuscar/STATUS.md`.
+
 ## Production plan (v2, fallback): Remotion + Higgsfield
 
 The week is split by cost:
