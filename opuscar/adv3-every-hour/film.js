@@ -123,7 +123,7 @@ window.render = t => {
   const upto = t < S.you ? 0 : 12 * eo(seg(t, S.you, S.h24 + 1.6));
   traceYear(t, upto, 1);
   visitCursors(t, 1, t >= S.snap && t < S.whole);
-  if (t < S.ev) hoursCounter(t, 1 - seg(t, S.ev - .3, S.ev));
+  if (t < S.insight) hoursCounter(t, 1 - seg(t, S.insight - .3, S.insight));   // cleared before the insight line is written in its place
   if (t >= S.insight && t < S.ev) { tx.save(); writeText(tx, 'nobody has more insight', 100 * K, 600 * K, MONO(40), S.insight + .1, t, .6); tx.restore(); }
   if (t >= S.ev) { tx.save(); tx.globalAlpha = 1 - seg(t, S.snap - .3, S.snap); writeText(tx, 'insight needs evidence', 100 * K, 560 * K, MONO(40), S.ev + .1, t, .6); tx.restore(); evidence(t, 1); }
   if (t >= S.snap && t < S.whole) { ax.save(); writeText(ax, 'doctor: 3 snapshots a year', 100 * K, 560 * K, MONO(38), S.snap + .2, t, .6, COL.amber); ax.restore(); }

@@ -66,7 +66,10 @@ def post(mode, path, at, caption, title, tags, only=None):
         m = re.search(r'Post ID: (\w+)', t)
         if not m: sys.exit(f'{plat}: {t[:300]}')
         Z.tool('posts_update', {'post_id': m.group(1), 'scheduled_for': when.strftime('%Y-%m-%dT%H:%M:%SZ')})
-        p = get(m.group(1)); print(f"{plat:9} {p['id']} {p['status']} {p['at']}")
+        want = when.strftime('%Y-%m-%d %H:%M'); p = get(m.group(1))
+        if p['at'] != want:                                   # Zernio sometimes drops the date on the first update: set it again
+            Z.tool('posts_update', {'post_id': m.group(1), 'scheduled_for': when.strftime('%Y-%m-%dT%H:%M:%SZ')}); p = get(m.group(1))
+        print(f"{plat:9} {p['id']} {p['status']} {p['at']}" + ('' if p['at'] == want else '   WARNING: date not set; fix it in Zernio'))
         if mode == 'draft' and p['status'] != 'draft': print('  WARNING: not a draft any more; check it in Zernio now')
 
 
