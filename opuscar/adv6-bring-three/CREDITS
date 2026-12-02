@@ -1,0 +1,7 @@
+Three things to bring to every appointment — LynxFlow Health (midday advocacy 6), made fully in code with the Lemo-Opuscar library, style "Chalkboard" (Sketch & Board).
+Picture: Canvas 2D chalk engine, board, wall and post pass adapted from the Lemo-Opuscar Chalkboard demo (github.com/lemomo-ai/lemo-opuscar; see its LICENSE), via opuscar/eve1-bp-numbers: js/chalk.js, hand.js, r2d.js, post.js, props.js, stage.js, app.js; js/film.js written for this film.
+Sound: chalk foley, tick taps and score (nylon pluck, marimba, pizzicato) synthesized in numpy (mix.py); no recordings. Music ducked 12 dB under the voice (voice ~18 dB over the music).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Mark, one take (job 933701ff-50af-48cc-949c-cfa3f6e8e828); levels matched with opuscar/tools/vo_fix.py; checked with vo_critique.py (every line matches in the final mix).
+Fonts: EMS Delight and EMS Casual Hand single-line SVG fonts (SIL OFL 1.1); Patrick Hand (SIL OFL 1.1, Google Fonts) for subtitles.
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general education about preparing for appointments; the BP/pulse trend lines are illustrative; not medical advice; no asks.
