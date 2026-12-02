@@ -1,0 +1,7 @@
+Three questions before you leave — LynxFlow Health (midday advocacy 7), made fully in code with the Lemo-Opuscar library, style "Blueprint" (Line Diagrams).
+Picture: Canvas 2D cyanotype sheet, drafting primitives and note-box subtitles adapted from opuscar/eve5-pulse-ox (itself from the Lemo-Opuscar Blueprint demo, github.com/lemomo-ai/lemo-opuscar; see its LICENSE); the drawing, camera and EXIT-sign light written for this film.
+Sound: harpsichord invention, pizzicato, celesta, pen scratch and lettering foley synthesized in numpy (mix.py); no recordings. Music ducked 12 dB under the voice (voice ~17 dB over the music).
+Voice: ElevenLabs Eleven v4 through Higgsfield, preset voice Roxie, one take (job 3faf9f25-c6f2-4b7f-93b7-d7edbf1daf8e); levels matched with opuscar/tools/vo_fix.py; every line matches in the final mix (vo_critique.py).
+Fonts: Architects Daughter and B612 (SIL OFL 1.1; fonts/OFL-*.txt).
+Logo: LynxFlow Health wordmark (public/brand/), owned by LynxFlow Health.
+Content: general education about questions to ask at the end of a visit; not medical advice; no asks.
