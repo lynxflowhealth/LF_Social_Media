@@ -86,8 +86,8 @@ for i in range(len(o)):
     x = vm[i * blk:(i + 1) * blk].max() if i * blk < N else 0
     c = np.exp(-blk / (0.05 * SR)) if x > v else np.exp(-blk / (0.3 * SR)); v = x + (v - x) * c; o[i] = v
 duck = np.repeat(o, blk)[:N][:, None]
-music = mus * (1 - duck * (1 - db(-7))) * db(-5)
-pens = pen * (1 - duck * (1 - db(-12)))
+music = mus * (1 - duck * (1 - db(-12))) * db(-6)   # owner, 2 Dec: voice clearly over the music (duck 12 dB)
+pens = pen * (1 - duck * (1 - db(-15)))
 mix = music + pens + vox
 mix = np.stack([hp(mix[:, 0], 50), hp(mix[:, 1], 50)], 1); mix = mix / np.abs(mix).max() * db(-1)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)

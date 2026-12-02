@@ -48,6 +48,7 @@ Per line: start/end, gap, pace (3–6 syllables/s), loudness vs the median line 
 
 ## 6. Sound and master
 
+- **Voice level (owner, 2 Dec): the voice must sit clearly over the music.** Duck the music about 12 dB under the voice and aim for the voice about 16–18 dB over the music in the mix printout ("music under voice"); about 11 dB was too low.
 - Score and foley in numpy from the picture's events (the style's sound palette). Place the take at its offset; duck the bed under the voice — voice ~10 dB over the music (Circuit Board: 15–18 dB). True silences where the style asks.
 - `node core/render/events.mjs` → `mix.py` → `node core/render/video.mjs ... --out out/video.mp4` → `sh core/render/mux.sh out/video.mp4 out/mix.wav <name>.mp4 <fps> <grain>` (−14 LUFS).
 - Final checks: `blackdetect` 0; **run `vo_critique.py` on the finished MP4** (offset 0): every line still matches over the music (its "stray sound" flag there only means the score rings on).

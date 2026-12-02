@@ -1,0 +1,3 @@
+Between visits — LynxFlow Health midday advocacy 5, made fully in code in the style "Instruction Manual Art" (Line Diagrams) of the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar; see its LICENSE). iso.js, rig.js, poses.js, page.js from the demo (via opuscar/eve6-cuff-setup); film.js written for this film. The summary sheet charts are illustrative.
+Sound: pizzicato, marimba, glockenspiel, felt piano, stamps synthesized in numpy (mix.py); music ducked 12 dB under the voice. Voice: ElevenLabs Eleven v4 via Higgsfield, preset Roxie (job e8aab43f-65ea-40d1-ac68-9e804053e988); levelled, two lines eased.
+Font: Inter (SIL OFL 1.1). Logo: LynxFlow Health wordmark. Content: general education; no product claims or calls to action.
