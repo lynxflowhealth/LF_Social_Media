@@ -1,0 +1,6 @@
+W9 "Original Medicare now has prior authorization in six states" — LynxFlow Health, week of 7 Dec 2026
+Style: Broadcast News Package (Lemo-Opuscar library grammar, experimental; our own LF HEALTH plate, no broadcaster marks), vertical Canvas film. All picture drawn in code.
+Voice: ElevenLabs v4 (Roxie) via Higgsfield; take tightened locally.
+Music and foley: synthesized in numpy (opuscar/kit/score_mix.py).
+Fonts: Inter, Inter Tight, DM Mono (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: CMS WISeR model FAQ, KFF.

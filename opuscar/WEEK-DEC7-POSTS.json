@@ -75,7 +75,9 @@
   "comment": "Sources for this video: Federal Register — 2027 Part B: https://public-inspection.federalregister.gov/2026-23601.pdf | AARP — 2027 Medicare changes: https://www.aarp.org/medicare/medicare-changes-coming-in-2027/ | GoodRx — Part D 2027: https://www.goodrx.com/insurance/medicare/medicare-part-d-changes",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15ebc8bcb58f5b5b72e93d",
+  "yo_id": "6b15ebcaf9efdd317ac81517"
  },
  {
   "n": 6,
@@ -121,7 +123,9 @@
   "comment": "Sources for this video: GoodRx — HSA changes: https://goodrx.com/insurance/fsa-hsa/hsa-one-big-beautiful-bill | Health Plan News — 2027 limits: https://www.health-plan-news.com/hsa-fsa-limits/ | Truemed — deadlines: https://www.truemed.com/blog/hsa-contribution-deadlines-and-limits",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15ec5f353449f3cf0b7ef3",
+  "yo_id": "6b15ec6092819ea18479ba1d"
  },
  {
   "n": 9,
@@ -135,7 +139,9 @@
   "comment": "Sources for this video: CMS — WISeR FAQ: https://www.cms.gov/priorities/innovation/files/document/wiser-model-frequently-asked-questions | KFF — WISeR: https://www.kff.org/medicare/examining-the-potential-impact-of-medicares-new-wiser-model/",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15ed1325ac2a184cb428ec",
+  "yo_id": "6b15ed14b578b144cd06d20c"
  },
  {
   "n": 10,
@@ -165,7 +171,9 @@
   "comment": "Sources for this video: HealthEquity — 2027 FSA limits: https://www.healthequity.com/blog/fsa-commuter-limits-2027 | WithSilver — carryover vs grace: https://www.withsilver.app/resources/fsa-hsa-contribution-limits",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15ee13de58138d2c972ff3",
+  "yo_id": "6b15ee15de58138d2c972ffe"
  },
  {
   "n": 12,

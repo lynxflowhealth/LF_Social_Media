@@ -1,0 +1,6 @@
+W8 "More people can open an HSA now" — LynxFlow Health, week of 7 Dec 2026
+Style: Isometric Infographic (Lemo-Opuscar library grammar, experimental), vertical Canvas film. All picture drawn in code.
+Voice: ElevenLabs v4 (Mark) via Higgsfield; take tightened locally.
+Music and foley: synthesized in numpy (opuscar/kit/score_mix.py).
+Font: Inter (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: GoodRx (HSA changes), Health Plan News (2027 limits), Truemed. 1 stack = $500 (Isotype).

@@ -1,0 +1,84 @@
+{
+ "take": "w05-medicare-cost/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 22.22,
+ "lufs": -18.4,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Medicare just got more expensive.",
+   "start": 0.0,
+   "end": 1.86,
+   "film_start": 0.15,
+   "film_end": 2.01,
+   "words": 5,
+   "wps": 2.69,
+   "sps": 4.84,
+   "rms_db": -18.0,
+   "match": 1.0,
+   "gap_after": 0.64
+  },
+  {
+   "id": "l2",
+   "text": "On January first, the Part B premium rises to two hundred nine dollars and forty cents a month, and the Part B deductible to two hundred ninety-two dollars.",
+   "start": 2.5,
+   "end": 10.78,
+   "film_start": 2.65,
+   "film_end": 10.93,
+   "words": 29,
+   "wps": 3.5,
+   "sps": 5.19,
+   "rms_db": -18.1,
+   "match": 0.83,
+   "gap_after": 0.94
+  },
+  {
+   "id": "l3",
+   "text": "Part D drug plans can charge a deductible up to seven hundred dollars, with a yearly cap of twenty-four hundred.",
+   "start": 11.72,
+   "end": 17.9,
+   "film_start": 11.87,
+   "film_end": 18.05,
+   "words": 21,
+   "wps": 3.4,
+   "sps": 4.85,
+   "rms_db": -17.9,
+   "match": 1.0,
+   "gap_after": 0.6
+  },
+  {
+   "id": "l4",
+   "text": "Read your plan's new notice now.",
+   "start": 18.5,
+   "end": 20.08,
+   "film_start": 18.65,
+   "film_end": 20.23,
+   "words": 6,
+   "wps": 3.8,
+   "sps": 4.43,
+   "rms_db": -18.0,
+   "match": 1.0,
+   "gap_after": 0.0
+  },
+  {
+   "id": "l5",
+   "text": "Medicare just got more expensive.",
+   "start": 20.08,
+   "end": 21.96,
+   "film_start": 20.23,
+   "film_end": 22.11,
+   "words": 5,
+   "wps": 2.66,
+   "sps": 4.79,
+   "rms_db": -19.2,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: words",
+  "l4: gap",
+  "stray sound after the last word (0.26 s at -23 dB): trim it"
+ ]
+}

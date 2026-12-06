@@ -1,0 +1,99 @@
+{
+ "take": "w08-hsa-eligible/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 21.891,
+ "lufs": -20.7,
+ "true_peak": -5.4,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "More people can open an HSA now.",
+   "start": 0.0,
+   "end": 1.9,
+   "film_start": 0.15,
+   "film_end": 2.05,
+   "words": 7,
+   "wps": 3.68,
+   "sps": 4.74,
+   "rms_db": -18.4,
+   "match": 1.0,
+   "gap_after": 0.58
+  },
+  {
+   "id": "l2",
+   "text": "Are you one of them?",
+   "start": 2.48,
+   "end": 3.1,
+   "film_start": 2.63,
+   "film_end": 3.25,
+   "words": 5,
+   "wps": 8.06,
+   "sps": 8.06,
+   "rms_db": -17.4,
+   "match": 1.0,
+   "gap_after": 0.4
+  },
+  {
+   "id": "l3",
+   "text": "Starting this year, bronze and catastrophic plans from the Marketplace count as H S A eligible.",
+   "start": 3.5,
+   "end": 7.62,
+   "film_start": 3.65,
+   "film_end": 7.77,
+   "words": 16,
+   "wps": 3.88,
+   "sps": 6.07,
+   "rms_db": -20.4,
+   "match": 0.75,
+   "gap_after": 1.68
+  },
+  {
+   "id": "l4",
+   "text": "For 2027 you can put in up to forty-five hundred dollars, or nine thousand for a family, plus one thousand more from age fifty-five.",
+   "start": 9.3,
+   "end": 16.48,
+   "film_start": 9.45,
+   "film_end": 16.63,
+   "words": 28,
+   "wps": 3.9,
+   "sps": 5.43,
+   "rms_db": -20.2,
+   "match": 0.82,
+   "gap_after": 1.04
+  },
+  {
+   "id": "l5",
+   "text": "And HSA money doesn't expire.",
+   "start": 17.52,
+   "end": 19.08,
+   "film_start": 17.67,
+   "film_end": 19.23,
+   "words": 5,
+   "wps": 3.21,
+   "sps": 4.49,
+   "rms_db": -19.4,
+   "match": 1.0,
+   "gap_after": 0.76
+  },
+  {
+   "id": "l6",
+   "text": "More people can open an HSA now.",
+   "start": 19.84,
+   "end": 21.52,
+   "film_start": 19.99,
+   "film_end": 21.67,
+   "words": 7,
+   "wps": 4.17,
+   "sps": 5.36,
+   "rms_db": -18.9,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: pace",
+  "l3: pace, words, gap",
+  "l4: words",
+  "stray sound after the last word (0.37 s at -37 dB): trim it"
+ ]
+}

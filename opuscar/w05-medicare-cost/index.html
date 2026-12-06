@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Medicare just got more expensive</title><style>
+@font-face{font-family:Inter;src:url(fonts/Inter.ttf) format('truetype');font-weight:100 900;font-display:block}
+@font-face{font-family:InterTight;src:url(fonts/InterTightwght.ttf) format('truetype');font-weight:100 900;font-display:block}
+@font-face{font-family:DMMono;src:url(fonts/DMMono-Medium.ttf) format('truetype');font-weight:500;font-display:block}
+html,body{margin:0;background:#07080B;overflow:hidden}canvas{display:block;width:1080px;height:1920px}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="words.js"></script><script src="caps.js"></script><script src="base.js"></script><script src="film.js"></script>
+<script>
+const LOGO = new Image(); LOGO.src = 'img/lynxflow-wordmark.png'; window.LOGO = LOGO;
+Promise.all([400, 500, 600, 700, 800, 900].map((w) => document.fonts.load(`${w} 40px Inter`, 'Aa0123$')).concat([document.fonts.load('800 40px InterTight'), document.fonts.load('500 40px DMMono'), LOGO.decode().catch(() => 0)])).then(() => { render(0); window.READY = true; });
+</script></body></html>
