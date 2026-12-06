@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>FSA money you didn't know you could spend</title><style>
+@font-face{font-family:Inter;src:url(fonts/Inter.ttf) format('truetype');font-weight:100 900}
+html,body{margin:0;background:#05190F;overflow:hidden}canvas{display:block;width:1080px;height:1920px}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="words.js"></script><script src="caps.js"></script><script src="film.js"></script>
+<script>
+const LOGO = new Image(); LOGO.src = 'img/lynxflow-wordmark.png'; window.LOGO = LOGO;
+Promise.all([500, 600, 700, 800, 900].map((w) => document.fonts.load(`${w} 40px Inter`, 'Aa0123$')).concat([LOGO.decode().catch(() => 0)])).then(() => { render(0); window.READY = true; });
+</script></body></html>

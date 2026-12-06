@@ -1,0 +1,6 @@
+W7 "Is home monitoring being compromised?" — LynxFlow Health, week of 7 Dec 2026
+Style: Oscilloscope Math (Lemo-Opuscar library grammar), vertical Canvas engine from opuscar/eve3-heart-rate. All picture drawn in code.
+Voice: ElevenLabs v4 (Roxie) via Higgsfield; take tightened locally.
+Music and foley: synthesized in numpy (mix.py, opuscar/tools/mixkit.py).
+Fonts: JetBrains Mono, STIX Two Text (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: CMS CY2027 Physician Fee Schedule final rule (telehealth.org, Holland & Knight). Waveform is illustrative.

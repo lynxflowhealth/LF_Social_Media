@@ -1,0 +1,97 @@
+{
+ "take": "w06-fsa-devices/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 18.756,
+ "lufs": -20.0,
+ "true_peak": -4.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "FSA money you didn't know you could spend.",
+   "start": 0.0,
+   "end": 2.18,
+   "film_start": 0.15,
+   "film_end": 2.33,
+   "words": 8,
+   "wps": 3.67,
+   "sps": 4.13,
+   "rms_db": -18.6,
+   "match": 1.0,
+   "gap_after": 0.78
+  },
+  {
+   "id": "l2",
+   "text": "A home blood pressure monitor is generally an eligible FSA and HSA expense.",
+   "start": 2.96,
+   "end": 7.28,
+   "film_start": 3.11,
+   "film_end": 7.43,
+   "words": 13,
+   "wps": 3.01,
+   "sps": 5.32,
+   "rms_db": -18.8,
+   "match": 1.0,
+   "gap_after": 0.92
+  },
+  {
+   "id": "l3",
+   "text": "So is a digital thermometer.",
+   "start": 8.2,
+   "end": 9.16,
+   "film_start": 8.35,
+   "film_end": 9.31,
+   "words": 5,
+   "wps": 5.21,
+   "sps": 10.42,
+   "rms_db": -17.3,
+   "match": 1.0,
+   "gap_after": 0.74
+  },
+  {
+   "id": "l4",
+   "text": "Rules vary by plan, so check your plan's eligible list first.",
+   "start": 9.9,
+   "end": 12.98,
+   "film_start": 10.05,
+   "film_end": 13.13,
+   "words": 11,
+   "wps": 3.57,
+   "sps": 5.19,
+   "rms_db": -19.8,
+   "match": 1.0,
+   "gap_after": 0.78
+  },
+  {
+   "id": "l5",
+   "text": "Then use the balance before your deadline.",
+   "start": 13.76,
+   "end": 15.5,
+   "film_start": 13.91,
+   "film_end": 15.65,
+   "words": 7,
+   "wps": 4.02,
+   "sps": 5.75,
+   "rms_db": -19.2,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l6",
+   "text": "FSA money you didn't know you could spend.",
+   "start": 16.32,
+   "end": 18.26,
+   "film_start": 16.47,
+   "film_end": 18.41,
+   "words": 8,
+   "wps": 4.12,
+   "sps": 4.64,
+   "rms_db": -18.5,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l3: pace",
+  "stray sound after the last word (0.50 s at -32 dB): trim it"
+ ]
+}
