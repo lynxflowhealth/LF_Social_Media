@@ -1,0 +1,111 @@
+{
+ "take": "w12-telehealth/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 19.23,
+ "lufs": -16.4,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Everyone said Medicare telehealth was ending.",
+   "start": 0.0,
+   "end": 2.14,
+   "film_start": 0.15,
+   "film_end": 2.29,
+   "words": 6,
+   "wps": 2.8,
+   "sps": 6.07,
+   "rms_db": -15.3,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l2",
+   "text": "It isn't.",
+   "start": 2.68,
+   "end": 3.08,
+   "film_start": 2.83,
+   "film_end": 3.23,
+   "words": 2,
+   "wps": 5.0,
+   "sps": 5.0,
+   "rms_db": -15.2,
+   "match": 1.0,
+   "gap_after": 0.42
+  },
+  {
+   "id": "l3",
+   "text": "A law signed this year keeps Medicare video visits from your own home, with no rural rule, through December thirty-first, twenty twenty-seven.",
+   "start": 3.5,
+   "end": 10.78,
+   "film_start": 3.65,
+   "film_end": 10.93,
+   "words": 24,
+   "wps": 3.3,
+   "sps": 5.08,
+   "rms_db": -15.3,
+   "match": 0.96,
+   "gap_after": 0.34
+  },
+  {
+   "id": "l4",
+   "text": "Audio-only visits are still allowed, too.",
+   "start": 11.12,
+   "end": 12.86,
+   "film_start": 11.27,
+   "film_end": 13.01,
+   "words": 7,
+   "wps": 4.02,
+   "sps": 6.9,
+   "rms_db": -15.3,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l5",
+   "text": "Ask your doctor's office if your next follow-up can happen from home.",
+   "start": 13.4,
+   "end": 16.26,
+   "film_start": 13.55,
+   "film_end": 16.41,
+   "words": 13,
+   "wps": 4.55,
+   "sps": 5.94,
+   "rms_db": -15.4,
+   "match": 1.0,
+   "gap_after": 0.56
+  },
+  {
+   "id": "l6",
+   "text": "Medicare telehealth isn't ending.",
+   "start": 16.82,
+   "end": 18.36,
+   "film_start": 16.97,
+   "film_end": 18.51,
+   "words": 4,
+   "wps": 2.6,
+   "sps": 5.84,
+   "rms_db": -15.3,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l7",
+   "text": "Not yet.",
+   "start": 18.9,
+   "end": 19.08,
+   "film_start": 19.05,
+   "film_end": 19.23,
+   "words": 2,
+   "wps": 11.11,
+   "sps": 11.11,
+   "rms_db": -15.5,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l1: pace",
+  "l4: pace"
+ ]
+}

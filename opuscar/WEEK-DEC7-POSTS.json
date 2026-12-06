@@ -43,7 +43,9 @@
   "comment": "Sources for this video: HealthCare.gov — dates: https://www.healthcare.gov/health-insurance-marketplace/ | KFF — 2026 premiums: https://www.kff.org/affordable-care-act/what-we-know-so-far-about-2026-aca-marketplace-enrollment-premiums-and-deductibles/",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15e6a04b0da572ca207a02",
+  "yo_id": "6b15e6a2302aabb90b102426"
  },
  {
   "n": 4,
@@ -171,7 +173,9 @@
   "comment": "Sources for this video: HHS — telehealth policy updates: https://telehealth.hhs.gov/providers/telehealth-policy/telehealth-policy-updates | AARP — telehealth extended: https://www.aarp.org/medicare/telehealth-coverage-extension/",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15e6a54b0da572ca207a14",
+  "yo_id": "6b15e6a716c7c2b539454900"
  },
  {
   "n": 13,

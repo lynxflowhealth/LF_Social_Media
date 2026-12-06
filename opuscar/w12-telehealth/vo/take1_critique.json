@@ -1,0 +1,112 @@
+{
+ "take": "w12-telehealth/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 20.036,
+ "lufs": -20.4,
+ "true_peak": -5.3,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Everyone said Medicare telehealth was ending.",
+   "start": 0.0,
+   "end": 2.14,
+   "film_start": 0.15,
+   "film_end": 2.29,
+   "words": 6,
+   "wps": 2.8,
+   "sps": 6.07,
+   "rms_db": -17.4,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l2",
+   "text": "It isn't.",
+   "start": 2.84,
+   "end": 3.24,
+   "film_start": 2.99,
+   "film_end": 3.39,
+   "words": 2,
+   "wps": 5.0,
+   "sps": 5.0,
+   "rms_db": -18.6,
+   "match": 1.0,
+   "gap_after": 0.42
+  },
+  {
+   "id": "l3",
+   "text": "A law signed this year keeps Medicare video visits from your own home, with no rural rule, through December thirty-first, twenty twenty-seven.",
+   "start": 3.66,
+   "end": 10.92,
+   "film_start": 3.81,
+   "film_end": 11.07,
+   "words": 24,
+   "wps": 3.31,
+   "sps": 5.1,
+   "rms_db": -19.7,
+   "match": 0.96,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l4",
+   "text": "Audio-only visits are still allowed, too.",
+   "start": 11.62,
+   "end": 13.16,
+   "film_start": 11.77,
+   "film_end": 13.31,
+   "words": 7,
+   "wps": 4.55,
+   "sps": 7.79,
+   "rms_db": -19.5,
+   "match": 1.0,
+   "gap_after": 0.62
+  },
+  {
+   "id": "l5",
+   "text": "Ask your doctor's office if your next follow-up can happen from home.",
+   "start": 13.78,
+   "end": 16.64,
+   "film_start": 13.93,
+   "film_end": 16.79,
+   "words": 13,
+   "wps": 4.55,
+   "sps": 5.94,
+   "rms_db": -20.9,
+   "match": 1.0,
+   "gap_after": 0.66
+  },
+  {
+   "id": "l6",
+   "text": "Medicare telehealth isn't ending.",
+   "start": 17.3,
+   "end": 18.84,
+   "film_start": 17.45,
+   "film_end": 18.99,
+   "words": 4,
+   "wps": 2.6,
+   "sps": 5.84,
+   "rms_db": -18.6,
+   "match": 1.0,
+   "gap_after": 0.62
+  },
+  {
+   "id": "l7",
+   "text": "Not yet.",
+   "start": 19.46,
+   "end": 19.66,
+   "film_start": 19.61,
+   "film_end": 19.81,
+   "words": 2,
+   "wps": 10.0,
+   "sps": 10.0,
+   "rms_db": -20.0,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l1: pace",
+  "l4: pace",
+  "stray sound after the last word (0.38 s at -28 dB): trim it"
+ ]
+}

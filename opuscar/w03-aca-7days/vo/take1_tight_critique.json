@@ -1,0 +1,111 @@
+{
+ "take": "w03-aca-7days/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 18.96,
+ "lufs": -19.6,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Your health insurance deadline is seven days away.",
+   "start": 0.0,
+   "end": 2.32,
+   "film_start": 0.15,
+   "film_end": 2.47,
+   "words": 8,
+   "wps": 3.45,
+   "sps": 5.6,
+   "rms_db": -19.5,
+   "match": 1.0,
+   "gap_after": 0.52
+  },
+  {
+   "id": "l2",
+   "text": "On HealthCare dot gov, sign up by December fifteenth for coverage that starts January first.",
+   "start": 2.84,
+   "end": 7.52,
+   "film_start": 2.99,
+   "film_end": 7.67,
+   "words": 15,
+   "wps": 3.21,
+   "sps": 4.91,
+   "rms_db": -19.4,
+   "match": 0.93,
+   "gap_after": 0.44
+  },
+  {
+   "id": "l3",
+   "text": "The extra premium help many people had has ended, so last year's plan may cost more.",
+   "start": 7.96,
+   "end": 12.32,
+   "film_start": 8.11,
+   "film_end": 12.47,
+   "words": 16,
+   "wps": 3.67,
+   "sps": 4.82,
+   "rms_db": -19.5,
+   "match": 1.0,
+   "gap_after": 0.56
+  },
+  {
+   "id": "l4",
+   "text": "Don't just auto-renew: compare plans first.",
+   "start": 12.88,
+   "end": 15.08,
+   "film_start": 13.03,
+   "film_end": 15.23,
+   "words": 7,
+   "wps": 3.18,
+   "sps": 4.55,
+   "rms_db": -19.5,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l5",
+   "text": "Some states have later deadlines.",
+   "start": 15.62,
+   "end": 16.3,
+   "film_start": 15.77,
+   "film_end": 16.45,
+   "words": 5,
+   "wps": 7.35,
+   "sps": 13.24,
+   "rms_db": -18.0,
+   "match": 0.8,
+   "gap_after": 0.88
+  },
+  {
+   "id": "l6",
+   "text": "December fifteenth.",
+   "start": 17.18,
+   "end": 18.04,
+   "film_start": 17.33,
+   "film_end": 18.19,
+   "words": 2,
+   "wps": 2.33,
+   "sps": 5.81,
+   "rms_db": -19.5,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l7",
+   "text": "Seven days.",
+   "start": 18.58,
+   "end": 18.8,
+   "film_start": 18.73,
+   "film_end": 18.95,
+   "words": 2,
+   "wps": 9.09,
+   "sps": 13.64,
+   "rms_db": -18.8,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l5: pace, words",
+  "stray sound after the last word (0.16 s at -41 dB): trim it"
+ ]
+}

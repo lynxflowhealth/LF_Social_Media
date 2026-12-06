@@ -1,0 +1,6 @@
+W12 Medicare telehealth isn't ending — LynxFlow Health, week of 7 Dec 2026
+Style: Swiss Motion Graphics (Lemo-Opuscar library grammar), vertical helpers opuscar/kit/swiss.js. All picture drawn in code.
+Voice: ElevenLabs v4 via Higgsfield; take tightened locally (vo_fix + vo_prep).
+Music and foley: synthesized in numpy (opuscar/kit/swiss_mix.py, opuscar/tools/mixkit.py).
+Font: Inter (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: HHS telehealth.hhs.gov (Medicare telehealth flexibilities through 31 Dec 2027), AARP.
