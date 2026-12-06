@@ -37,7 +37,7 @@
     const CX = new Float64Array(NC + 2), CWs = new Float64Array(NC + 1);
     function layout(t) {
       for (let i = 0; i < NC; i++) {
-        let w = S.colw ? S.colw(i) : CW;
+        let w = S.colw ? S.colw(i, t) : CW;
         for (const h of S.hidden || []) if (h.cols.includes(i)) { const q = h.cols.indexOf(i); w *= eio(seg(t, h.t0 + q * (h.stagger || 0.12), h.t0 + q * (h.stagger || 0.12) + (h.dur || 0.5))); }
         CWs[i] = w;
       }

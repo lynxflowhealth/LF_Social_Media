@@ -1,0 +1,97 @@
+{
+ "take": "w13-drug-prices/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 22.12,
+ "lufs": -18.5,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Fifteen drugs get cheaper for Medicare on January first.",
+   "start": 0.0,
+   "end": 3.58,
+   "film_start": 0.15,
+   "film_end": 3.73,
+   "words": 9,
+   "wps": 2.51,
+   "sps": 4.19,
+   "rms_db": -18.3,
+   "match": 1.0,
+   "gap_after": 0.44
+  },
+  {
+   "id": "l2",
+   "text": "It's the second round of prices Medicare negotiated, including Ozempic, Wegovy, Trelegy and Xtandi.",
+   "start": 4.02,
+   "end": 9.46,
+   "film_start": 4.17,
+   "film_end": 9.61,
+   "words": 14,
+   "wps": 2.57,
+   "sps": 5.51,
+   "rms_db": -17.9,
+   "match": 0.86,
+   "gap_after": 1.12
+  },
+  {
+   "id": "l3",
+   "text": "Ozempic's negotiated price is about two hundred seventy-four dollars a month, down from nine hundred fifty-nine.",
+   "start": 10.58,
+   "end": 15.76,
+   "film_start": 10.73,
+   "film_end": 15.91,
+   "words": 18,
+   "wps": 3.47,
+   "sps": 5.79,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": 0.64
+  },
+  {
+   "id": "l4",
+   "text": "What you pay depends on your plan, so check your plan's drug list.",
+   "start": 16.4,
+   "end": 19.48,
+   "film_start": 16.55,
+   "film_end": 19.63,
+   "words": 13,
+   "wps": 4.22,
+   "sps": 4.55,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": 0.56
+  },
+  {
+   "id": "l5",
+   "text": "Fifteen drugs.",
+   "start": 20.04,
+   "end": 20.7,
+   "film_start": 20.19,
+   "film_end": 20.85,
+   "words": 2,
+   "wps": 3.03,
+   "sps": 4.55,
+   "rms_db": -18.0,
+   "match": 1.0,
+   "gap_after": 0.0
+  },
+  {
+   "id": "l6",
+   "text": "January first.",
+   "start": 20.7,
+   "end": 22.0,
+   "film_start": 20.85,
+   "film_end": 22.15,
+   "words": 2,
+   "wps": 1.54,
+   "sps": 3.08,
+   "rms_db": -19.4,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: words",
+  "l5: gap"
+ ]
+}

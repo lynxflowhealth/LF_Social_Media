@@ -185,7 +185,9 @@
   "comment": "Sources for this video: CMS — negotiated prices 2027: https://www.cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf | AARP — 2027 list: https://www.aarp.org/medicare/medicare-2027-drug-price-negotiations-list/ | NPR: https://www.npr.org/sections/shots-health-news/2025/11/26/nx-s1-5621944/medicare-drug-prices-ozempic-and-wegovy",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15e56753f51bf1a6c8a45b",
+  "yo_id": "6b15e568d15c11cb60f1d421"
  },
  {
   "n": 14,
