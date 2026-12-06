@@ -1,0 +1,6 @@
+W14 "Now it's your turn" (Sunday reset) — LynxFlow Health, week of 7 Dec 2026
+Style: Pictogram Motion (Lemo-Opuscar demo engine, opuscar/kit/picto.js). All picture drawn in code.
+Voice: ElevenLabs v4 (Roxie) via Higgsfield; take tightened locally (vo_fix + vo_prep).
+Music and foley: synthesized in numpy (opuscar/kit/picto_mix.py, opuscar/tools/mixkit.py).
+Fonts: Inter Tight, DM Mono (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: general self-care steps; no statistics on screen.

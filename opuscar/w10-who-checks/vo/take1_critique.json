@@ -1,0 +1,98 @@
+{
+ "take": "w10-who-checks/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 21.551,
+ "lufs": -20.1,
+ "true_peak": -5.0,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "You take care of everyone else.",
+   "start": 0.0,
+   "end": 1.44,
+   "film_start": 0.15,
+   "film_end": 1.59,
+   "words": 6,
+   "wps": 4.17,
+   "sps": 5.56,
+   "rms_db": -17.9,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l2",
+   "text": "Who's checking on you?",
+   "start": 2.16,
+   "end": 2.9,
+   "film_start": 2.31,
+   "film_end": 3.05,
+   "words": 4,
+   "wps": 5.41,
+   "sps": 6.76,
+   "rms_db": -20.9,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l3",
+   "text": "Six in ten family caregivers also hold a job, and half say caregiving has hurt them financially.",
+   "start": 3.58,
+   "end": 9.2,
+   "film_start": 3.73,
+   "film_end": 9.35,
+   "words": 17,
+   "wps": 3.02,
+   "sps": 5.16,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": 0.84
+  },
+  {
+   "id": "l4",
+   "text": "Give yourself ten minutes a week: check your blood pressure and pulse, refill your own prescriptions, and write down one thing you need help with.",
+   "start": 10.04,
+   "end": 17.62,
+   "film_start": 10.19,
+   "film_end": 17.77,
+   "words": 25,
+   "wps": 3.3,
+   "sps": 4.22,
+   "rms_db": -19.4,
+   "match": 1.0,
+   "gap_after": 0.6
+  },
+  {
+   "id": "l5",
+   "text": "You take care of everyone else.",
+   "start": 18.22,
+   "end": 19.74,
+   "film_start": 18.37,
+   "film_end": 19.89,
+   "words": 6,
+   "wps": 3.95,
+   "sps": 5.26,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": 0.66
+  },
+  {
+   "id": "l6",
+   "text": "Who's checking on you?",
+   "start": 20.4,
+   "end": 21.18,
+   "film_start": 20.55,
+   "film_end": 21.33,
+   "words": 4,
+   "wps": 5.13,
+   "sps": 6.41,
+   "rms_db": -21.2,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: pace",
+  "l6: pace",
+  "stray sound after the last word (0.37 s at -29 dB): trim it"
+ ]
+}

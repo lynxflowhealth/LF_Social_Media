@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>w14-sunday-reset</title>
+<style>
+@font-face { font-family: "Inter Tight"; src: url(fonts/InterTightwght.ttf); font-weight: 100 900; }
+@font-face { font-family: "DM Mono"; src: url(fonts/DMMono-Medium.ttf); font-weight: 500; }
+html,body { margin:0; background:#000; overflow:hidden; }
+canvas { display:block; width:1080px; height:1920px; }
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="words.js"></script>
+<script src="caps.js"></script>
+<script src="picto_engine.js"></script>
+<script src="picto.js"></script>
+<script src="film.js"></script>
+<script>
+const LOGO = new Image(); LOGO.src = 'img/lynxflow-wordmark.png'; window.LOGO = LOGO;
+Promise.all(['900 40px "Inter Tight"', '700 40px "Inter Tight"', '800 40px "Inter Tight"', '500 20px "DM Mono"'].map((f) => document.fonts.load(f, 'Aa×?·0123$')).concat([LOGO.decode().catch(() => 0)]))
+  .then(() => { render(0); window.READY = true; });
+</script>
+</body></html>
