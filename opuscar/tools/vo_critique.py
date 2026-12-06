@@ -29,7 +29,24 @@ a = ap.parse_args()
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower().replace('-', ' '))
 ALIAS = [tuple(x.split('=')) for x in a.alias.split(',') if '=' in x]
 NUM = {'3': 'three', '0': 'zero', '1': 'one', '2': 'two', '4': 'four', '60': 'sixty'}
+_O = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+_T = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+def n2w(n):
+    if n < 20: return _O[n]
+    if n < 100: return _T[n // 10] + ('' if n % 10 == 0 else ' ' + _O[n % 10])
+    if n < 1000: return _O[n // 100] + ' hundred' + ('' if n % 100 == 0 else ' ' + n2w(n % 100))
+    return n2w(n // 1000) + ' thousand' + ('' if n % 1000 == 0 else ' ' + n2w(n % 1000))
+_ORD = {'one': 'first', 'two': 'second', 'three': 'third', 'five': 'fifth', 'eight': 'eighth', 'nine': 'ninth', 'twelve': 'twelfth'}
+def spell(m):
+    dol, num, cents, suf = m.group(1), m.group(2).replace(',', ''), m.group(3), (m.group(4) or '').lower()
+    w = n2w(int(num))
+    if suf in ('st', 'nd', 'rd', 'th'):
+        a, _, b = w.rpartition(' '); b = _ORD.get(b, b[:-1] + 'ieth' if b.endswith('y') else b + 'th'); w = (a + ' ' + b).strip()
+    if dol: w += ' dollars' + (' and ' + n2w(int(cents)) + ' cents' if cents else '')
+    elif cents: w += ' point ' + ' '.join(_O[int(c)] for c in cents)
+    return ' ' + w + ' '
 def canon(s):
+    s = re.sub(r'(\$)?(\d[\d,]*)(?:\.(\d+))?(st|nd|rd|th)?', spell, s)
     s = ' ' + norm(s) + ' '
     for src, dst in ALIAS: s = s.replace(' ' + norm(src) + ' ', ' ' + norm(dst) + ' ')
     return [NUM.get(w, w) for w in s.split()]

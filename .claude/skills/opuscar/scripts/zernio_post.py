@@ -6,6 +6,7 @@ session the network proxy injects the saved Zernio key for mcp.zernio.com (beare
 ZERNIO_API_KEY.
 
   python3 zernio_post.py status
+  (--yt-caption "..." gives YouTube its own description, e.g. with the clickable source links)
   python3 zernio_post.py draft    VIDEO.mp4 --at 2026-12-05T13:00:00Z --caption "..." --title "... #shorts"
   python3 zernio_post.py schedule VIDEO.mp4 --at 2026-12-05T13:00:00Z --caption "..." --title "... #shorts"   # ONLY after the owner approves this video
   python3 zernio_post.py delete POST_ID [POST_ID ...]                                                       # ONLY when the owner asks
@@ -54,11 +55,11 @@ def compose(caption, tags):
     return body + ('\n\n' + tags.strip() if tags and tags.strip() else '')
 
 
-def post(mode, path, at, caption, title, tags, only=None):
+def post(mode, path, at, caption, title, tags, only=None, yt_caption=None):
     url = upload(path); when = datetime.fromisoformat(at.replace('Z', '+00:00'))
     for plat, acc in ACCOUNTS.items():
         if only and plat not in only: continue
-        a = {'content': compose(caption, tags[plat]), 'platform': plat, 'account_id': acc, 'media_urls': url}
+        a = {'content': compose(yt_caption if (plat == 'youtube' and yt_caption) else caption, tags[plat]), 'platform': plat, 'account_id': acc, 'media_urls': url}
         if plat == 'youtube': a['title'] = title
         if mode == 'draft': a['is_draft'] = True
         else: a['schedule_minutes'] = max(5, round((when - datetime.now(timezone.utc)).total_seconds() / 60))
@@ -85,6 +86,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['status', 'draft', 'schedule', 'delete', 'retag']); ap.add_argument('args', nargs='*')
     ap.add_argument('--at'); ap.add_argument('--caption'); ap.add_argument('--title', default='')
     ap.add_argument('--ig-tags', default=''); ap.add_argument('--yt-tags', default='#Shorts'); ap.add_argument('--only', default='', help='instagram or youtube (default: both)')
+    ap.add_argument('--yt-caption', default='', help='YouTube description instead of --caption (e.g. with clickable source links)')
     o = ap.parse_args(); init()
     tags = {'instagram': o.ig_tags, 'youtube': o.yt_tags}
     if o.cmd == 'status': status()
@@ -93,8 +95,9 @@ if __name__ == '__main__':
     elif o.cmd == 'retag':
         if len(o.args) != 2 or not o.caption: sys.exit('need IG_POST_ID YT_POST_ID --caption (+ --ig-tags, --yt-tags)')
         for pid, plat in zip(o.args, ('instagram', 'youtube')):
-            print(plat, pid, Z.tool('posts_update', {'post_id': pid, 'content': compose(o.caption, tags[plat])}).get('text', '')[:80])
+            cap = o.yt_caption if (plat == 'youtube' and o.yt_caption) else o.caption
+            print(plat, pid, Z.tool('posts_update', {'post_id': pid, 'content': compose(cap, tags[plat])}).get('text', '')[:80])
     else:
         if not (o.args and o.at and o.caption): sys.exit('need VIDEO, --at and --caption (and --title for YouTube)')
         if not o.ig_tags and o.only != 'youtube': sys.exit('need --ig-tags (3-5 niche tags ending in #lynxflow) and --yt-tags (#Shorts + 2 topic tags)')
-        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90], tags, [p for p in o.only.split(',') if p])
+        post(o.cmd, o.args[0], o.at, o.caption, o.title or o.caption[:90], tags, [p for p in o.only.split(',') if p], o.yt_caption or None)
