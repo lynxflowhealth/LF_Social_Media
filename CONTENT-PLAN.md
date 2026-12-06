@@ -28,9 +28,11 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 
 - **Hashtags are per platform** (owner, 28 Nov 2026). Instagram gets 3–5 niche topic tags ending in #lynxflow. YouTube gets #Shorts plus 2 topic tags in the description, and #shorts in the title. No generic tags. `zernio_post.py` enforces this.
 
-- ~20s beats 40s (n = 3 posts; signal to keep testing).
-- Hook with the viewer's problem in the first 2 seconds; avoid company-first openers (n = 3).
-- One clear CTA per video.
+- **The first frame carries the hook** (6 Dec review, n = 14 IG posts): Instagram viewers leave at 3–8 s. Open on a finished, high-contrast image with the hook text already on screen (a big number, a bold question); never on a blank page being drawn. Voice starts within 0.1 s.
+- **Hook = a question about a number the viewer already has** ("120 over 80, what do they mean?", "when is your BP highest?"). Beat statement/abstract hooks on both platforms (n = 4 v 4; signal).
+- **YouTube: explainers of everyday body numbers win** (n = 5 v 5); product-led videos underperform. Evening slot has the best YouTube median.
+- **Length is not the limiter**: 20 s and 30 s held the same on Instagram (n = 14). Keep shorts 20–30 s; spend the effort on the first 3 s.
+- **Comment CTAs don't work yet** (0 comments on 6 asks). Where a CTA is allowed, prefer "save this for your next appointment".
 
 ## Production plan (v3): Lemo-Opuscar first (owner's preference, 27 Nov 2026)
 
