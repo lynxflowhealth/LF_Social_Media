@@ -1,0 +1,69 @@
+{
+ "take": "w04-hospital-safety/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 19.487,
+ "lufs": -19.8,
+ "true_peak": -3.2,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Your safety in the hospital depends on this.",
+   "start": 0.0,
+   "end": 2.18,
+   "film_start": 0.15,
+   "film_end": 2.33,
+   "words": 8,
+   "wps": 3.67,
+   "sps": 5.96,
+   "rms_db": -18.1,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l2",
+   "text": "Federal reviewers list staffing levels among the most-reported factors behind hospital errors.",
+   "start": 2.86,
+   "end": 7.64,
+   "film_start": 3.01,
+   "film_end": 7.79,
+   "words": 13,
+   "wps": 2.72,
+   "sps": 5.65,
+   "rms_db": -18.5,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l3",
+   "text": "So bring backup: a written medication list, a person who can speak up for you, and one question before any new medicine: what is this for?",
+   "start": 8.32,
+   "end": 16.26,
+   "film_start": 8.47,
+   "film_end": 16.41,
+   "words": 26,
+   "wps": 3.27,
+   "sps": 4.66,
+   "rms_db": -19.4,
+   "match": 0.96,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l4",
+   "text": "Your safety in the hospital depends on this.",
+   "start": 16.98,
+   "end": 19.06,
+   "film_start": 17.13,
+   "film_end": 19.21,
+   "words": 8,
+   "wps": 3.85,
+   "sps": 6.25,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l4: pace",
+  "stray sound after the last word (0.43 s at -33 dB): trim it"
+ ]
+}

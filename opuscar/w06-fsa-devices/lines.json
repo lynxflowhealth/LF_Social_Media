@@ -1,26 +1,7 @@
 [
-{
-"id": "l1",
-"text": "FSA money you didn't know you could spend."
-},
-{
-"id": "l2",
-"text": "A home blood pressure monitor is generally an eligible FSA and HSA expense."
-},
-{
-"id": "l3",
-"text": "So is a digital thermometer."
-},
-{
-"id": "l4",
-"text": "Rules vary by plan, so check your plan's eligible list first."
-},
-{
-"id": "l5",
-"text": "Then use the balance before your deadline."
-},
-{
-"id": "l6",
-"text": "FSA money you didn't know you could spend."
-}
+{"id": "l1", "text": "FSA money you didn't know you could spend."},
+{"id": "l2", "text": "A connected blood pressure cuff, a pulse oximeter, a one-lead EKG, usually eligible."},
+{"id": "l3", "text": "A body-composition scale often is."},
+{"id": "l4", "text": "But new IRS guidance says a smartwatch with ECG usually isn't, unless your doctor writes a letter of medical necessity."},
+{"id": "l5", "text": "Check your plan's list first."}
 ]

@@ -1,0 +1,6 @@
+W4 "Your safety in the hospital depends on this" — LynxFlow Health, week of 7 Dec 2026
+Style: Halftone Dossier (Lemo-Opuscar library grammar, experimental), vertical Canvas film. All picture drawn in code.
+Voice: ElevenLabs v4 (Mark) via Higgsfield; take tightened locally.
+Music and foley: synthesized in numpy (opuscar/kit/score_mix.py).
+Fonts: Inter, DM Mono (SIL OFL 1.1). Logo: LynxFlow Health.
+Facts: HHS ASPE patient safety environmental scan (Jun 2026).

@@ -59,7 +59,9 @@
   "comment": "Sources for this video: HHS ASPE — patient safety scan, Jun 2026: https://aspe.hhs.gov/sites/default/files/documents/606d1ece37c6f6d56a90d8dcdd685689/PTAC-Jun-2026-Patient-Safety-Escan.pdf",
   "ig_id": null,
   "yt_id": null,
-  "status": "pending"
+  "status": "draft",
+  "in_id": "6b15ea58bcc943372b3d0bb3",
+  "yo_id": "6b15ea5abcc943372b3d0bb9"
  },
  {
   "n": 5,
@@ -79,17 +81,17 @@
   "n": 6,
   "project": "w06-fsa-devices",
   "at": "2026-12-10T00:00:00Z",
-  "title": "FSA money you didn't know you could spend #shorts",
-  "ig_caption": "FSA money you didn't know you could spend.\n\nA home blood pressure monitor is generally an eligible FSA and HSA expense. So is a digital thermometer. Rules vary by plan, so check your plan's eligible list first. Then use the balance before your deadline.\n\nSave this before your FSA deadline.\n\nKeywords: FSA eligible items, HSA eligible expenses, blood pressure monitor FSA, use FSA money, year-end FSA spending, home health devices\n\nSources: Lively, Cigna, IRS (links in the comments). Educational only, not medical, tax or legal advice.",
-  "yt_caption": "FSA money you didn't know you could spend.\n\nA home blood pressure monitor is generally an eligible FSA and HSA expense. So is a digital thermometer. Rules vary by plan, so check your plan's eligible list first. Then use the balance before your deadline.\n\nSave this before your FSA deadline.\n\nSources:\nLively — BP monitor eligibility: https://livelyme.com/whats-eligible/blood-pressure-monitor-or-unit\nCigna — eligible expenses: https://www.cigna.com/individuals-families/member-resources/hsa-fsa-hra-payments/eligible-expenses\nIRS — medical expense FAQ: https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health",
-  "ig_tags": "#fsa #hsa #bloodpressure #fsaeligible #lynxflow",
-  "yt_tags": "#Shorts #FSA #BloodPressure",
-  "comment": "Sources for this video: Lively — BP monitor eligibility: https://livelyme.com/whats-eligible/blood-pressure-monitor-or-unit | Cigna — eligible expenses: https://www.cigna.com/individuals-families/member-resources/hsa-fsa-hra-payments/eligible-expenses | IRS — medical expense FAQ: https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health",
+  "title": "Your smartwatch probably isn't FSA eligible. These are #shorts",
+  "ig_caption": "FSA money you didn't know you could spend.\n\nA connected blood pressure cuff, a pulse oximeter and a one-lead EKG are usually FSA/HSA eligible. A body-composition scale often is (a plain weight scale usually needs a letter of medical necessity). New IRS guidance (Q&A 15, Sept 2026) says a smartwatch with ECG usually isn't eligible when it's bought for general health; it can qualify with a doctor's letter of medical necessity. Rules vary by plan, so check your plan's eligible list first.\n\nSave this before your FSA deadline.\n\nKeywords: FSA eligible devices, HSA eligible smartwatch, pulse oximeter FSA, EKG monitor HSA, smart scale FSA, letter of medical necessity, IRS wearable rule\n\nSources: IRS, NFP, Thomson Reuters, Lively, HSA Store (links in the comments). Educational only, not medical, tax or legal advice.",
+  "yt_caption": "FSA money you didn't know you could spend.\n\nA connected blood pressure cuff, a pulse oximeter and a one-lead EKG are usually FSA/HSA eligible. A body-composition scale often is (a plain weight scale usually needs a letter of medical necessity). New IRS guidance (Q&A 15, Sept 2026) says a smartwatch with ECG usually isn't eligible when it's bought for general health; it can qualify with a doctor's letter of medical necessity. Rules vary by plan, so check your plan's eligible list first.\n\nSave this before your FSA deadline.\n\nSources:\nIRS medical expense FAQ (wearables, Q&A 15): https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health\nNFP: IRS issues new FAQ on wearable devices: https://www.nfp.com/insights/irs-issues-new-faq-on-wearable-devices/\nThomson Reuters: IRS FAQ addresses wearables: https://tax.thomsonreuters.com/news/new-irs-medical-expenses-faq-addresses-wearable-devices/\nLively: BP monitor eligibility: https://livelyme.com/whats-eligible/blood-pressure-monitor-or-unit\nHSA Store: pulse oximeter: https://hsastore.com/hsa-eligibility-list/p/pulse-oximeter\nHSA Store: KardiaMobile 1-lead EKG: https://hsastore.com/kardiamobile-medical-grade-1-lead-ekg-heart-monitor/27961.html\nHSA Store: scales (LMN for weight-only): https://hsastore.com/HSA-Eligibility-List/S/Scale-for-Food-or-Weight-E632.aspx\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health",
+  "ig_tags": "#fsaeligible #hsa #pulseoximeter #remotemonitoring #lynxflow",
+  "yt_tags": "#Shorts #FSA #HSA",
+  "comment": "Sources for this video: IRS medical expense FAQ (wearables, Q&A 15): https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health | NFP: IRS issues new FAQ on wearable devices: https://www.nfp.com/insights/irs-issues-new-faq-on-wearable-devices/ | Thomson Reuters: IRS FAQ addresses wearables: https://tax.thomsonreuters.com/news/new-irs-medical-expenses-faq-addresses-wearable-devices/ | Lively: BP monitor eligibility: https://livelyme.com/whats-eligible/blood-pressure-monitor-or-unit | HSA Store: pulse oximeter: https://hsastore.com/hsa-eligibility-list/p/pulse-oximeter | HSA Store: KardiaMobile 1-lead EKG: https://hsastore.com/kardiamobile-medical-grade-1-lead-ekg-heart-monitor/27961.html | HSA Store: scales (LMN for weight-only): https://hsastore.com/HSA-Eligibility-List/S/Scale-for-Food-or-Weight-E632.aspx",
   "ig_id": null,
   "yt_id": null,
   "status": "draft",
-  "in_id": "6b15e96bfd5d22c0d900c34f",
-  "yo_id": "6b15e96d64b3dc347d5f65b3"
+  "in_id": "6b15eb4ce085044e013b9b21",
+  "yo_id": "6b15eb4e886e6ebfb773b29d"
  },
  {
   "n": 7,
