@@ -3,7 +3,10 @@
 set -e
 K=$(cd "$(dirname "$0")" && pwd); P=$(cd "$1" && pwd)
 mkdir -p "$P/fonts" "$P/img"
+G=https://raw.githubusercontent.com/google/fonts/main/ofl
+[ -s "$K/fonts/InterTightwght.ttf" ] || curl -sfL -o "$K/fonts/InterTightwght.ttf" "$G/intertight/InterTight%5Bwght%5D.ttf"
+[ -s "$K/fonts/DMMono-Medium.ttf" ] || curl -sfL -o "$K/fonts/DMMono-Medium.ttf" "$G/dmmono/DMMono-Medium.ttf"
 [ -s "$K/fonts/Inter.ttf" ] || curl -sfL -o "$K/fonts/Inter.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf"
-cp "$K/fonts/Inter.ttf" "$P/fonts/"; cp "$K"/*.js "$P/"
+cp "$K"/fonts/*.ttf "$P/fonts/"; cp "$K"/*.js "$K"/*_mix.py "$P/"
 cp "$K/../../public/brand/lynxflow-wordmark.png" "$K/../../public/brand/lynxflow-icon.png" "$P/img/"
 printf 'window.WORDS = %s;\nwindow.TIMING = %s;\n' "$(cat "$P/vo/words.json")" "$(cat "$P/vo/timing.json")" > "$P/words.js"

@@ -6,10 +6,10 @@
   const { seg, eo, back, mix } = SK;
   const INK = '#17120a', LIME = '#b8f25a', LIME_INK = '#2c4a00', RED = '#e8382d', INDIGO = '#2a2f6c', AMBER = '#ffb21f', PALE_RED = '#ffe0db';
   const WD = window.WORDS;
-  const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9$]/g, '').startsWith(w) && ++k === n) return x[1]; throw new Error('word ' + w); };
+  const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9$]/g, '') === w && ++k === n) return x[1]; throw new Error('word ' + w); };
   const T = {
     unused: at('unused'), disappear: at('disappear'), ends: at('ends'), unless: at('unless'), carry: at('carryover'), d680: at('$680'),
-    grace: at('grace'), months: at('months'), plan2: at('a', 2), not: at('not'), log: at('log'), balance: at('balance'), deadline: at('deadline'),
+    grace: at('grace'), months: at('months'), plan2: at('plan', 3) - 0.1, not: at('not'), log: at('log'), balance: at('balance'), deadline: at('deadline'),
     dont2: at('dont', 2), end: WD[WD.length - 1][2],
   };
   const DUR = +(T.end + 1.9).toFixed(2);

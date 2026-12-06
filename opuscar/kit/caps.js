@@ -8,7 +8,8 @@ window.makeCaps = function (words, o = {}) {
     let w = fix[w0] !== undefined ? fix[w0] : w0;
     if (!w) return;
     const len = cur.join(' ').length;
-    if (cur.length && len + 1 + w.length > max) flush();
+    const ends = /[.?!]$/.test(w);
+    if (cur.length && len + 1 + w.length > max + (ends && w.length <= 8 ? 8 : 0)) flush();
     if (t0 === null) t0 = a;
     cur.push(w);
     if (/[.?!:]$/.test(w) || (/,$/.test(w) && cur.join(' ').length >= 12)) flush();
