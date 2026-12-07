@@ -89,8 +89,8 @@
         let px = 92; const tw = (q) => { c.font = cond(800, q); return parts.reduce((a, [s2]) => a + c.measureText(s2).width, 0); }; while (tw(px) > 850 && px > 50) px -= 2;
         let x = 60; parts.forEach(([s2, col]) => { c.font = cond(800, px); const w = c.measureText(s2).width; if (col === ACC) { c.fillStyle = 'rgba(242,207,29,.14)'; c.fillRect(x - 6, y - px * .9, w + 12, px * 1.17); } text(s2, x, y, cond(800, px), col); x += w; });
         if (chk[i]) { c.fillStyle = PAPER; c.fillRect(950, y - 78, 76, 76); tickBox(950, y - 78, 76, chk[i], t); } c.restore(); });
-      plate(250, 1080, 580, 140, 'LF HEALTH'); logo(320, 1260, 440, seg(t, T.end + .2, T.end + .6), PAPER); }
-    c.setTransform(1, 0, 0, 1, 0, 0); bug(t); strap(t); wipe(t);
+      logo(250, 1120, 580, seg(t, T.first + .2, T.first + .6), PAPER); }
+    c.setTransform(1, 0, 0, 1, 0, 0); if (t < SC[4]) bug(t); strap(t); wipe(t);
   }
   CAPS = makeCaps(WORDS, { fix: { 'WISER': 'WISeR' }, max: 34 });
   window.render = render; window.DUR = DUR;
