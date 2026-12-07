@@ -8,7 +8,7 @@
   const T = { has: at('has'), six: at('six'), a: at('a'), wiser: at('wiser'), az: at('arizona'), nj: at('new'), oh: at('ohio'), ok: at('oklahoma'), tx: at('texas'), wa: at('washington'),
     for: at('for'), list: at('list'), provider: at('provider'), approval: at('approval'), procedure: at('procedure'), emergency: at('emergency'), excluded: at('excluded'), live: at('live'), ask: at('ask'),
     list2: at('list', 2), so: at('so'), six2: at('six', 2), states2: at('states', 2), med2: at('medicare', 2), services2: at('services', 2), approval2: at('approval', 2), first: at('first'), end: END() };
-  const DUR = +(T.end + 0.95).toFixed(2);
+  const DUR = +(T.end + 0.8).toFixed(2);
   const SC = [T.a - .25, T.for - .2, T.emergency - .2, T.live - .2, T.so - .2];
   const CN = 'TallInterTight';
   const cond = (w, s) => F(w, s, 'InterTight');
@@ -99,7 +99,7 @@
   for (let i = 0; i < 4; i++) EV.push({ t: +(T.six - .3 + i * .06).toFixed(3), type: 'flap', n: 4 });
   EV.push({ t: T.wiser, type: 'stamp', d: .2 });
   Object.values(LIT).forEach((v) => EV.push({ t: v, type: 'tick' }));
-  EV.push({ t: T.list, type: 'tick' }, { t: T.approval, type: 'tick' }, { t: T.procedure, type: 'tick' }, { t: T.excluded, type: 'stamp', d: .3 }, { t: T.ask, type: 'hit' },
+  EV.push({ t: T.list, type: 'tick' }, { t: T.approval, type: 'tick' }, { t: T.procedure, type: 'tick' }, { t: T.excluded, type: 'stamp', d: .3 }, { t: T.ask, type: 'tick' },
     { t: T.states2, type: 'tick' }, { t: T.med2, type: 'tick' }, { t: T.first, type: 'tick' }, { t: T.end + .2, type: 'logo' });
   window.EV = EV.sort((a, b) => a.t - b.t); window.TEXTS = () => [];
 })();
