@@ -7,9 +7,9 @@
   const INK = '#121417', INK2 = '#1B1E23', INK3 = '#22262C', ACC = '#F2CF1D', ACCL = '#F8DE4A', GOLD = '#D4B064', PAPER = '#F4F1E8', OLIVE = '#6E5A1E';
   const T = { has: at('has'), six: at('six'), a: at('a'), wiser: at('wiser'), az: at('arizona'), nj: at('new'), oh: at('ohio'), ok: at('oklahoma'), tx: at('texas'), wa: at('washington'),
     for: at('for'), list: at('list'), provider: at('provider'), approval: at('approval'), procedure: at('procedure'), emergency: at('emergency'), excluded: at('excluded'), live: at('live'), ask: at('ask'),
-    list2: at('list', 2), orig2: at('original', 2), prior2: at('prior', 2), six2: at('six', 2), end: END() };
+    list2: at('list', 2), so: at('so'), six2: at('six', 2), states2: at('states', 2), med2: at('medicare', 2), services2: at('services', 2), approval2: at('approval', 2), first: at('first'), end: END() };
   const DUR = +(T.end + 0.95).toFixed(2);
-  const SC = [T.a - .25, T.for - .2, T.emergency - .2, T.live - .2, T.orig2 - .2];
+  const SC = [T.a - .25, T.for - .2, T.emergency - .2, T.live - .2, T.so - .2];
   const CN = 'TallInterTight';
   const cond = (w, s) => F(w, s, 'InterTight');
   // ---- package parts
@@ -48,12 +48,19 @@
       c.save(); c.translate(x + s / 2, y + s / 2); c.scale(1 + .12 * Math.sin(Math.PI * Math.min(1, u)), 1 + .12 * Math.sin(Math.PI * Math.min(1, u)));
       c.fillStyle = u > .3 ? ACC : INK3; c.fillRect(-s / 2, -s / 2, s, s); c.fillStyle = u > .3 ? INK : '#5B616B'; c.font = cond(700, 28); c.textAlign = 'center'; c.fillText(st, 0, 10); c.restore(); }));
     const n = Object.values(LIT).filter((v) => t >= v).length; text(String(n), 980, 1300, cond(900, 150), ACC, 'right'); text('STATES IN THE PILOT', 980, 1340, F(500, 24, 'DMMono'), GOLD, 'right'); }
-  function doc(t) { const u = eo(seg(t, SC[1], SC[1] + .5)), sc = lerp(.08, 1, u), rot = lerp(-.4, -.03, u); c.save(); c.translate(lerp(900, 540, u), lerp(400, 860, u)); c.rotate(rot); c.scale(sc, sc);
-    c.fillStyle = PAPER; c.fillRect(-380, -440, 760, 880); c.fillStyle = INK; c.fillRect(-380, -440, 760, 110); text('PRIOR AUTHORIZATION', -340, -372, cond(800, 44), PAPER); text('REQUEST · ORIGINAL MEDICARE · WISeR', -340, -344, F(500, 18, 'DMMono'), GOLD);
-    const rows = [['Service on the short list', T.list], ['Provider asks for approval', T.provider + .2], ['Approved before the procedure', T.approval]];
-    rows.forEach(([s, t0], i) => { const y = -200 + i * 170; c.strokeStyle = INK; c.lineWidth = 4; c.strokeRect(-330, y - 40, 56, 56); const k = seg(t, t0, t0 + .2); if (k > 0) { c.strokeStyle = '#D8B30C'; c.lineWidth = 10; c.beginPath(); c.moveTo(-322, y - 14); c.lineTo(-306, y + 4); c.lineTo(lerp(-306, -268, k), lerp(4, -44, k)); c.stroke(); }
-      text(s, -240, y, cond(700, 44), INK); c.fillStyle = 'rgba(18,20,23,.12)'; c.fillRect(-240, y + 30, 520, 4); });
-    text('a short list of services, not all care', -330, 330, F(500, 28), OLIVE); c.restore(); }
+  function tickBox(bx, by, sz, t0, t) { c.strokeStyle = INK; c.lineWidth = 5; c.strokeRect(bx, by, sz, sz); const k = seg(t, t0, t0 + .25); if (k <= 0) return;
+    const P = [[bx + sz * .18, by + sz * .52], [bx + sz * .42, by + sz * .78], [bx + sz * .86, by + sz * .2]], l1 = Math.hypot(P[1][0] - P[0][0], P[1][1] - P[0][1]), l2 = Math.hypot(P[2][0] - P[1][0], P[2][1] - P[1][1]), d = eo(k) * (l1 + l2);
+    c.strokeStyle = '#B8960A'; c.lineWidth = sz * .16; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(P[0][0], P[0][1]);
+    if (d <= l1) c.lineTo(lerp(P[0][0], P[1][0], d / l1), lerp(P[0][1], P[1][1], d / l1)); else { c.lineTo(P[1][0], P[1][1]); const q = (d - l1) / l2; c.lineTo(lerp(P[1][0], P[2][0], q), lerp(P[1][1], P[2][1], q)); }
+    c.stroke(); c.lineCap = 'butt'; }
+  function doc(t) { const u = eo(seg(t, SC[1], SC[1] + .5)); c.save(); c.translate(540, lerp(1100, 820, u)); c.rotate(lerp(-.08, -.015, u)); c.globalAlpha = Math.min(1, u * 1.6);
+    c.fillStyle = 'rgba(0,0,0,.35)'; c.fillRect(-462, -452, 940, 900); c.fillStyle = PAPER; c.fillRect(-470, -460, 940, 900); c.fillStyle = INK; c.fillRect(-470, -460, 940, 130);
+    text('PRIOR AUTHORIZATION', -420, -386, cond(800, 56), PAPER); text('HOW IT WORKS · ORIGINAL MEDICARE · WISeR PILOT', -420, -352, F(500, 20, 'DMMono'), GOLD);
+    const rows = [['Your service is on', 'the short list', T.list], ['Your provider asks', 'Medicare for approval', T.approval], ['Medicare decides', 'before the procedure', T.procedure]];
+    rows.forEach(([a1, a2, t0], i) => { const y = -250 + i * 200; const v = seg(t, t0 - .35, t0 - .05);
+      c.save(); c.globalAlpha = .35 + .65 * v; text(String(i + 1), -420, y + 70, cond(900, 40), GOLD); tickBox(-380, y, 80, t0, t); text(a1, -270, y + 34, cond(700, 50), INK); text(a2, -270, y + 92, cond(800, 50), INK); c.restore();
+      if (i < 2) { c.fillStyle = 'rgba(18,20,23,.12)'; c.fillRect(-420, y + 140, 840, 4); } });
+    c.fillStyle = ACC; c.fillRect(-420, 340, 840, 70); text('Only a short list of services · not all care', 0, 386, cond(700, 36), INK, 'center'); c.restore(); }
   function render(t) {
     c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = INK; c.fillRect(0, 0, W, H);
     const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, 'rgba(242,207,29,.05)'); g.addColorStop(.5, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(212,176,100,.05)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
@@ -75,11 +82,14 @@
       text('Live in AZ, NJ, OH,', 110, 640, cond(800, 64), PAPER, 'left', seg(t, T.live - .1, T.live + .1)); text('OK, TX or WA?', 110, 720, cond(800, 64), PAPER, 'left', seg(t, T.live, T.live + .2));
       c.fillStyle = GOLD; c.fillRect(110, 780, 600 * eo(seg(t, T.ask, T.ask + .4)), 4);
       text('Ask your doctor:', 110, 870, cond(700, 56), GOLD, 'left', seg(t, T.ask, T.ask + .2)); text('is my procedure', 110, 960, cond(800, 76), PAPER, 'left', seg(t, T.procedure + 4.5 > 0 ? at('procedure', 2) - .1 : 0, at('procedure', 2) + .1)); text('on the list?', 110, 1050, cond(800, 76), ACC, 'left', seg(t, T.list2 - .1, T.list2 + .1)); }
-    else { text('RECAP', 48, 300, cond(800, 76), PAPER);
-      [['ORIGINAL MEDICARE', T.orig2], ['PRIOR AUTHORIZATION', T.prior2], ['SIX STATES · WISeR', T.six2]].forEach(([s, t0], i) => { const u = back(seg(t, SC[4] + i * .1, SC[4] + .3 + i * .1)); c.save(); c.globalAlpha = Math.min(1, u * 2); c.translate(0, (1 - u) * 50);
-        const y = 420 + i * 170; c.fillStyle = INK2; c.fillRect(48, y, 984, 140); c.fillStyle = ACC; c.fillRect(48, y, 140, 140); text(String(i + 1), 118, y + 100, cond(900, 90), INK, 'center'); text(s, 220, y + 92, cond(800, 56), PAPER);
-        const k = seg(t, t0, t0 + .2); if (k > 0) { c.strokeStyle = ACC; c.lineWidth = 10; c.beginPath(); c.moveTo(940, y + 70); c.lineTo(960, y + 92); c.lineTo(lerp(960, 1000, k), y + lerp(92, 40, k)); c.stroke(); } c.restore(); });
-      plate(250, 1000, 580, 160, 'LF HEALTH'); logo(320, 1220, 440, seg(t, T.end + .2, T.end + .6), PAPER); }
+    else { text('IN ONE SENTENCE', 48, 300, cond(800, 64), GOLD);
+      const L = [[['So in ', PAPER], ['six states,', ACC]], [['some ', PAPER], ['Original Medicare', ACC]], [['services now need', PAPER]], [['approval first.', ACC]]];
+      const t0s = [T.so, at('some') , T.services2, T.approval2], chk = [T.states2, T.med2, null, T.first];
+      L.forEach((parts, i) => { const y = 470 + i * 150, u = back(seg(t, t0s[i] - .12, t0s[i] + .2)); if (u <= 0) return; c.save(); c.globalAlpha = Math.min(1, u * 2); c.translate(0, (1 - u) * 40);
+        let px = 92; const tw = (q) => { c.font = cond(800, q); return parts.reduce((a, [s2]) => a + c.measureText(s2).width, 0); }; while (tw(px) > 850 && px > 50) px -= 2;
+        let x = 60; parts.forEach(([s2, col]) => { c.font = cond(800, px); const w = c.measureText(s2).width; if (col === ACC) { c.fillStyle = 'rgba(242,207,29,.14)'; c.fillRect(x - 6, y - px * .9, w + 12, px * 1.17); } text(s2, x, y, cond(800, px), col); x += w; });
+        if (chk[i]) { c.fillStyle = PAPER; c.fillRect(950, y - 78, 76, 76); tickBox(950, y - 78, 76, chk[i], t); } c.restore(); });
+      plate(250, 1080, 580, 140, 'LF HEALTH'); logo(320, 1260, 440, seg(t, T.end + .2, T.end + .6), PAPER); }
     c.setTransform(1, 0, 0, 1, 0, 0); bug(t); strap(t); wipe(t);
   }
   CAPS = makeCaps(WORDS, { fix: { 'WISER': 'WISeR' }, max: 34 });
@@ -89,7 +99,7 @@
   for (let i = 0; i < 4; i++) EV.push({ t: +(T.six - .3 + i * .06).toFixed(3), type: 'flap', n: 4 });
   EV.push({ t: T.wiser, type: 'stamp', d: .2 });
   Object.values(LIT).forEach((v) => EV.push({ t: v, type: 'tick' }));
-  EV.push({ t: T.list, type: 'tick' }, { t: T.provider + .2, type: 'tick' }, { t: T.approval, type: 'tick' }, { t: T.excluded, type: 'stamp', d: .3 }, { t: T.ask, type: 'hit' },
-    { t: T.orig2, type: 'tick' }, { t: T.prior2, type: 'tick' }, { t: T.six2, type: 'tick' }, { t: T.end + .2, type: 'logo' });
+  EV.push({ t: T.list, type: 'tick' }, { t: T.approval, type: 'tick' }, { t: T.procedure, type: 'tick' }, { t: T.excluded, type: 'stamp', d: .3 }, { t: T.ask, type: 'hit' },
+    { t: T.states2, type: 'tick' }, { t: T.med2, type: 'tick' }, { t: T.first, type: 'tick' }, { t: T.end + .2, type: 'logo' });
   window.EV = EV.sort((a, b) => a.t - b.t); window.TEXTS = () => [];
 })();

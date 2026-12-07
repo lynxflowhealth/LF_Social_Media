@@ -30,7 +30,13 @@ if a.level:
         segs[i] *= ramp
         print(f"{l['id']}: {20 * np.log10(g):+.1f} dB")
 if a.trim_tail:
-    end = int((L[-1]['end'] - (cuts[-2] / SR) + 0.12) * SR); s = segs[-1][:end]; n = int(0.08 * SR); s[-n:] *= np.linspace(1, 0, n); segs[-1] = s
+    # The aligner's word end often misses a quiet final consonant ("yours" -> the s; "first" -> the st), so follow the
+    # sound itself: keep every 10 ms frame within 45 dB of the line's peak, up to 0.6 s past the word end, plus 80 ms.
+    s = segs[-1]; e0 = int((L[-1]['end'] - (cuts[-2] / SR)) * SR); fr = int(0.01 * SR); thr = np.abs(s).max() * 10 ** (-45 / 20); e = e0
+    for i in range(e0, min(len(s) - fr, e0 + int(0.6 * SR)), fr):
+        if np.sqrt(np.mean(s[i:i + fr] ** 2)) > thr: e = i + fr
+    end = min(len(s), max(e0 + int(0.12 * SR), e + int(0.08 * SR))); s = s[:end].copy(); n = int(0.1 * SR); s[-n:] *= np.linspace(1, 0, n) ** 2; segs[-1] = s
+    print(f'trim tail: kept {(end - e0) / SR:.2f} s after the last word end')
 slow = dict(s.split('=') for s in a.slow)   # trim first: the spans refer to the unstretched take
 for i, l in enumerate(L):
     if l['id'] in slow:

@@ -50,6 +50,43 @@ def grid(mus, end, bpm, pattern, t0=0.0):
     while t < end: pattern(mus, t, k); t += s; k += 1
 
 
+def lufs(x, tmp):
+    """Integrated loudness (EBU R128) via ffmpeg."""
+    import subprocess, re
+    sf.write(tmp, x.astype(np.float32), SR)
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
+
+
+def limit(x, ceil_db=-2.0, look=0.004, rel=0.12):
+    """Look-ahead peak limiter: smooth gain (no clipping), peak detected on 4x oversampled audio."""
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    from scipy.signal import resample_poly
+    up = np.abs(resample_poly(x, 4, 1, axis=0)).max(1).reshape(-1, 4).max(1)[:len(x)]
+    up = np.maximum(up, np.abs(x).max(1)[:len(up)]); up = np.pad(up, (0, len(x) - len(up)), mode='edge')
+    req = np.minimum(1.0, db(ceil_db) / np.maximum(up, 1e-9))
+    L = max(1, int(look * SR))
+    g = minimum_filter1d(req, 2 * L + 1)
+    a = np.exp(-1 / (rel * SR)); gg = g.copy()            # release: gain rises back slowly
+    for i in range(1, len(gg)):
+        if gg[i] > gg[i - 1]: gg[i] = gg[i - 1] * a + gg[i] * (1 - a)
+    gg = np.minimum(uniform_filter1d(gg, L), req)           # smooth the attack, never above what is needed
+    return x * gg[:, None], 20 * np.log10(gg.min())
+
+
+def master(mix, path, target=-14.0, ceil_db=-2.0):
+    """Hand the mux a mix already at the target loudness with true peaks under the ceiling, so its loudnorm
+    runs in linear mode (a plain gain). Otherwise loudnorm falls back to dynamic mode, whose own limiter
+    audibly squashes loud words and hits (heard as clipping on W5/W8)."""
+    tmp = path + '.tmp.wav'; x = mix.copy()
+    for _ in range(4):
+        x = x * db(target - lufs(x, tmp)); x, gr = limit(x, ceil_db)
+        if abs(lufs(x, tmp) - target) < 0.15: break
+    got = lufs(x, tmp); os.remove(tmp)
+    print(f'master: {got:.1f} LUFS, peak limiter max {gr:.1f} dB')
+    return x
+
+
 def finish(here, mus, fx, N, over=17.0, take='vo/take1_tight.wav', offset=0.15, fx_duck=-8, out='out/mix.wav'):
     vox = buf(N); vm = np.zeros(N)
     y, sr = sf.read(os.path.join(here, take))
@@ -71,6 +108,7 @@ def finish(here, mus, fx, N, over=17.0, take='vo/take1_tight.wav', offset=0.15, 
     mix = music + fxs + vox
     mix = np.stack([hp(mix[:, 0], 40), hp(mix[:, 1], 40)], 1); mix = mix / np.abs(mix).max() * db(-1)
     os.makedirs(os.path.join(here, 'out'), exist_ok=True)
+    mix = master(mix, os.path.join(here, out))
     sf.write(os.path.join(here, out), mix.astype(np.float32), SR)
     print('mix', round(N / SR, 2), 's; voice', round(rms(vox[vk]), 1), 'dB; music under voice', round(rms(music[vk]), 1),
           f'(voice +{rms(vox[vk]) - rms(music[vk]):.1f} dB); fx under voice', round(rms(fxs[vk]), 1))
