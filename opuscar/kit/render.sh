@@ -3,6 +3,7 @@
 set -e
 HERE=$(cd "$1" && pwd); LIB=${LIB:-/root/lemo-opuscar}; export LIB; PY="$LIB/.venv/bin/python"; N=$(basename "$HERE")
 sh "$(dirname "$0")/prep.sh" "$HERE"
+if [ -f "$HERE/vo/take1_edit.wav" ] && [ -f "$HERE/vo/take1_tight.wav" ]; then "$PY" "$(dirname "$0")/../tools/vo_cutcheck.py" "$HERE" || { echo "render.sh: speech was cut when tightening the take, stopping" >&2; exit 1; }; fi
 cd "$LIB"
 EVO=$(node core/render/events.mjs "$HERE" --size 1080x1920 2>&1); echo "$EVO" | tail -1; if echo "$EVO" | grep -q pageerror; then echo "render.sh: film error, stopping: $(echo "$EVO" | grep pageerror | head -1)" >&2; exit 1; fi
 "$PY" "$HERE/mix.py"
