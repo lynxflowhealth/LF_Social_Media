@@ -1,8 +1,8 @@
 {
- "take": "w13-drug-prices/vo/take1_tight.wav",
+ "take": "/home/user/LF_Social_Media/opuscar/w13-drug-prices/vo/take1_tight.wav",
  "offset": 0.15,
- "duration": 22.12,
- "lufs": -18.5,
+ "duration": 23.42,
+ "lufs": -18.7,
  "true_peak": -0.9,
  "lines": [
   {
@@ -29,69 +29,68 @@
    "words": 14,
    "wps": 2.57,
    "sps": 5.51,
-   "rms_db": -17.9,
-   "match": 0.86,
-   "gap_after": 1.12
+   "rms_db": -18.2,
+   "match": 0.79,
+   "gap_after": 1.22
   },
   {
    "id": "l3",
    "text": "Ozempic's negotiated price is about two hundred seventy-four dollars a month, down from nine hundred fifty-nine.",
-   "start": 10.58,
-   "end": 15.76,
-   "film_start": 10.73,
-   "film_end": 15.91,
+   "start": 10.68,
+   "end": 15.92,
+   "film_start": 10.83,
+   "film_end": 16.07,
    "words": 18,
-   "wps": 3.47,
-   "sps": 5.79,
+   "wps": 3.44,
+   "sps": 5.73,
    "rms_db": -18.2,
    "match": 1.0,
-   "gap_after": 0.64
+   "gap_after": 0.94
   },
   {
    "id": "l4",
    "text": "What you pay depends on your plan, so check your plan's drug list.",
-   "start": 16.4,
-   "end": 19.48,
-   "film_start": 16.55,
-   "film_end": 19.63,
+   "start": 16.86,
+   "end": 19.96,
+   "film_start": 17.01,
+   "film_end": 20.11,
    "words": 13,
-   "wps": 4.22,
-   "sps": 4.55,
+   "wps": 4.19,
+   "sps": 4.52,
    "rms_db": -18.2,
    "match": 1.0,
-   "gap_after": 0.56
+   "gap_after": 0.86
   },
   {
    "id": "l5",
    "text": "Fifteen drugs.",
-   "start": 20.04,
-   "end": 20.7,
-   "film_start": 20.19,
-   "film_end": 20.85,
+   "start": 20.82,
+   "end": 21.52,
+   "film_start": 20.97,
+   "film_end": 21.67,
    "words": 2,
-   "wps": 3.03,
-   "sps": 4.55,
-   "rms_db": -18.0,
+   "wps": 2.86,
+   "sps": 4.29,
+   "rms_db": -18.2,
    "match": 1.0,
-   "gap_after": 0.0
+   "gap_after": 1.06
   },
   {
    "id": "l6",
    "text": "January first.",
-   "start": 20.7,
-   "end": 22.0,
-   "film_start": 20.85,
-   "film_end": 22.15,
+   "start": 22.58,
+   "end": 23.3,
+   "film_start": 22.73,
+   "film_end": 23.45,
    "words": 2,
-   "wps": 1.54,
-   "sps": 3.08,
-   "rms_db": -19.4,
+   "wps": 2.78,
+   "sps": 5.56,
+   "rms_db": -18.3,
    "match": 1.0,
    "gap_after": null
   }
  ],
  "flags": [
-  "l2: words",
-  "l5: gap"
+  "l2: words"
  ]
 }

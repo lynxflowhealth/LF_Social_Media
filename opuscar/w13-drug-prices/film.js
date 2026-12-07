@@ -7,8 +7,8 @@
   const INK = '#17120a', LIME = '#b8f25a', LIME_INK = '#2c4a00', RED = '#e8382d', INDIGO = '#2a2f6c', AMBER = '#ffb21f', SKY = '#b9dcff';
   const WD = window.WORDS;
   const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9$]/g, '') === w && ++k === n) return x[1]; throw new Error('word ' + w); };
-  const T = { cheaper: at('cheaper'), jan: at('january'), second: at('second'), neg: at('negotiated'), incl: at('including'), oz: at('ozempic'), weg: at('wagovii'), tre: at('trelogy'), xt: at('extandy'),
-    ozs: at('ozempics'), d274: at('$274'), down: at('down'), d959: at('959'), what: at('what'), pay: at('pay'), check: at('check'), list: at('list'), f2: at('15', 2), jan2: at('january', 2), end: WD[WD.length - 1][2] };
+  const T = { cheaper: at('cheaper'), jan: at('january'), second: at('second'), neg: at('negotiated'), incl: at('including'), oz: at('ozempic'), weg: at('wagovi'), tre: at('trelogy'), xt: at('ex'),
+    ozs: at('ozempics'), d274: at('$274'), down: at('down'), d959: at('$959'), what: at('what'), pay: at('pay'), check: at('check'), list: at('list'), f2: at('15', 2), jan2: at('january', 2), end: WD[WD.length - 1][2] };
   const DUR = +(T.end + 2.0).toFixed(2);
   const DRUGS = ['Ozempic · Wegovy · Rybelsus', 'Trelegy Ellipta', 'Xtandi', 'Pomalyst', 'Ibrance', 'Ofev', 'Linzess', 'Calquence', 'Austedo', 'Breo Ellipta', 'Tradjenta', 'Xifaxan', 'Vraylar', 'Janumet', 'Otezla'];
   const R0 = 6, LISTC = 5, NEGC = 6, PAYC = 7;
@@ -106,6 +106,6 @@
     DUR, nc: 20, EV, CAM, cell, merged, overlay, sel, refs, FX, status, colw, vcy: 0.36,
     fx0: [P('15 DRUGS GET CHEAPER JAN 1')], name0: 'B1', file: 'medicare-negotiated-prices-2027.sheet', tabs: [['round 2', true], ['round 1', false], ['+', false]],
     cfOn: (t) => (t >= T.cheaper && t < negT(14) + 0.2) || (t >= T.pay && t < payT(14) + 0.2), dollar: (t) => t >= T.d274 && t < T.d274 + 0.4,
-    caps: makeCaps(WD, { fix: { 'ozempic,': 'Ozempic,', 'wagovii,': 'Wegovy,', 'trelogy,': 'Trelegy', 'extandy.': 'Xtandi.', '959.': '$959.' }, max: 26 }),
+    caps: makeCaps(WD, { fix: { 'ozempic,': 'Ozempic,', 'wagovi,': 'Wegovy,', 'trelogy,': 'Trelegy', 'ex': '', '-standy.': 'Xtandi.', '$959.': '$959.' }, max: 26 }),
   });
 })();

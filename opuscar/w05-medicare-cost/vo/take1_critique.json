@@ -1,5 +1,5 @@
 {
- "take": "w05-medicare-cost/vo/take1.mp3",
+ "take": "/home/user/LF_Social_Media/opuscar/w05-medicare-cost/vo/take1.mp3",
  "offset": 0.15,
  "duration": 23.876,
  "lufs": -18.1,
@@ -44,7 +44,7 @@
    "wps": 3.28,
    "sps": 4.69,
    "rms_db": -18.7,
-   "match": 1.0,
+   "match": 0.95,
    "gap_after": 0.66
   },
   {

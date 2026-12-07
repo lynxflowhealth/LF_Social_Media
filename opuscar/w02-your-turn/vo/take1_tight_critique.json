@@ -1,8 +1,8 @@
 {
- "take": "w02-your-turn/vo/take1_tight.wav",
+ "take": "/home/user/LF_Social_Media/opuscar/w02-your-turn/vo/take1_tight.wav",
  "offset": 0.15,
- "duration": 20.38,
- "lufs": -16.5,
+ "duration": 21.002,
+ "lufs": -16.6,
  "true_peak": -0.9,
  "lines": [
   {
@@ -17,71 +17,71 @@
    "sps": 5.56,
    "rms_db": -15.5,
    "match": 1.0,
-   "gap_after": 0.56
+   "gap_after": 0.7
   },
   {
    "id": "l2",
    "text": "Now it's your turn.",
-   "start": 2.0,
-   "end": 2.68,
-   "film_start": 2.15,
-   "film_end": 2.83,
+   "start": 2.14,
+   "end": 2.82,
+   "film_start": 2.29,
+   "film_end": 2.97,
    "words": 4,
    "wps": 5.88,
    "sps": 5.88,
    "rms_db": -15.5,
    "match": 1.0,
-   "gap_after": 0.56
+   "gap_after": 0.6
   },
   {
    "id": "l3",
    "text": "Sixty-three million Americans are family caregivers, and one in five say their own health has gotten worse because of it.",
-   "start": 3.24,
-   "end": 9.88,
-   "film_start": 3.39,
-   "film_end": 10.03,
+   "start": 3.42,
+   "end": 10.1,
+   "film_start": 3.57,
+   "film_end": 10.25,
    "words": 21,
-   "wps": 3.16,
-   "sps": 4.97,
+   "wps": 3.14,
+   "sps": 4.94,
    "rms_db": -15.5,
    "match": 1.0,
-   "gap_after": 0.48
+   "gap_after": 0.46
   },
   {
    "id": "l4",
    "text": "This week, check three things for yourself: your blood pressure, your own medications, and the appointment you keep putting off.",
-   "start": 10.36,
-   "end": 17.08,
-   "film_start": 10.51,
-   "film_end": 17.23,
+   "start": 10.56,
+   "end": 17.28,
+   "film_start": 10.71,
+   "film_end": 17.43,
    "words": 20,
    "wps": 2.98,
    "sps": 4.17,
    "rms_db": -15.5,
    "match": 1.0,
-   "gap_after": 0.56
+   "gap_after": 0.68
   },
   {
    "id": "l5",
    "text": "You take care of everyone else.",
-   "start": 17.64,
-   "end": 19.0,
-   "film_start": 17.79,
-   "film_end": 19.15,
+   "start": 17.96,
+   "end": 19.32,
+   "film_start": 18.11,
+   "film_end": 19.47,
    "words": 6,
    "wps": 4.41,
    "sps": 5.88,
    "rms_db": -15.5,
    "match": 1.0,
-   "gap_after": 0.54
+   "gap_after": 0.64
   },
   {
    "id": "l6",
    "text": "Now it's your turn.",
-   "start": 19.54,
-   "end": 20.26,
-   "film_start": 19.69,
-   "film_end": 20.41,
+   "start": 19.96,
+   "end": 20.68,
+   "film_start": 20.11,
+   "film_end": 20.83,
    "words": 4,
    "wps": 5.56,
    "sps": 5.56,
@@ -90,5 +90,7 @@
    "gap_after": null
   }
  ],
- "flags": []
+ "flags": [
+  "stray sound after the last word (0.32 s at -33 dB): trim it"
+ ]
 }

@@ -1,83 +1,83 @@
 {
- "take": "vo/take1_tight.wav",
+ "take": "/home/user/LF_Social_Media/opuscar/w06-fsa-devices/vo/take1_tight.wav",
  "offset": 0.15,
- "duration": 19.16,
- "lufs": -17.3,
+ "duration": 20.09,
+ "lufs": -17.4,
  "true_peak": -0.9,
  "lines": [
   {
    "id": "l1",
    "text": "FSA money you didn't know you could spend.",
    "start": 0.0,
-   "end": 2.08,
+   "end": 2.1,
    "film_start": 0.15,
-   "film_end": 2.23,
+   "film_end": 2.25,
    "words": 8,
-   "wps": 3.85,
-   "sps": 4.33,
+   "wps": 3.81,
+   "sps": 4.29,
    "rms_db": -16.5,
    "match": 1.0,
-   "gap_after": 0.58
+   "gap_after": 0.7
   },
   {
    "id": "l2",
    "text": "A connected blood pressure cuff, a pulse oximeter, a one-lead EKG, usually eligible.",
-   "start": 2.66,
-   "end": 7.78,
-   "film_start": 2.81,
-   "film_end": 7.93,
+   "start": 2.8,
+   "end": 7.92,
+   "film_start": 2.95,
+   "film_end": 8.07,
    "words": 14,
    "wps": 2.73,
    "sps": 4.88,
    "rms_db": -16.5,
    "match": 1.0,
-   "gap_after": 0.54
+   "gap_after": 0.82
   },
   {
    "id": "l3",
    "text": "A body-composition scale often is.",
-   "start": 8.32,
-   "end": 10.14,
-   "film_start": 8.47,
-   "film_end": 10.29,
+   "start": 8.74,
+   "end": 10.56,
+   "film_start": 8.89,
+   "film_end": 10.71,
    "words": 6,
    "wps": 3.3,
    "sps": 6.59,
    "rms_db": -16.5,
    "match": 1.0,
-   "gap_after": 0.56
+   "gap_after": 0.68
   },
   {
    "id": "l4",
    "text": "But new IRS guidance says a smartwatch with ECG usually isn't, unless your doctor writes a letter of medical necessity.",
-   "start": 10.7,
-   "end": 17.34,
-   "film_start": 10.85,
-   "film_end": 17.49,
+   "start": 11.24,
+   "end": 17.9,
+   "film_start": 11.39,
+   "film_end": 18.05,
    "words": 20,
-   "wps": 3.01,
-   "sps": 4.97,
+   "wps": 3.0,
+   "sps": 4.95,
    "rms_db": -16.4,
    "match": 1.0,
-   "gap_after": 0.68
+   "gap_after": 0.78
   },
   {
    "id": "l5",
    "text": "Check your plan's list first.",
-   "start": 18.02,
-   "end": 18.98,
-   "film_start": 18.17,
-   "film_end": 19.13,
+   "start": 18.68,
+   "end": 19.7,
+   "film_start": 18.83,
+   "film_end": 19.85,
    "words": 5,
-   "wps": 5.21,
-   "sps": 5.21,
-   "rms_db": -16.4,
+   "wps": 4.9,
+   "sps": 4.9,
+   "rms_db": -16.3,
    "match": 1.0,
    "gap_after": null
   }
  ],
  "flags": [
   "l3: pace",
-  "stray sound after the last word (0.18 s at -32 dB): trim it"
+  "stray sound after the last word (0.39 s at -31 dB): trim it"
  ]
 }

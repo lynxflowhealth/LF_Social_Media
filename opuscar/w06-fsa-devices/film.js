@@ -68,7 +68,8 @@
     if (t >= T.smart && t < T.letter + .1) { const k = .5 + .5 * Math.sin(t * 22); c.save(); c.globalAlpha = k * seg(t, T.isnt - .1, T.isnt + .1); c.fillStyle = P.no; c.beginPath(); c.arc(650, 1060, 10, 0, 7); c.fill(); c.restore(); }
     const u = eio(seg(t, T.letter - .1, T.letter + .25)); if (u > 0) { const y = lerp(880, 1060, u); c.save(); c.globalAlpha = Math.min(1, u * 3); c.fillStyle = '#2A2F2C'; c.strokeStyle = `rgba(${P.cur},1)`; c.lineWidth = 3; c.beginPath(); c.roundRect(586, y - 26, 128, 52, 8); c.fill(); c.stroke(); c.restore(); silk('LMN', 650, y + 10, 26, 900, 'center', Math.min(1, u * 3), `rgba(${P.curH},1)`); }
   }
-  function listChip(t) { const [x, y] = LST, lit = seg(t, T.check, T.check + .3);
+  function listChip(t) { const vis = t < T.a - .25 ? 1 : seg(t, T.check + .05, T.check + .35); if (vis <= 0) return; c.save(); c.globalAlpha *= vis; listChip0(t); c.restore(); }
+  function listChip0(t) { const [x, y] = LST, lit = seg(t, T.check, T.check + .3);
     c.fillStyle = P.body; c.beginPath(); c.roundRect(x - 300, y - 110, 600, 220, 14); c.fill(); c.strokeStyle = lit > 0 ? `rgba(${P.cur},${.4 + .6 * lit})` : 'rgba(242,238,225,.35)'; c.lineWidth = 3; c.stroke();
     ['BP cuff · pulse ox · 1-lead EKG', 'body-composition scale', 'smartwatch: only with LMN'].forEach((r, i) => { const yy = y - 50 + i * 54, u = seg(t, T.list + i * .2, T.list + i * .2 + .2);
       c.strokeStyle = P.silk; c.lineWidth = 4; c.strokeRect(x - 270, yy - 18, 30, 30); if (u > 0) { c.strokeStyle = `rgba(${P.cur},1)`; c.lineWidth = 6; c.beginPath(); c.moveTo(x - 266, yy - 2); c.lineTo(x - 256, yy + 8); c.lineTo(x - 238, yy - 16); c.stroke(); }

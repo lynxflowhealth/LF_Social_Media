@@ -8,8 +8,8 @@
   const HUE = { plat: '#B9C2CC', gold: '#E1B94B', silver: '#9EA8B3', bronze: '#C27C4E', cat: '#8A7FB0', hsa: '#2BA39A', coin: '#E2A93B', fam: '#E86A5C', soil: '#9C7A5B', grey: '#D3CCC0', plate: '#E9E2D4' };
   const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), mix = (a, b, u) => a.map((v, i) => Math.round(v + (b[i] - v) * u)), rgb = (a) => `rgb(${a[0]},${a[1]},${a[2]})`;
   const tones = (h, gray = 0) => { let b = hex(h); if (gray) b = mix(b, hex(HUE.grey), gray); return [rgb(mix(b, [255, 250, 240], .22)), rgb(b), rgb(mix(b, DARK, .25))]; };
-  const T = { are: at('are'), starting: at('starting'), bronze: at('bronze'), cat: at('catastrophic'), market: at('marketplace'), elig: at('age'), for: at('for'), n45: at('$4'), or: at('or'), n9: at('$9'),
-    plus: at('plus'), from: at('from', 2), and2: at('and', 2), hsa2: at('hsa', 2), expire: at('expire'), more2: at('more', 3), end: END() };
+  const T = { are: at('are'), starting: at('starting'), bronze: at('bronze'), cat: at('catastrophic'), market: at('marketplace'), elig: at('eligible'), for: at('for'), n45: at('$4'), or: at('or'), n9: at('$9'),
+    plus: at('plus'), from: at('from', 2), and2: at('and', 2), hsa2: at('hsa', 3), expire: at('expire'), more2: at('more', 3), end: END() };
   const DUR = +(T.end + 2.2).toFixed(2);
   const SC = [T.starting - .2, T.n45 - .9, T.and2 - .15, T.more2 - .2];
   // projection
@@ -85,7 +85,7 @@
       halo('Sources: GoodRx · Health Plan News · Truemed', 140, 1452, F(500, 22), '#5A5260'); c.restore(); logo(325, 1530, 430, seg(t, T.end + .3, T.end + .7), '#FBF8F1'); }
     if (t < T.end + .2) label(t);
   }
-  CAPS = makeCaps(WORDS, { fix: { 'age': 'HSA-eligible.', 'as': 'as', '$4': '$4,500,', ',500,': '', '$9': '$9,000', ',000': '', '1': '$1,000', '2027,': '2027,' }, max: 28 });
+  CAPS = makeCaps(WORDS, { fix: { '-eligible.': 'eligible.', '$4': '$4,500', ',500': '', '$9': '$9,000', ',000': '', '1': '$1,000' }, max: 28 });
   window.render = render; window.DUR = DUR;
   const EV = [];
   SC.forEach((t) => EV.push({ t: +t.toFixed(3), type: 'whoosh' }));

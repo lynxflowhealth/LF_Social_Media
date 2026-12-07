@@ -1,5 +1,5 @@
 {
- "take": "w12-telehealth/vo/take1.mp3",
+ "take": "/home/user/LF_Social_Media/opuscar/w12-telehealth/vo/take1.mp3",
  "offset": 0.15,
  "duration": 20.036,
  "lufs": -20.4,
@@ -44,7 +44,7 @@
    "wps": 3.31,
    "sps": 5.1,
    "rms_db": -19.7,
-   "match": 0.96,
+   "match": 0.92,
    "gap_after": 0.7
   },
   {

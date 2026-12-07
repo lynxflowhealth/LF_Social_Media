@@ -71,7 +71,7 @@
     if (flash > 0) { c.fillStyle = `rgba(255,255,255,${.45 * flash})`; c.fillRect(0, 0, W, H); }
     if (si !== 6 || t < T.end) plateCap(t);
   }
-  CAPS = makeCaps(WORDS, { fix: { '-': 'yours.' }, max: 24 });
+  CAPS = makeCaps(WORDS, { fix: { 'Carry': 'Carryover', 'over': '', 'over.': '', '$3': '$3,500.', ',500.': '' }, max: 24 });
   window.render = render; window.DUR = DUR;
   const EV = [];
   SC.forEach((t) => EV.push({ t: +t.toFixed(3), type: 'cut' }));

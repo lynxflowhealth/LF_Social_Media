@@ -1,5 +1,5 @@
 {
- "take": "w13-drug-prices/vo/take1.mp3",
+ "take": "/home/user/LF_Social_Media/opuscar/w13-drug-prices/vo/take1.mp3",
  "offset": 0.15,
  "duration": 23.484,
  "lufs": -18.5,
@@ -23,15 +23,15 @@
    "id": "l2",
    "text": "It's the second round of prices Medicare negotiated, including Ozempic, Wegovy, Trelegy and Xtandi.",
    "start": 4.02,
-   "end": 10.06,
+   "end": 9.46,
    "film_start": 4.17,
-   "film_end": 10.21,
+   "film_end": 9.61,
    "words": 14,
-   "wps": 2.32,
-   "sps": 4.97,
-   "rms_db": -19.2,
-   "match": 1.0,
-   "gap_after": 0.62
+   "wps": 2.57,
+   "sps": 5.51,
+   "rms_db": -18.9,
+   "match": 0.79,
+   "gap_after": 1.22
   },
   {
    "id": "l3",
@@ -91,6 +91,7 @@
   }
  ],
  "flags": [
+  "l2: words",
   "l5: level"
  ]
 }

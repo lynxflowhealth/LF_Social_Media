@@ -1,5 +1,5 @@
 {
- "take": "w08-hsa-eligible/vo/take1.mp3",
+ "take": "/home/user/LF_Social_Media/opuscar/w08-hsa-eligible/vo/take1.mp3",
  "offset": 0.15,
  "duration": 21.891,
  "lufs": -20.7,
@@ -37,15 +37,15 @@
    "id": "l3",
    "text": "Starting this year, bronze and catastrophic plans from the Marketplace count as H S A eligible.",
    "start": 3.5,
-   "end": 7.62,
+   "end": 8.54,
    "film_start": 3.65,
-   "film_end": 7.77,
+   "film_end": 8.69,
    "words": 16,
-   "wps": 3.88,
-   "sps": 6.07,
-   "rms_db": -20.4,
-   "match": 0.75,
-   "gap_after": 1.68
+   "wps": 3.17,
+   "sps": 4.96,
+   "rms_db": -20.3,
+   "match": 0.81,
+   "gap_after": 0.76
   },
   {
    "id": "l4",
@@ -54,11 +54,11 @@
    "end": 16.48,
    "film_start": 9.45,
    "film_end": 16.63,
-   "words": 28,
-   "wps": 3.9,
-   "sps": 5.43,
+   "words": 29,
+   "wps": 4.04,
+   "sps": 5.57,
    "rms_db": -20.2,
-   "match": 0.82,
+   "match": 0.83,
    "gap_after": 1.04
   },
   {
@@ -92,7 +92,7 @@
  ],
  "flags": [
   "l2: pace",
-  "l3: pace, words, gap",
+  "l3: words",
   "l4: words",
   "stray sound after the last word (0.37 s at -37 dB): trim it"
  ]

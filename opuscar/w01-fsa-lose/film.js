@@ -8,7 +8,7 @@
   const WD = window.WORDS;
   const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9$]/g, '') === w && ++k === n) return x[1]; throw new Error('word ' + w); };
   const T = {
-    unused: at('unused'), disappear: at('disappear'), ends: at('ends'), unless: at('unless'), carry: at('carryover'), d680: at('$680'),
+    unused: at('unused'), disappear: at('disappear'), ends: at('ends'), unless: at('unless'), carry: at('carryover'), d680: at('680'),
     grace: at('grace'), months: at('months'), plan2: at('plan', 3) - 0.1, not: at('not'), log: at('log'), balance: at('balance'), deadline: at('deadline'),
     dont2: at('dont', 2), end: WD[WD.length - 1][2],
   };
