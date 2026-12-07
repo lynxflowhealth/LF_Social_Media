@@ -36,24 +36,24 @@ All Remotion drafts (Tue, Wed, Fri, Sat) were deleted at the owner's request; on
 
 ## Week of 7 Dec 2026 — 14 videos (`WEEK-DEC7-SCRIPTS.md`, posts in `WEEK-DEC7-POSTS.json`, tool `tools/week_post.py`)
 
-All are **Zernio drafts, not approved**. 7 Dec (2nd pass): all 14 re-voiced without chopped line endings (vo_prep now cuts only measured silence; vo_cutcheck guards renders), natural length (W5 25.6 s, W7 26.3 s, W9 28.5 s, W13 25.5 s), all drafts replaced. Earlier 7 Dec: audio re-mastered (no loudnorm squashing) and drafts replaced for W1, W3, W4, W5, W7, W8, W9, W11, W13, W14; W9 re-voiced with a one-sentence recap. Replace a draft after a re-render with `week_post.py redraft N`. Sources go in the first comment after a post is live (`week_post.py comment N`); schedule only on the owner's yes (`week_post.py schedule N`).
+**All 14 approved by the owner on 7 Dec and SCHEDULED on Instagram + YouTube** (IDs below; drafts deleted). Sources comment goes on after each post is live (`week_post.py comment N`; the Sunday weekly task does it). 7 Dec (2nd pass): all 14 re-voiced without chopped line endings (vo_prep now cuts only measured silence; vo_cutcheck guards renders), natural length (W5 25.6 s, W7 26.3 s, W9 28.5 s, W13 25.5 s), all drafts replaced. Earlier 7 Dec: audio re-mastered (no loudnorm squashing) and drafts replaced for W1, W3, W4, W5, W7, W8, W9, W11, W13, W14; W9 re-voiced with a one-sentence recap. Replace a draft after a re-render with `week_post.py redraft N`. Sources go in the first comment after a post is live (`week_post.py comment N`); schedule only on the owner's yes (`week_post.py schedule N`).
 
 | # | Project | Dated (UTC) | Title | IG / YT draft |
 |---|---|---|---|---|
-| W1 | `w01-fsa-lose` | 2026-12-07 17:00 | Don't lose your FSA money (carryover vs grace period) #shorts | 6b1628d710298f664b4df3c6 / 6b1628d9c3e101e5623f47bf |
-| W2 | `w02-your-turn` | 2026-12-08 00:00 | You take care of everyone else. Now it's your turn. #shorts | 6b1628fa10298f664b4df459 / 6b1628fbc3e101e5623f489d |
-| W3 | `w03-aca-7days` | 2026-12-08 17:00 | Health insurance deadline: 7 days left (Dec 15) #shorts | 6b16291c10298f664b4df553 / 6b16291d8ca68fd60cd546d9 |
-| W4 | `w04-hospital-safety` | 2026-12-09 00:00 | Your safety in the hospital depends on this #shorts | 6b16293e9cbd5be878d31510 / 6b16293f8ca68fd60cd547c6 |
-| W5 | `w05-medicare-cost` | 2026-12-09 17:00 | Medicare just got more expensive (2027 Part B + Part D) #shorts | 6b16287034440da1ee14a802 / 6b16287234440da1ee14a815 |
-| W6 | `w06-fsa-devices` | 2026-12-10 00:00 | Your smartwatch probably isn't FSA eligible. These are #shorts | 6b16295f8ca68fd60cd54836 / 6b1629619cbd5be878d315b0 |
-| W7 | `w07-rpm-rule` | 2026-12-10 17:00 | Is home monitoring being compromised? Medicare's Jan 1 rule #shorts | 6b162982258b4634fa5ea79f / 6b1629847661d720366277c9 |
-| W8 | `w08-hsa-eligible` | 2026-12-11 00:00 | More people can open an HSA now. Are you one? #shorts | 6b16289334440da1ee14a8ab / 6b1628943f71166a3f3611a6 |
-| W9 | `w09-wiser` | 2026-12-11 17:00 | Prior authorization is now in Original Medicare (6 states) #shorts | 6b1628b5258b4634fa5ea64d / 6b1628b7d010792c8121db72 |
-| W10 | `w10-who-checks` | 2026-12-12 00:00 | You take care of everyone else. Who's checking on you? #shorts | 6b1629a4258b4634fa5ea850 / 6b1629a6258b4634fa5ea85b |
-| W11 | `w11-carryover` | 2026-12-12 17:00 | FSA carryover or grace period? Know yours #shorts | 6b1629c77c35f7597099a2e0 / 6b1629c87661d720366278aa |
-| W12 | `w12-telehealth` | 2026-12-13 00:00 | Medicare telehealth isn't ending (through 2027) #shorts | 6b1629e98ca68fd60cd5485f / 6b1629ea7661d7203662793c |
-| W13 | `w13-drug-prices` | 2026-12-13 17:00 | 15 drugs get cheaper for Medicare on Jan 1 (Ozempic, Wegovy) #shorts | 6b162a0a8ca68fd60cd54932 / 6b162a0c3f71166a3f361312 |
-| W14 | `w14-sunday-reset` | 2026-12-14 00:00 | You take care of everyone else. Now it's your turn. Sunday reset #shorts | 6b162a2d72e534bf17bc8f9c / 6b162a2f3f71166a3f36137e |
+| W1 | `w01-fsa-lose` | 2026-12-07 17:00 | Don't lose your FSA money (carryover vs grace period) #shorts | 6b1645a6cef4bef96426221f / 6b1645aa58db5b7ef684fd16 |
+| W2 | `w02-your-turn` | 2026-12-08 00:00 | You take care of everyone else. Now it's your turn. #shorts | 6b1645c7cef4bef964262293 / 6b1645ca58db5b7ef684fd74 |
+| W3 | `w03-aca-7days` | 2026-12-08 17:00 | Health insurance deadline: 7 days left (Dec 15) #shorts | 6b1645de58db5b7ef684fdc9 / 6b1645e0d99ee04bf9ad8fee |
+| W4 | `w04-hospital-safety` | 2026-12-09 00:00 | Your safety in the hospital depends on this #shorts | 6b1645f4d99ee04bf9ad9056 / 6b1645f64429bfdc0111d426 |
+| W5 | `w05-medicare-cost` | 2026-12-09 17:00 | Medicare just got more expensive (2027 Part B + Part D) #shorts | 6b16460ad8e8ec0963f2bc92 / 6b16460b6694b60fb7e5ccae |
+| W6 | `w06-fsa-devices` | 2026-12-10 00:00 | Your smartwatch probably isn't FSA eligible. These are #shorts | 6b16461fcef4bef964262391 / 6b164621cef4bef964262397 |
+| W7 | `w07-rpm-rule` | 2026-12-10 17:00 | Is home monitoring being compromised? Medicare's Jan 1 rule #shorts | 6b1646364429bfdc0111d52c / 6b1646384429bfdc0111d541 |
+| W8 | `w08-hsa-eligible` | 2026-12-11 00:00 | More people can open an HSA now. Are you one? #shorts | 6b16464b4429bfdc0111d597 / 6b16464d4429bfdc0111d5a2 |
+| W9 | `w09-wiser` | 2026-12-11 17:00 | Prior authorization is now in Original Medicare (6 states) #shorts | 6b1646604429bfdc0111d5f5 / 6b164662205c3e1363ded5a9 |
+| W10 | `w10-who-checks` | 2026-12-12 00:00 | You take care of everyone else. Who's checking on you? #shorts | 6b164676e784f1cdfe5bf09e / 6b164677205c3e1363ded630 |
+| W11 | `w11-carryover` | 2026-12-12 17:00 | FSA carryover or grace period? Know yours #shorts | 6b16468c22f3e7227ddc338f / 6b16468d22f3e7227ddc3394 |
+| W12 | `w12-telehealth` | 2026-12-13 00:00 | Medicare telehealth isn't ending (through 2027) #shorts | 6b1646a122f3e7227ddc33c8 / 6b1646a322f3e7227ddc33d2 |
+| W13 | `w13-drug-prices` | 2026-12-13 17:00 | 15 drugs get cheaper for Medicare on Jan 1 (Ozempic, Wegovy) #shorts | 6b1646b6205c3e1363ded75d / 6b1646b822f3e7227ddc3421 |
+| W14 | `w14-sunday-reset` | 2026-12-14 00:00 | You take care of everyone else. Now it's your turn. Sunday reset #shorts | 6b1646cb69df2b17b033481c / 6b1646cd12ac14f5f9bc304b |
 
 ## Evening teaching series (30 s, 7 PM ET = 00:00 UTC next day) — scripts approved 28 Nov, see `opuscar/EVENING-SCRIPTS.md`
 
