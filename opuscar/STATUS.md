@@ -149,3 +149,13 @@ Plan and all 14 scripts: `WEEK-DEC15-PLAN.md`. Posts and IDs: `WEEK-DEC15-POSTS.
 | Sun 20 Dec 7 PM | PM7 10,000 steps (`pm7-steps`) | Pop Art · Roxie | 21.1 s | Instagram **scheduled** `6b1f6e45148c881f6761429f` (approved 14 Dec) |
 
 Notes: AM7 `vo/words.json` and PM7's "Silence." are fixed by `tools/fix_words.py` (Whisper slips; each project's `build.sh` runs it). PM7's music drops out for the held "Silence." (`hush` event in `kit/pop_mix.py`).
+
+### YouTube, week of 15 Dec (owner-supplied shorts, uploaded as-is; approved and scheduled 14 Dec)
+
+| Slot (8 AM ET) | Video (owner's file) | Title | Status |
+|---|---|---|---|
+| Tue 15 Dec | `lynxflow_01_mildred_final.mp4` (21.9 s) | Grandma rates everything one star. Then the cuff snitched. #shorts | YouTube **scheduled** `6b1f6f188a064035ad20c6de` |
+| Thu 17 Dec | `lynxflow_02_linda-the_new_karen_final.mp4` (21.9 s) | She wants to speak to her blood pressure cuff's manager #shorts | YouTube **scheduled** `6b1f6f1e8a064035ad20c6e5` |
+| Sat 19 Dec | `Lynxflow_Dana_and_Dad_Final_9x16.mp4` (19.9 s) | Dad's been "fine" since 1987. Now we have receipts. #shorts | YouTube **scheduled** `6b1f6f23085b721307724fcd` |
+
+Captions end with "LynxFlow Personal: sign up for early access at lynxflowhealth.com/personal" (the CTA on the videos' end cards). Tags: #Shorts plus two of #caregiver, #agingparents, #bloodpressure.
