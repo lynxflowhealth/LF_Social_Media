@@ -135,17 +135,17 @@ Plan and all 14 scripts: `WEEK-DEC15-PLAN.md`. Posts and IDs: `WEEK-DEC15-POSTS.
 |---|---|---|---|---|
 | Mon 14 Dec 8 AM | AM1 The question (`d15-am-question`) | Stick figure · Mark | 20.3 s | Instagram **scheduled** `6b1f6586f09a2d1277be513d` (approved 14 Dec) |
 | Mon 14 Dec 7 PM | PM1 Expensive bracelet (`d15-pm-bracelet`) | Pop Art · Roxie | 17.5 s | Instagram **scheduled** `6b1f658dfadfb567bbf70f69` (approved 14 Dec) |
-| Tue 15 Dec 8 AM | AM2 Four days out of 365 (`am2-gap`) | Stick figure · Roxie | 22.3 s | Instagram **draft** `6b1f6a77692280fdaabafeb2`, awaiting approval |
-| Tue 15 Dec 7 PM | PM2 Hope is not a plan (`pm2-hope`) | Pop Art · Mark | 17.1 s | Instagram **draft** `6b1f6ae8692280fdaabafef1`, awaiting approval |
-| Wed 16 Dec 8 AM | AM3 Let the readings walk (`am3-chain`) | Stick figure · Mark | 19.5 s | Instagram **draft** `6b1f6a7d2d6687fb473110a5`, awaiting approval |
-| Wed 16 Dec 7 PM | PM3 Now hiring: you (`pm3-secretary`) | Pop Art · Roxie | 18.8 s | Instagram **draft** `6b1f6a9f567c2455160e87a3`, awaiting approval |
-| Thu 17 Dec 8 AM | AM4 Three steps (`am4-steps`) | Stick figure · Roxie | 21.8 s | Instagram **draft** `6b1f6a862d6687fb473110d1`, awaiting approval |
-| Thu 17 Dec 7 PM | PM4 Nobody had the dots (`pm4-dots`) | Pop Art · Mark | 16.1 s | Instagram **draft** `6b1f6ab3567c2455160e880a`, awaiting approval |
-| Fri 18 Dec 8 AM | AM5 For the people you love (`am5-family`) | Stick figure · Mark | 17.7 s | Instagram **draft** `6b1f6a8d567c2455160e8756`, awaiting approval |
-| Fri 18 Dec 7 PM | PM5 Three arguments (`pm5-apps`) | Pop Art · Roxie | 16.2 s | Instagram **draft** `6b1f6aa627dd1fc93a0cad3a`, awaiting approval |
-| Sat 19 Dec 8 AM | AM6 Four devices, one place (`am6-devices`) | Stick figure · Roxie | 18.7 s | Instagram **draft** `6b1f6a93179fe480726548c0`, awaiting approval |
-| Sat 19 Dec 7 PM | PM6 Nobody is coming (`pm6-nobody`) | Pop Art · Mark | 16.4 s | Instagram **draft** `6b1f6aef27dd1fc93a0cadc0`, awaiting approval |
-| Sun 20 Dec 8 AM | AM7 Informed, not buried (`am7-goal`) | Stick figure · Mark | 22.4 s | Instagram **draft** `6b1f6a9927dd1fc93a0cad13`, awaiting approval |
-| Sun 20 Dec 7 PM | PM7 10,000 steps (`pm7-steps`) | Pop Art · Roxie | 21.1 s | Instagram **draft** `6b1f6bc1e1163aabcb921ef0`, awaiting approval |
+| Tue 15 Dec 8 AM | AM2 Four days out of 365 (`am2-gap`) | Stick figure · Roxie | 22.3 s | Instagram **scheduled** `6b1f6e02edea724f23fa019d` (approved 14 Dec) |
+| Tue 15 Dec 7 PM | PM2 Hope is not a plan (`pm2-hope`) | Pop Art · Mark | 17.1 s | Instagram **scheduled** `6b1f6e256a2c34181e572049` (approved 14 Dec) |
+| Wed 16 Dec 8 AM | AM3 Let the readings walk (`am3-chain`) | Stick figure · Mark | 19.5 s | Instagram **scheduled** `6b1f6e08cb8e374387c765bf` (approved 14 Dec) |
+| Wed 16 Dec 7 PM | PM3 Now hiring: you (`pm3-secretary`) | Pop Art · Roxie | 18.8 s | Instagram **scheduled** `6b1f6e2c8a064035ad20c53b` (approved 14 Dec) |
+| Thu 17 Dec 8 AM | AM4 Three steps (`am4-steps`) | Stick figure · Roxie | 21.8 s | Instagram **scheduled** `6b1f6e0ed0f5e19f3c2bb1f0` (approved 14 Dec) |
+| Thu 17 Dec 7 PM | PM4 Nobody had the dots (`pm4-dots`) | Pop Art · Mark | 16.1 s | Instagram **scheduled** `6b1f6e326a2c34181e57205c` (approved 14 Dec) |
+| Fri 18 Dec 8 AM | AM5 For the people you love (`am5-family`) | Stick figure · Mark | 17.7 s | Instagram **scheduled** `6b1f6e136a2c34181e572001` (approved 14 Dec) |
+| Fri 18 Dec 7 PM | PM5 Three arguments (`pm5-apps`) | Pop Art · Roxie | 16.2 s | Instagram **scheduled** `6b1f6e38148c881f67614281` (approved 14 Dec) |
+| Sat 19 Dec 8 AM | AM6 Four devices, one place (`am6-devices`) | Stick figure · Roxie | 18.7 s | Instagram **scheduled** `6b1f6e196a2c34181e572011` (approved 14 Dec) |
+| Sat 19 Dec 7 PM | PM6 Nobody is coming (`pm6-nobody`) | Pop Art · Mark | 16.4 s | Instagram **scheduled** `6b1f6e3e6a2c34181e572084` (approved 14 Dec) |
+| Sun 20 Dec 8 AM | AM7 Informed, not buried (`am7-goal`) | Stick figure · Mark | 22.4 s | Instagram **scheduled** `6b1f6e1e148c881f67614228` (approved 14 Dec) |
+| Sun 20 Dec 7 PM | PM7 10,000 steps (`pm7-steps`) | Pop Art · Roxie | 21.1 s | Instagram **scheduled** `6b1f6e45148c881f6761429f` (approved 14 Dec) |
 
 Notes: AM7 `vo/words.json` and PM7's "Silence." are fixed by `tools/fix_words.py` (Whisper slips; each project's `build.sh` runs it). PM7's music drops out for the held "Silence." (`hush` event in `kit/pop_mix.py`).
