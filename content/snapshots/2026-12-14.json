@@ -1,0 +1,3871 @@
+{
+ "pulled_at": "2026-12-14T03:06:30.447932+00:00",
+ "accounts": {
+  "text": "Found 2 connected account(s):\n\n- instagram: lynxflowrtm (ID: 6b090410d409b2f3084d0203)\n- youtube: lynxflowhealth (ID: 6b09049463763cb6540cab03)"
+ },
+ "followers": {
+  "accounts": [
+   {
+    "_id": "6b090410d409b2f3084d0203",
+    "platform": "instagram",
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "username": "lynxflowrtm",
+    "displayName": "tk",
+    "profilePicture": "https://scontent-vie1-1.cdninstagram.com/v/t51.82787-19/942003678_18114397910002329_8640774886992245910_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GN7VJTiZ6r7s8lpAAJb0SZv6Mup3bmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=4xDjsxwBp8UQ7kNvwG5JKec&_nc_oc=AdoXG8ONxt5brJ27qLDObYwutiqF6GXOAMZ6zgo_fBwmfDnjJJcH8FyJlPlq_16vJ9s&_nc_zt=24&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=SpCQVMGGtBs1FkBbBmpRTg&_nc_tpa=Q5bMBQJjqyev-o9nyymQB3H_wsVIPqJZOLNG_FCbeKESqDOKe_Gf_Og6iQvnNlTaJoNUxV8KzkH9f5b3LA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXGqdeIeRnIkUidFHwAmVcL27Zxg1QF83Oi37zdrhiweg&oe=6B244F3B",
+    "isActive": true,
+    "currentFollowers": 5.0,
+    "lastUpdated": "2026-12-13T10:50:42.879000Z",
+    "growth": 4.0,
+    "growthPercentage": 400.0,
+    "dataPoints": 17.0,
+    "accountStats": {
+     "followsCount": 1.0,
+     "mediaCount": 31.0
+    }
+   },
+   {
+    "_id": "6b09049463763cb6540cab03",
+    "platform": "youtube",
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "username": "lynxflowhealth",
+    "displayName": "Tushar Kumar",
+    "profilePicture": "https://yt3.ggpht.com/I3c7fzWuYRUvH0mQTqO4zWK9KC8XSftc7I-JAzvtBnyYZdmgjgpWzGYPTE73xjp0ZBqYtAkZbQ=s88-c-k-c0x00ffffff-no-rj",
+    "isActive": true,
+    "currentFollowers": 5.0,
+    "lastUpdated": "2026-12-13T10:50:45.273000Z",
+    "growth": 2.0,
+    "growthPercentage": 66.67,
+    "dataPoints": 17.0,
+    "accountStats": {
+     "videoCount": 35.0,
+     "totalViews": 2137.0
+    }
+   }
+  ],
+  "stats": {
+   "6b090410d409b2f3084d0203": [
+    {
+     "date": "2026-11-27",
+     "followers": 1.0
+    },
+    {
+     "date": "2026-11-28",
+     "followers": 2.0
+    },
+    {
+     "date": "2026-11-29",
+     "followers": 2.0
+    },
+    {
+     "date": "2026-11-30",
+     "followers": 2.0
+    },
+    {
+     "date": "2026-12-01",
+     "followers": 2.0
+    },
+    {
+     "date": "2026-12-02",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-03",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-04",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-05",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-06",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-07",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-08",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-09",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-10",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-11",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-12",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-13",
+     "followers": 5.0
+    }
+   ],
+   "6b09049463763cb6540cab03": [
+    {
+     "date": "2026-11-27",
+     "followers": 3.0
+    },
+    {
+     "date": "2026-11-28",
+     "followers": 3.0
+    },
+    {
+     "date": "2026-11-29",
+     "followers": 3.0
+    },
+    {
+     "date": "2026-11-30",
+     "followers": 3.0
+    },
+    {
+     "date": "2026-12-01",
+     "followers": 3.0
+    },
+    {
+     "date": "2026-12-02",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-03",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-04",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-05",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-06",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-07",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-08",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-09",
+     "followers": 4.0
+    },
+    {
+     "date": "2026-12-10",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-11",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-12",
+     "followers": 5.0
+    },
+    {
+     "date": "2026-12-13",
+     "followers": 5.0
+    }
+   ]
+  },
+  "dateRange": {
+   "from": "2025-12-14T00:00:00Z",
+   "to": "2026-12-14T23:59:59.999000Z"
+  },
+  "granularity": "daily",
+  "pagination": {
+   "limit": 25
+  }
+ },
+ "posts": {
+  "overview": {
+   "totalPosts": 68,
+   "publishedPosts": 68,
+   "scheduledPosts": 0,
+   "lastSync": "2026-12-14T02:49:03.203Z",
+   "dataStaleness": {
+    "staleAccountCount": 0,
+    "syncTriggered": false
+   }
+  },
+  "posts": [
+   {
+    "_id": "6b1f591c337f92e3d5c4ac6c",
+    "latePostId": "6b1646cb69df2b17b033481c",
+    "content": "You take care of everyone else. Now it's your turn.\n\nYour Sunday reset takes three steps. Book the appointment you keep postponing. Check one number for yourself: blood pressure, pulse or weight. And ask one person for help with one thing this week.\n\nSave this for next Sunday.\n\nKeywords: Sunday reset, caregiver self care, health check routine, book doctor appointment, blood pressure check, weekly health habits\n\nSources: AARP (links in the comments). Educational only, not medical, tax or legal advice.\n\n#sundayreset #caregiver #selfcare #healthyhabits #lynxflow",
+    "publishedAt": "2026-12-14T00:02:22.000Z",
+    "scheduledFor": "2026-12-14T00:02:22.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18116021564256567",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg6HmdHI2lG/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg6HmdHI2lG/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-vie1-1.cdninstagram.com/v/t51.71878-15/958756826_1478723190356703_1234977119504625902_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Vy9mW0pxIbcQ7kNvwEf6jyl&_nc_oc=AdoSR1hRmv_uety-yo9IwlLhDSymC31uUuX5ka8RTsgiG7tx0nSepyTgT2aAyvNVESI&_nc_zt=23&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=S4bCTCBR5_L5e9L0hlH1xA&_nc_tpa=Q5bMBQK-cdjH-BWv-Z3q5JzzVN1Nsat2HHKA6XgvTQtDvgbuYeFcoXg4s0B6XgMHted1sXi1ViFx1H8XbQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVSIzMM7G0n-maT6_qUFuAw9VJeI-nOVh2dCcgKcf2x5Q&oe=6B253DC8",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1f590b1e8cd260a083d183",
+    "latePostId": "6b1646cd12ac14f5f9bc304b",
+    "content": "You take care of everyone else. Now it's your turn.\n\nYou take care of everyone else. Now it's your turn.\n\nYour Sunday reset takes three steps. Book the appointment you keep postponing. Check one number for yourself: blood pressure, pulse or weight. And ask one person for help with one thing this week.\n\nSave this for next Sunday.\n\nSources:\nAARP \u2014 Caregiving in the US 2025: https://www.aarp.org/press/releases/2025-07-24-new-report-reveals-crisis-point-for-americas-63-million-family-caregivers\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #SundayReset #SelfCare",
+    "publishedAt": "2026-12-14T00:00:25.000Z",
+    "scheduledFor": "2026-12-14T00:00:25.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 7,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "IxHxWluvYvg",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=IxHxWluvYvg"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=IxHxWluvYvg",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/IxHxWluvYvg/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1ed30d3522e0d8f13dabaf",
+    "latePostId": "6b1646b6205c3e1363ded75d",
+    "content": "Fifteen drugs get cheaper for Medicare on January 1.\n\nIt's the second round of prices Medicare negotiated, including Ozempic, Wegovy, Trelegy and Xtandi. Ozempic's negotiated price is about $274 a month, down from $959. What you pay depends on your plan, so check your plan's drug list.\n\nKeywords: Medicare drug price negotiation, Ozempic Medicare price, Wegovy Medicare, Medicare Part D 2027, prescription drug costs, negotiated prices\n\nSources: CMS, AARP, NPR (links in the comments). Educational only, not medical, tax or legal advice.\n\n#medicare #drugprices #ozempic #prescriptiondrugs #lynxflow",
+    "publishedAt": "2026-12-13T17:03:12.000Z",
+    "scheduledFor": "2026-12-13T17:03:12.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 5,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 5,
+     "igReelsAvgWatchTime": 8471,
+     "igReelsVideoViewTotalTime": 42359,
+     "reelsSkipRate": 60,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 25,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17920651131554726",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg5XhvlBcxD/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg5XhvlBcxD/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/946875645_1149465447986184_8411862377075940424_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=q5bBOZAt3u0Q7kNvwG2DKig&_nc_oc=AdrLvmnRrhSYWK04qms_EIPRZ_AXjDnu6afG3NON45f1QjfDJXiE1ScGsyW4Jb9bsWU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=t28lu1AkAwk7JDgapPFC-A&_nc_tpa=Q5bMBQLbJiDISDaRMMkVDbkhwjCor5bnQRFMOww4Oibenh2hV91L6wgb0OVdubqgW-4lTBnVkQrjN2YfIQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWAw6UFFvsUJk3k6SeYW4u0VwyOs812s1eOh-fOmxZTKg&oe=6B24DBFF",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1ed305324835c4172a18f8",
+    "latePostId": "6b1646b822f3e7227ddc3421",
+    "content": "Fifteen drugs get cheaper for Medicare on January 1.\n\nFifteen drugs get cheaper for Medicare on January 1.\n\nIt's the second round of prices Medicare negotiated, including Ozempic, Wegovy, Trelegy and Xtandi. Ozempic's negotiated price is about $274 a month, down from $959. What you pay depends on your plan, so check your plan's drug list.\n\nSources:\nCMS \u2014 negotiated prices 2027: https://www.cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf\nAARP \u2014 2027 list: https://www.aarp.org/medicare/medicare-2027-drug-price-negotiations-list/\nNPR: https://www.npr.org/sections/shots-health-news/2025/11/26/nx-s1-5621944/medicare-drug-prices-ozempic-and-wegovy\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Medicare #DrugPrices",
+    "publishedAt": "2026-12-13T17:00:04.000Z",
+    "scheduledFor": "2026-12-13T17:00:04.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 30,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 26,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "WUyIRYRNF5o",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=WUyIRYRNF5o"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=WUyIRYRNF5o",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/WUyIRYRNF5o/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1e0a9002a5abcbb951ce98",
+    "latePostId": "6b1646a122f3e7227ddc33c8",
+    "content": "Everyone said Medicare telehealth was ending. It isn't.\n\nA law signed this year keeps Medicare video visits from your own home, with no rural rule, through December 31, 2027. Audio-only visits are still allowed, too. Ask your doctor's office if your next follow-up can happen from home.\n\nKeywords: Medicare telehealth 2027, telehealth extension, video doctor visit, audio only visit Medicare, telehealth from home, virtual care\n\nSources: HHS, AARP (links in the comments). Educational only, not medical, tax or legal advice.\n\n#telehealth #medicare #virtualcare #seniorhealth #lynxflow",
+    "publishedAt": "2026-12-13T00:03:14.000Z",
+    "scheduledFor": "2026-12-13T00:03:14.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 3,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 3,
+     "igReelsAvgWatchTime": 1844,
+     "igReelsVideoViewTotalTime": 5534,
+     "reelsSkipRate": 66.7,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 21,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17915030127565450",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg3i8tEBw6C/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg3i8tEBw6C/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/958108050_2028106334549677_4042081843226337829_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qzMvfvXgAQkQ7kNvwE8jweK&_nc_oc=Adrxvyc5zC6bWCiJxdxaOqmeCfU8zQd66Znj63dEulOCX__4ZC7kngNBeU9pTwIaCOw&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=Fo3l731yguKqr8nh3JD1gA&_nc_tpa=Q5bMBQJLjpltwRlq9ZHLgzcBaHntpspptxZq0DS63qF42pk4pY4ot5RITQEBfDuiySXf3io8tYLTUqywiw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWFvxPx-qBSO1Xr5-8-S0GY4q9Pe7T6NO2O6rRh2Rtn3w&oe=6B2438AC",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1e0a9902a5abcbb951cedd",
+    "latePostId": "6b1646a322f3e7227ddc33d2",
+    "content": "Everyone said Medicare telehealth was ending. It isn't.\n\nEveryone said Medicare telehealth was ending. It isn't.\n\nA law signed this year keeps Medicare video visits from your own home, with no rural rule, through December 31, 2027. Audio-only visits are still allowed, too. Ask your doctor's office if your next follow-up can happen from home.\n\nSources:\nHHS \u2014 telehealth policy updates: https://telehealth.hhs.gov/providers/telehealth-policy/telehealth-policy-updates\nAARP \u2014 telehealth extended: https://www.aarp.org/medicare/telehealth-coverage-extension/\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Telehealth #Medicare",
+    "publishedAt": "2026-12-13T00:00:16.000Z",
+    "scheduledFor": "2026-12-13T00:00:16.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 13,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "UX9D-hR4LWs",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=UX9D-hR4LWs"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=UX9D-hR4LWs",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/UX9D-hR4LWs/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1d85b70f4c121a6a988ab9",
+    "latePostId": "6b16468c22f3e7227ddc338f",
+    "content": "Don't lose your FSA funds. Carryover or grace period?\n\nCarryover: up to $680 rolls into next year. Grace period: up to 2\u00bd extra months to spend it. Your plan has one, or neither. And for 2027 you can set aside up to $3,500, so let this year's receipts pick your amount.\n\nSave this for open enrollment.\n\nKeywords: FSA carryover, FSA grace period, FSA limit 2027, flexible spending account, use it or lose it, benefits open enrollment\n\nSources: HealthEquity, WithSilver (links in the comments). Educational only, not medical, tax or legal advice.\n\n#fsa #flexiblespendingaccount #benefits #openenrollment #lynxflow",
+    "publishedAt": "2026-12-12T17:03:10.000Z",
+    "scheduledFor": "2026-12-12T17:03:10.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 20,
+     "reach": 17,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 20,
+     "igReelsAvgWatchTime": 3008,
+     "igReelsVideoViewTotalTime": 51138,
+     "reelsSkipRate": 64.7,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 24,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18082513016746298",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg2yrb6CUIf/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg2yrb6CUIf/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/958517576_993936503456311_7876110334591076301_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5xOSHlNh0dAQ7kNvwFYCfNn&_nc_oc=AdpkMz4VzRUH_qVgU2hRJ7uAnOmPdZ0CIy-GCXuGWeYZtaNKlD1OAlft2_8tef0Zprs&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=8Dej8NpkcYHFR4TWNjmkyg&_nc_tpa=Q5bMBQKDVuhCnMdFXMtNDXVTux8tKWqBmbt9ZQnK7qRbvECDh0T7EI9TLvKN8LlpiTGv3G2aOtASDAxIoQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXfNIXEFRVjWrGsQQ4V8EvgsGA09Bo5Q5Rffo02M6jb4w&oe=6B2501AC",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1d85bbe8d29a9bc93f02d8",
+    "latePostId": "6b16468d22f3e7227ddc3394",
+    "content": "Don't lose your FSA funds. Carryover or grace period?\n\nDon't lose your FSA funds. Carryover or grace period?\n\nCarryover: up to $680 rolls into next year. Grace period: up to 2\u00bd extra months to spend it. Your plan has one, or neither. And for 2027 you can set aside up to $3,500, so let this year's receipts pick your amount.\n\nSave this for open enrollment.\n\nSources:\nHealthEquity \u2014 2027 FSA limits: https://www.healthequity.com/blog/fsa-commuter-limits-2027\nWithSilver \u2014 carryover vs grace: https://www.withsilver.app/resources/fsa-hsa-contribution-limits\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #FSA #Benefits",
+    "publishedAt": "2026-12-12T17:00:02.000Z",
+    "scheduledFor": "2026-12-12T17:00:02.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 13,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 25,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "vvYpzaJadFY",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=vvYpzaJadFY"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=vvYpzaJadFY",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/vvYpzaJadFY/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1cbf0b6d1d42d73c443524",
+    "latePostId": "6b164676e784f1cdfe5bf09e",
+    "content": "You take care of everyone else. Who's checking on you?\n\n6 in 10 family caregivers also hold a job, and about half say caregiving has hurt them financially. Give yourself ten minutes a week: check your blood pressure and pulse, refill your own prescriptions, and write down one thing you need help with.\n\nSend this to a caregiver who needs it.\n\nKeywords: working caregivers, caregiver self care, caregiver stress, blood pressure and pulse, caregiver financial strain, sandwich generation\n\nSources: AARP (links in the comments). Educational only, not medical, tax or legal advice.\n\n#caregiver #caregiverlife #familycaregiver #sandwichgeneration #lynxflow",
+    "publishedAt": "2026-12-12T00:02:20.000Z",
+    "scheduledFor": "2026-12-12T00:02:20.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 4,
+     "reach": 2,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 4,
+     "igReelsAvgWatchTime": 2426,
+     "igReelsVideoViewTotalTime": 7278,
+     "reelsSkipRate": 66.7,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17919029973512139",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg0-CSBhGcv/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg0-CSBhGcv/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/953918853_4259487697605171_6030583632435742807_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=porxxNrRqVAQ7kNvwFyg5IA&_nc_oc=Adp68XyjWQHXKGfGFxP4FaVlT2QON485Wqi76FlIGDu5JjS-EQlit1jN6wI2SFzvUv0&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=iial0aInGvdmlMDr4oH1kQ&_nc_tpa=Q5bMBQLD3swvMIIm1vLgnexko9k5skpcHxgeg8wtTptSa2z8gvTcq5z8TieW3hWm_HSZh3k_pGypotuVMQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUEHITJGtPn0tGKv6UBTDe2Z4F9SIPKQ4G4zynHRjQEfQ&oe=6B241935",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1cbf1234ecd81906f679c7",
+    "latePostId": "6b164677205c3e1363ded630",
+    "content": "You take care of everyone else. Who's checking on you?\n\nYou take care of everyone else. Who's checking on you?\n\n6 in 10 family caregivers also hold a job, and about half say caregiving has hurt them financially. Give yourself ten minutes a week: check your blood pressure and pulse, refill your own prescriptions, and write down one thing you need help with.\n\nSend this to a caregiver who needs it.\n\nSources:\nAARP \u2014 Caregiving in the US 2025: https://www.aarp.org/caregiving/basics/caregiving-in-us-survey-2025/\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Caregiver #SelfCare",
+    "publishedAt": "2026-12-12T00:00:12.000Z",
+    "scheduledFor": "2026-12-12T00:00:12.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 40,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 24,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "d1xcSz6sqQ8",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=d1xcSz6sqQ8"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=d1xcSz6sqQ8",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/d1xcSz6sqQ8/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1c3b536d2553fbdef18fab",
+    "latePostId": "6b1646604429bfdc0111d5f5",
+    "content": "Original Medicare now has prior authorization, in six states.\n\nA pilot called WISeR runs in Arizona, New Jersey, Ohio, Oklahoma, Texas and Washington. For a short list of services, your provider may need approval before the procedure. Emergency and inpatient care are excluded. Live there? Ask your doctor if your procedure is on the list.\n\nIn one sentence: in six states, some Original Medicare services now need approval first.\n\nKeywords: prior authorization Medicare, WISeR model, Original Medicare changes, Medicare pilot program, Medicare Arizona Texas Ohio, Medicare denials\n\nSources: CMS, KFF (links in the comments). Educational only, not medical, tax or legal advice.\n\n#medicare #priorauthorization #healthpolicy #seniorhealth #lynxflow",
+    "publishedAt": "2026-12-11T17:02:41.000Z",
+    "scheduledFor": "2026-12-11T17:02:41.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 5,
+     "reach": 2,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 5,
+     "igReelsAvgWatchTime": 8090,
+     "igReelsVideoViewTotalTime": 24271,
+     "reelsSkipRate": 100,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 28,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18083831993410963",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dg0N7O_T0nB/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dg0N7O_T0nB/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr6-2.cdninstagram.com/v/t51.71878-15/958216784_1522455326366330_7077514634998591002_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=sXXy3G584ewQ7kNvwFWTgiu&_nc_oc=Ado0jEEjKJ7IDpje1N8pbV3IJrGqUJbG6jQN6TxpiEYVqQVt95coABQ9YkCsOyoYPMA&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=oeOnNG4zZXILha1xvWWr1Q&_nc_tpa=Q5bMBQLzA4gkuXsu31zLQffKlgG2cPuAARbzjPgQ8TQJa079RZa7WumBCYpCOij51CW-vdwbC2YpxorF2w&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUBMhpRPoLUG0QeZzgjwB7rZkg_VefNiSpWe0Hev8RUZA&oe=6B24E37B",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1c3b6087358cce0d19b4dc",
+    "latePostId": "6b164662205c3e1363ded5a9",
+    "content": "Original Medicare now has prior authorization, in six states.\n\nOriginal Medicare now has prior authorization, in six states.\n\nA pilot called WISeR runs in Arizona, New Jersey, Ohio, Oklahoma, Texas and Washington. For a short list of services, your provider may need approval before the procedure. Emergency and inpatient care are excluded. Live there? Ask your doctor if your procedure is on the list.\n\nIn one sentence: in six states, some Original Medicare services now need approval first.\n\nSources:\nCMS \u2014 WISeR FAQ: https://www.cms.gov/priorities/innovation/files/document/wiser-model-frequently-asked-questions\nKFF \u2014 WISeR: https://www.kff.org/medicare/examining-the-potential-impact-of-medicares-new-wiser-model/\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Medicare #PriorAuthorization",
+    "publishedAt": "2026-12-11T17:00:31.000Z",
+    "scheduledFor": "2026-12-11T17:00:31.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 16,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 29,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "rBQh1JIDs1w",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=rBQh1JIDs1w"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=rBQh1JIDs1w",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/rBQh1JIDs1w/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1b76ad77d5dd0148056894",
+    "latePostId": "6b16464b4429bfdc0111d597",
+    "content": "More people can open an HSA now. Are you one of them?\n\nStarting this year, bronze and catastrophic Marketplace plans count as HSA-eligible. For 2027 you can put in up to $4,500 (self) or $9,000 (family), plus $1,000 more from age 55. And HSA money doesn't expire.\n\nSave this and check your plan.\n\nKeywords: HSA eligibility 2027, health savings account, HSA contribution limits 2027, bronze plan HSA, catastrophic plan HSA, HSA vs FSA\n\nSources: GoodRx, Health Plan News, Truemed (links in the comments). Educational only, not medical, tax or legal advice.\n\n#hsa #healthsavingsaccount #healthinsurance #openenrollment #lynxflow",
+    "publishedAt": "2026-12-11T00:01:59.000Z",
+    "scheduledFor": "2026-12-11T00:01:59.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 3,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 3,
+     "igReelsAvgWatchTime": 1077,
+     "igReelsVideoViewTotalTime": 3233,
+     "reelsSkipRate": 100,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18134735242876664",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgyZLTFBJZu/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgyZLTFBJZu/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-vie1-1.cdninstagram.com/v/t51.71878-15/954699510_1147715688158437_7632787378745316893_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ukQZ0JJvYGUQ7kNvwE7ewHh&_nc_oc=AdqNGob1l1GI9xmmCTzVaMlGB4NeyhD3esqlnEkoLfuDl9Rr_1KaC7ZX5TjIN1wtwtg&_nc_zt=23&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=G0g908HxOEzCLpaqjNC1YA&_nc_tpa=Q5bMBQKUmRGCkWaC3x3LyMqxT18uOZbeQdSmy4HcyCH2JHHXWDU8mLSXdwpiKzAYkDPHI51QS3xTaFBSOQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUGxE-fuzyH6w4HuQNJP5uszbzLeaTxpagtKVq4Wkf-AQ&oe=6B2539AB",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1b7698139b537c5cbc56b6",
+    "latePostId": "6b16464d4429bfdc0111d5a2",
+    "content": "More people can open an HSA now. Are you one of them?\n\nMore people can open an HSA now. Are you one of them?\n\nStarting this year, bronze and catastrophic Marketplace plans count as HSA-eligible. For 2027 you can put in up to $4,500 (self) or $9,000 (family), plus $1,000 more from age 55. And HSA money doesn't expire.\n\nSave this and check your plan.\n\nSources:\nGoodRx \u2014 HSA changes: https://goodrx.com/insurance/fsa-hsa/hsa-one-big-beautiful-bill\nHealth Plan News \u2014 2027 limits: https://www.health-plan-news.com/hsa-fsa-limits/\nTruemed \u2014 deadlines: https://www.truemed.com/blog/hsa-contribution-deadlines-and-limits\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #HSA #HealthSavingsAccount",
+    "publishedAt": "2026-12-11T00:00:01.000Z",
+    "scheduledFor": "2026-12-11T00:00:01.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 23,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 24,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "aD1SXZoIyMc",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=aD1SXZoIyMc"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=aD1SXZoIyMc",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aD1SXZoIyMc/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1af3bc69bb29caf1a14095",
+    "latePostId": "6b1646364429bfdc0111d52c",
+    "content": "Is home monitoring being compromised? Here's what changes on January 1.\n\nIf you're new to Medicare remote patient monitoring, your clinician must first hold a visit with you, in person or by video, to set it up. Already enrolled? You're exempt. Medicare also lowered payment for some monitoring services.\n\nKnow the rule: first the visit, then the readings.\n\nKeywords: remote patient monitoring, Medicare RPM 2027, home blood pressure monitoring, Medicare fee schedule 2027, telehealth visit, chronic care\n\nSources: telehealth.org, Holland & Knight (links in the comments). Educational only, not medical, tax or legal advice.\n\n#remotepatientmonitoring #rpm #medicare #digitalhealth #lynxflow",
+    "publishedAt": "2026-12-10T17:02:06.000Z",
+    "scheduledFor": "2026-12-10T17:02:06.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 3,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 3,
+     "igReelsAvgWatchTime": 4367,
+     "igReelsVideoViewTotalTime": 17469,
+     "reelsSkipRate": 100,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 26,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17957390871316646",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgxpIvli-u4/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgxpIvli-u4/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr6-2.cdninstagram.com/v/t51.71878-15/948799679_1020646867147213_4670648883998199789_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ZeVTg9EzyUoQ7kNvwHbyq4K&_nc_oc=Adobr3cD11AA84ZDnjnisuttmt5prZoiGVO_cQGQAXrNGIL7_--VUS1XbesKDlcP8Lg&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=PP3pRxPN3Ou3YsAfnEW4IA&_nc_tpa=Q5bMBQKHHjMcE0Y0-L0XkVPFPVQ7UjFd19T1sD_MoDzZsXmozGNMuxtS7xSWcjmCNNKz5mxKeGiItu1VLw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWJcOwruzmeKOwnOYooHA3-tp4s4LYc4Yg44Kk-T0giLQ&oe=6B24E79B",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1af3b11706cdcb321d9cbe",
+    "latePostId": "6b1646384429bfdc0111d541",
+    "content": "Is home monitoring being compromised? Here's what changes on January 1.\n\nIs home monitoring being compromised? Here's what changes on January 1.\n\nIf you're new to Medicare remote patient monitoring, your clinician must first hold a visit with you, in person or by video, to set it up. Already enrolled? You're exempt. Medicare also lowered payment for some monitoring services.\n\nKnow the rule: first the visit, then the readings.\n\nSources:\ntelehealth.org \u2014 2027 fee schedule: https://telehealth.org/news/2027-medicare-physician-fee-schedule-final-rule-delays-remote-monitoring-staffing-restriction-to-2029/\nHolland & Knight \u2014 CY 2027 PFS: https://www.hklaw.com/en/insights/publications/2026/11/cms-issues-cy-2027-medicare-physician-fee-schedule-final-rule\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #RemotePatientMonitoring #Medicare",
+    "publishedAt": "2026-12-10T17:00:06.000Z",
+    "scheduledFor": "2026-12-10T17:00:06.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 28,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 27,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "j854DJC_YFs",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=j854DJC_YFs"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=j854DJC_YFs",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/j854DJC_YFs/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b19ecd72254a23f59669d95",
+    "latePostId": "6b16461fcef4bef964262391",
+    "content": "FSA money you didn't know you could spend.\n\nA connected blood pressure cuff, a pulse oximeter and a one-lead EKG are usually FSA/HSA eligible. A body-composition scale often is (a plain weight scale usually needs a letter of medical necessity). New IRS guidance (Q&A 15, Sept 2026) says a smartwatch with ECG usually isn't eligible when it's bought for general health; it can qualify with a doctor's letter of medical necessity. Rules vary by plan, so check your plan's eligible list first.\n\nSave this before your FSA deadline.\n\nKeywords: FSA eligible devices, HSA eligible smartwatch, pulse oximeter FSA, EKG monitor HSA, smart scale FSA, letter of medical necessity, IRS wearable rule\n\nSources: IRS, NFP, Thomson Reuters, Lively, HSA Store (links in the comments). Educational only, not medical, tax or legal advice.\n\n#fsaeligible #hsa #pulseoximeter #remotemonitoring #lynxflow",
+    "publishedAt": "2026-12-10T00:03:18.000Z",
+    "scheduledFor": "2026-12-10T00:03:18.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 3,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 3,
+     "igReelsAvgWatchTime": 8563,
+     "igReelsVideoViewTotalTime": 34254,
+     "reelsSkipRate": 66.7,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18104491916652180",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dgv0jhOp6OS/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dgv0jhOp6OS/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-vie1-1.cdninstagram.com/v/t51.71878-15/944138785_1202604315523995_4318860025860680836_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=E6oOa5twNUYQ7kNvwGsOS0_&_nc_oc=AdphS1V9QMdpCbcDIaQaZgKRlNaHG29f_uXMLHV52-6ksCO5KP-kLXHp6LJG5w_U-O4&_nc_zt=23&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=6I7BNaB-ttOYJuwYulv2xg&_nc_tpa=Q5bMBQKDqufNYmBMa2fwiF0z23WpVWXPVJbPf6Ewl2FChGC8C-roYjC-pf52KEWJe4uEDc2dmQfS86EtNA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWYnSGWeOSOO-aSpDdcjnww_AFjRHqxqLhd3XDyOgD8Wg&oe=6B252922",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b19ecbe05b4831c8194e799",
+    "latePostId": "6b164621cef4bef964262397",
+    "content": "FSA money you didn't know you could spend.\n\nFSA money you didn't know you could spend.\n\nA connected blood pressure cuff, a pulse oximeter and a one-lead EKG are usually FSA/HSA eligible. A body-composition scale often is (a plain weight scale usually needs a letter of medical necessity). New IRS guidance (Q&A 15, Sept 2026) says a smartwatch with ECG usually isn't eligible when it's bought for general health; it can qualify with a doctor's letter of medical necessity. Rules vary by plan, so check your plan's eligible list first.\n\nSave this before your FSA deadline.\n\nSources:\nIRS medical expense FAQ (wearables, Q&A 15): https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health\nNFP: IRS issues new FAQ on wearable devices: https://www.nfp.com/insights/irs-issues-new-faq-on-wearable-devices/\nThomson Reuters: IRS FAQ addresses wearables: https://tax.thomsonreuters.com/news/new-irs-medical-expenses-faq-addresses-wearable-devices/\nLively: BP monitor eligibility: https://livelyme.com/whats-eligible/blood-pressure-monitor-or-unit\nHSA Store: pulse oximeter: https://hsastore.com/hsa-eligibility-list/p/pulse-oximeter\nHSA Store: KardiaMobile 1-lead EKG: https://hsastore.com/kardiamobile-medical-grade-1-lead-ekg-heart-monitor/27961.html\nHSA Store: scales (LMN for weight-only): https://hsastore.com/HSA-Eligibility-List/S/Scale-for-Food-or-Weight-E632.aspx\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #FSA #HSA",
+    "publishedAt": "2026-12-10T00:00:30.000Z",
+    "scheduledFor": "2026-12-10T00:00:30.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 83,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 1.2,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "ZVV4BwjqvdY",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=ZVV4BwjqvdY"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=ZVV4BwjqvdY",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZVV4BwjqvdY/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b19ab591abf97dd0ae22e60",
+    "latePostId": "6b16460ad8e8ec0963f2bc92",
+    "content": "Medicare just got more expensive.\n\nOn January 1, the Part B premium rises to $209.40 a month and the Part B deductible to $292. Part D drug plans can charge a deductible up to $700, with a yearly out-of-pocket cap of $2,400. Read your plan's new notice now.\n\nSave this and share it with someone on Medicare.\n\nKeywords: Medicare 2027 changes, Part B premium 2027, Part B deductible, Part D deductible 2027, Medicare out of pocket cap, Medicare costs\n\nSources: Federal Register, AARP, GoodRx (links in the comments). Educational only, not medical, tax or legal advice.\n\n#medicare #medicarepartb #medicarepartd #seniorhealth #lynxflow",
+    "publishedAt": "2026-12-09T17:04:05.000Z",
+    "scheduledFor": "2026-12-09T17:04:05.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 8,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 8,
+     "igReelsAvgWatchTime": 6749,
+     "igReelsVideoViewTotalTime": 40499,
+     "reelsSkipRate": 80,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 25,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18048781793832597",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgvEbauuUhG/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgvEbauuUhG/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-cdg4-2.cdninstagram.com/v/t51.71878-15/952350047_1051364461316878_6297380434521438063_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hnF3bZMYzIgQ7kNvwEtkCov&_nc_oc=Adq8vOByxsNcWrMOSs5bneffmQEVwqEKpEVYhcWMTrRTL6ZBswF1ADX4Beq126Ob5Z8&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=VAI0K7Xm7wuvsBKYKKZzzQ&_nc_tpa=Q5bMBQKyoqSGNoiPZlZ5X2kRcW3aGwgWiDCep4rQuectUq2v36eo3msN2-Z1-lCTQSGC59LuJw_w_Nt7Ig&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWlaZBnD-mgDXz7ANDW04Jhx8-nY4AF43NX0chmWpmyQw&oe=6B24A674",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b19ab421abf97dd0ae22cf4",
+    "latePostId": "6b16460b6694b60fb7e5ccae",
+    "content": "Medicare just got more expensive.\n\nMedicare just got more expensive.\n\nOn January 1, the Part B premium rises to $209.40 a month and the Part B deductible to $292. Part D drug plans can charge a deductible up to $700, with a yearly out-of-pocket cap of $2,400. Read your plan's new notice now.\n\nSave this and share it with someone on Medicare.\n\nSources:\nFederal Register \u2014 2027 Part B: https://public-inspection.federalregister.gov/2026-23601.pdf\nAARP \u2014 2027 Medicare changes: https://www.aarp.org/medicare/medicare-changes-coming-in-2027/\nGoodRx \u2014 Part D 2027: https://www.goodrx.com/insurance/medicare/medicare-part-d-changes\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Medicare #Medicare2027",
+    "publishedAt": "2026-12-09T17:00:14.000Z",
+    "scheduledFor": "2026-12-09T17:00:14.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 18,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 26,
+     "engagementRate": 11.11,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "jUIT0SEciu8",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=jUIT0SEciu8"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=jUIT0SEciu8",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jUIT0SEciu8/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b18a64d54dd2ce3be9a7d3b",
+    "latePostId": "6b1645f4d99ee04bf9ad9056",
+    "content": "Your safety in the hospital depends on this.\n\nFederal reviewers list staffing levels among the most-reported factors behind hospital errors. So bring backup: a written medication list, a person who can speak up for you, and one question before any new medicine: what is this for?\n\nSave this before your next hospital visit.\n\nKeywords: patient safety, hospital safety tips, medication list, patient advocate, hospital stay checklist, medical errors\n\nSources: HHS ASPE (links in the comments). Educational only, not medical, tax or legal advice.\n\n#patientsafety #patientadvocate #hospitalstay #medicationsafety #lynxflow",
+    "publishedAt": "2026-12-09T00:02:37.000Z",
+    "scheduledFor": "2026-12-09T00:02:37.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 12,
+     "reach": 13,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 12,
+     "igReelsAvgWatchTime": 1469,
+     "igReelsVideoViewTotalTime": 17629,
+     "reelsSkipRate": 83.3,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 21,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18088127747549129",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgtPrYrCiD4/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgtPrYrCiD4/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/952328104_1742816460600715_6573415803098856456_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Kuh8lUivmpMQ7kNvwGgbqDg&_nc_oc=AdqypKh94tvA6YC5bxSgFSl3tAFnvZhbfXaUAunJlmAycrGEYo08kSNHnzLWDFAn9jo&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=oqQGQvG7uqFdsh9rbd-3Pg&_nc_tpa=Q5bMBQITjdVqDMk7pI8JoPte-nidJq0nry23eMmrR5mB99T4366rw4cpWp7MAPeS8py-KQFOkpK24PyI-Q&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQURCSBLl33Ka4fPGiA9aiCrFUZmQttXh_w_cFLr6s9UIg&oe=6B243AEB",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b18a648363dcbada4055f6f",
+    "latePostId": "6b1645f64429bfdc0111d426",
+    "content": "Your safety in the hospital depends on this.\n\nYour safety in the hospital depends on this.\n\nFederal reviewers list staffing levels among the most-reported factors behind hospital errors. So bring backup: a written medication list, a person who can speak up for you, and one question before any new medicine: what is this for?\n\nSave this before your next hospital visit.\n\nSources:\nHHS ASPE \u2014 patient safety scan, Jun 2026: https://aspe.hhs.gov/sites/default/files/documents/606d1ece37c6f6d56a90d8dcdd685689/PTAC-Jun-2026-Patient-Safety-Escan.pdf\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #PatientSafety #Hospital",
+    "publishedAt": "2026-12-09T00:00:08.000Z",
+    "scheduledFor": "2026-12-09T00:00:08.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 137,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "E27Wncdq4Ts",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=E27Wncdq4Ts"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=E27Wncdq4Ts",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/E27Wncdq4Ts/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1846620d4616b90e870f96",
+    "latePostId": "6b1645de58db5b7ef684fdc9",
+    "content": "Your health insurance deadline is 7 days away.\n\nOn HealthCare.gov, sign up by December 15 for coverage that starts January 1. The extra premium help many people had has ended, so last year's plan may cost more. Don't just auto-renew: compare plans first. Some states have later deadlines.\n\nSave this and set a reminder.\n\nKeywords: ACA open enrollment, HealthCare.gov deadline, December 15 deadline, Marketplace health insurance 2027, premium tax credit, compare health plans\n\nSources: HealthCare.gov, KFF (links in the comments). Educational only, not medical, tax or legal advice.\n\n#openenrollment #healthinsurance #affordablecareact #healthcaregov #lynxflow",
+    "publishedAt": "2026-12-08T17:09:17.000Z",
+    "scheduledFor": "2026-12-08T17:09:17.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 6,
+     "reach": 2,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 6,
+     "igReelsAvgWatchTime": 19758,
+     "igReelsVideoViewTotalTime": 59274,
+     "reelsSkipRate": 66.7,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 16.67,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18127652779943333",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dgsfm8JBgoS/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dgsfm8JBgoS/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-dus1-1.cdninstagram.com/v/t51.71878-15/951039868_948530538226439_6945194294242253576_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bo12W1FPqwMQ7kNvwEqShvH&_nc_oc=AdowlDp5RJ3wsqMvM57axTooX1LSXDde9IcPijLoV8o0WMwZdS6TjFwtJKqDCAkV1Qw&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=PqaMJYpDOIPJdA5TOPn3Sw&_nc_tpa=Q5bMBQIY1zXgLGjT2NiP__XqFdvagBix5btvyuPCkc1PVOhi4Li6rJNYUPxoc9pNb80Wp6CfDiOOcY030A&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQU15baSlbuKFzpghXeTj7bXI7PCx4vldJuayTIBqeGAIA&oe=6B23EE9B",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b184658efd33392951af662",
+    "latePostId": "6b1645e0d99ee04bf9ad8fee",
+    "content": "Your health insurance deadline is 7 days away.\n\nYour health insurance deadline is 7 days away.\n\nOn HealthCare.gov, sign up by December 15 for coverage that starts January 1. The extra premium help many people had has ended, so last year's plan may cost more. Don't just auto-renew: compare plans first. Some states have later deadlines.\n\nSave this and set a reminder.\n\nSources:\nHealthCare.gov \u2014 dates: https://www.healthcare.gov/health-insurance-marketplace/\nKFF \u2014 2026 premiums: https://www.kff.org/affordable-care-act/what-we-know-so-far-about-2026-aca-marketplace-enrollment-premiums-and-deductibles/\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #OpenEnrollment #HealthInsurance",
+    "publishedAt": "2026-12-08T17:00:19.000Z",
+    "scheduledFor": "2026-12-08T17:00:19.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 27,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "_edJKHB_UqE",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=_edJKHB_UqE"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=_edJKHB_UqE",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_edJKHB_UqE/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1784811ce0ae690dd5356a",
+    "latePostId": "6b1645c7cef4bef964262293",
+    "content": "You take care of everyone else. Now it's your turn.\n\n63 million Americans are family caregivers, and 1 in 5 say their own health has gotten worse because of it. This week, check three things for yourself: your blood pressure, your own medications, and the appointment you keep putting off.\n\nSend this to a caregiver you love.\n\nKeywords: family caregiver, caregiver health, caregiver burnout, self care for caregivers, blood pressure check, caring for aging parents\n\nSources: AARP (links in the comments). Educational only, not medical, tax or legal advice.\n\n#caregiver #caregiversupport #familycaregiver #caregiverhealth #lynxflow",
+    "publishedAt": "2026-12-08T00:05:10.000Z",
+    "scheduledFor": "2026-12-08T00:05:10.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 4,
+     "reach": 1,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 4,
+     "igReelsAvgWatchTime": 19117,
+     "igReelsVideoViewTotalTime": 38235,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18120907445090938",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgqrKGRzORb/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgqrKGRzORb/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-bru2-1.cdninstagram.com/v/t51.71878-15/949772921_6204698233107564_5122701364542546697_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3-kn7z_A3usQ7kNvwFRYVAj&_nc_oc=AdqsEToha1j7GbRuodkasd1T0_IVnTZ7LxJSZ7wVL7Vm3z99qemsFAHhsNhjlAVHQ0A&_nc_zt=23&_nc_ht=scontent-bru2-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=rXE26oynixfJgXNjnSVagg&_nc_tpa=Q5bMBQIo0L-wUr8qVPUyS2rh2UtZgjvka1ss8xG9Rro1cWF3kVVL2fEYUtWB7y47GzOSrTul054hLzMYig&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVdzTanx5exB8Y87zkEqEWU1m0-wk8rVlj4djJdbdCv7w&oe=6B245ABA",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b17846efba0afc0713cffbf",
+    "latePostId": "6b1645ca58db5b7ef684fd74",
+    "content": "You take care of everyone else. Now it's your turn.\n\nYou take care of everyone else. Now it's your turn.\n\n63 million Americans are family caregivers, and 1 in 5 say their own health has gotten worse because of it. This week, check three things for yourself: your blood pressure, your own medications, and the appointment you keep putting off.\n\nSend this to a caregiver you love.\n\nSources:\nAARP \u2014 Caregiving in the US 2025: https://www.aarp.org/press/releases/2025-07-24-new-report-reveals-crisis-point-for-americas-63-million-family-caregivers\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #Caregiver #SelfCare",
+    "publishedAt": "2026-12-08T00:00:05.000Z",
+    "scheduledFor": "2026-12-08T00:00:05.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 21,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 23,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "PoRR_EBkCXY",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=PoRR_EBkCXY"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=PoRR_EBkCXY",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/PoRR_EBkCXY/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b1703c89c4437080f192dae",
+    "latePostId": "6b1645a6cef4bef96426221f",
+    "content": "Don't lose your FSA money.\n\nUnused FSA dollars can disappear when your plan year ends, unless your plan has a carryover (up to $680 for 2026 plan years) or a grace period (up to 2\u00bd months). A plan can offer one, not both. Log in today and check your balance and your deadline.\n\nSave this for your year-end to-do list.\n\nKeywords: FSA deadline, use it or lose it, FSA carryover 2026, FSA grace period, flexible spending account, year-end benefits checklist\n\nSources: HealthEquity, Crates Health (links in the comments). Educational only, not medical, tax or legal advice.\n\n#fsa #flexiblespendingaccount #healthbenefits #openenrollment #lynxflow",
+    "publishedAt": "2026-12-07T17:04:21.000Z",
+    "scheduledFor": "2026-12-07T17:04:21.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 8,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 8,
+     "igReelsAvgWatchTime": 7202,
+     "igReelsVideoViewTotalTime": 36011,
+     "reelsSkipRate": 100,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 20,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:49:00Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18122266976275044",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/Dgp68COsH5h/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/Dgp68COsH5h/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/946255055_2368289130614558_1150646908973075184_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=L7UI7b06t3AQ7kNvwFTuur_&_nc_oc=Adqr9a2By5jWLpIz1MENhgoWRzagHi314tdWDXGB3vh82908apcam3sBuKaxf10lHIY&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=dn2QmG5yDxMxQIXERhxRLQ&_nc_tpa=Q5bMBQLGc6LqhVZQh13V3QaCj5kR7VdIUXGQ3bOmg63DFECG8NnEBCifI5dO_EMm7elgD6cS_JKcTjfkew&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUt6R1psNCqUZJLbiJA0u9rcRpqCfvOHW0rIOQyyI1sSw&oe=6B24CFB3",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b1703a357191dfd113577b1",
+    "latePostId": "6b1645aa58db5b7ef684fd16",
+    "content": "Don't lose your FSA money.\n\nDon't lose your FSA money.\n\nUnused FSA dollars can disappear when your plan year ends, unless your plan has a carryover (up to $680 for 2026 plan years) or a grace period (up to 2\u00bd months). A plan can offer one, not both. Log in today and check your balance and your deadline.\n\nSave this for your year-end to-do list.\n\nSources:\nHealthEquity \u2014 2027 FSA limits: https://www.healthequity.com/blog/fsa-commuter-limits-2027\nCrates Health \u2014 FSA/HSA rules: https://www.crateshealth.com/blog/hsa-fsa-basics/hsa-fsa-contribution-limits/\n\nEducational only, not medical, tax or legal advice.\nLynxFlow Health\n\n#Shorts #FSA #HealthBenefits",
+    "publishedAt": "2026-12-07T17:00:38.000Z",
+    "scheduledFor": "2026-12-07T17:00:38.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 29,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 21,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "am4aI34csaU",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=am4aI34csaU"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=am4aI34csaU",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/am4aI34csaU/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b16043c061764f2b7cf3593",
+    "latePostId": "6b0aef1a0c83329a8b008465",
+    "content": "Going to bed late on the weekend feels harmless. But your body runs on a clock of its own, and Monday morning sends the bill. That clock sets itself by light: bright screens late at night push sleepiness later, and shifting it every weekend is jet lag without the trip. Keep your wake-up time steady and get some morning light. Comment your usual bedtime. (General education, not medical advice.)\n\n#sleep #circadianrhythm #socialjetlag #sleephygiene #lynxflow",
+    "publishedAt": "2026-12-07T00:02:31.000Z",
+    "scheduledFor": "2026-12-07T00:02:31.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 123,
+     "reach": 113,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 123,
+     "igReelsAvgWatchTime": 6461,
+     "igReelsVideoViewTotalTime": 756020,
+     "reelsSkipRate": 48.2,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 26,
+     "engagementRate": 1.63,
+     "lastUpdated": "2026-12-13T22:02:09Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18229734532340644",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgoGFnAq-gu/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgoGFnAq-gu/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-dus1-1.cdninstagram.com/v/t51.71878-15/943369879_4555344591277825_7306703348254453981_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3hEWucZ4f20Q7kNvwGcZvLi&_nc_oc=AdotvKFkESSMo_NCi0TR81RoFopwyWj1JR5j_J9EJH1m6ihS1K_XMY63ZR0br5HFOaU&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=f-ZBRHdSJtLjacTPVRmKkw&_nc_tpa=Q5bMBQJaazX0Tix2Cj5cG2-lF8qo-JEKb9q6eM50_VklqMhbnJD-dryKO_jGBi_U5hGILsT13g90Ly215g&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQX7R1RA0UfJplC4fNLQrq7qougw0LTJ3nR2XXu9aW0ocQ&oe=6B23E77A",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b16043b9207c9143cd95ded",
+    "latePostId": "6b0aef1cdabe39f90770aaa0",
+    "content": "Going to bed late on the weekend feels harmless. But your body runs on a clock of its own, and Monda\n\nGoing to bed late on the weekend feels harmless. But your body runs on a clock of its own, and Monday morning sends the bill. That clock sets itself by light: bright screens late at night push sleepiness later, and shifting it every weekend is jet lag without the trip. Keep your wake-up time steady and get some morning light. Comment your usual bedtime. (General education, not medical advice.)\n\n#Shorts #sleep #circadianrhythm",
+    "publishedAt": "2026-12-07T00:00:08.000Z",
+    "scheduledFor": "2026-12-07T00:00:08.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 155,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 27,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T22:01:57Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "kNDTUUPDjUo",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=kNDTUUPDjUo"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=kNDTUUPDjUo",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/kNDTUUPDjUo/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b15d82df07d6b6843d59af6",
+    "latePostId": "6b0f90b87eaf2272b0b1dc0e",
+    "content": "Before you leave the doctor's office, ask three questions: What's my next step? What should I watch for at home? When should I call you, and how? Then repeat back what you heard in your own words, so nothing gets lost on the drive home. (General education, not medical advice.)\n\n#doctorvisit #healthadvocacy #patientadvocate #askyourdoctor #lynxflow",
+    "publishedAt": "2026-12-06T21:02:49.000Z",
+    "scheduledFor": "2026-12-06T21:02:49.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 14,
+     "reach": 13,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 14,
+     "igReelsAvgWatchTime": 6086,
+     "igReelsVideoViewTotalTime": 79128,
+     "reelsSkipRate": 69.2,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 25,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T17:17:01Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17957055339046975",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgnxhSch-8G/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgnxhSch-8G/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-bru2-1.cdninstagram.com/v/t51.71878-15/938690357_4498315293647981_1701086109009391919_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=32nP4q4q0lEQ7kNvwHYnJAC&_nc_oc=AdqdQgRAo-SnLauX79W17cmBgeIEtOrTMoyRYJOb0Mvp0bttzqh12BE1ydR-1Swmy5E&_nc_zt=23&_nc_ht=scontent-bru2-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=kBsxqERJ_HEO3C5Vp23QmA&_nc_tpa=Q5bMBQJe6gmEdFsilSjT9KzTsimw-walwD0ts47Rs_VyI4EZX5uWTKQw3CKIP1LUM9khd2ZqpoyUZaKIdA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVl6ZqwgpNHLuxPUg-OSkq6OCQKhXS1oTXzUPUXhFIa6Q&oe=6B24489A",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b15d82c71a4e46bd255bb6f",
+    "latePostId": "6b0a0183a57b97ff8ff3d934",
+    "content": "Why we're building LynxFlow, and what's coming next. \ud83d\ude80 Subscribe to be first to try LynxFlow Person\n\nWhy we're building LynxFlow, and what's coming next. \ud83d\ude80 Subscribe to be first to try LynxFlow Personal.\n\n#Shorts #healthtech #buildinpublic",
+    "publishedAt": "2026-12-06T21:00:23.000Z",
+    "scheduledFor": "2026-12-06T21:00:23.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 2,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 18,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T17:16:52Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "0pj59vR1ioQ",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=0pj59vR1ioQ"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=0pj59vR1ioQ",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0pj59vR1ioQ/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b15b04adf6a01de912def16",
+    "latePostId": "6b0f9020bf9949d1a1d22ef0",
+    "content": "Three things to bring to every appointment: your medication list (every prescription, the dose and when you take it, plus over-the-counter medicines and supplements), a summary of your numbers like your blood pressure and pulse trend, and your questions, written down before you go. (General education, not medical advice.)\n\n#doctorappointment #healthadvocacy #medicationlist #patientadvocate #lynxflow",
+    "publishedAt": "2026-12-06T17:02:53.000Z",
+    "scheduledFor": "2026-12-06T17:02:53.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 7,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 7,
+     "igReelsAvgWatchTime": 2241,
+     "igReelsVideoViewTotalTime": 8966,
+     "reelsSkipRate": 100,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 27,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T12:31:48Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18101186894125522",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgnV6GLNJWm/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgnV6GLNJWm/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://scontent-dus1-1.cdninstagram.com/v/t51.71878-15/946661173_2320569221820055_4606186221709665919_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ERz6NM6BDQMQ7kNvwFdBlWe&_nc_oc=Adq923IhzVs2xMT2rNdBbDdhpfqj905LGqCByqbSan4sI0nnqUxAu0GdZ20VkmftDHE&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&edm=ANQ71j8EAAAA&_nc_gid=5w9NxgK2Aso5WB1-Z3vNaA&_nc_tpa=Q5bMBQI2PkDDjLAFGT0O3_k_1GseQYbIMTc38m173k5cW28QVkZn8oX7-ZUfvf386SoTgzCIzx0JH8cb6Q&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWjOjJpHVkhh29OgXtMo3nyfbuI2-2LR8aYJxD_kxif5g&oe=6B23C2D3",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b15af60df6a01de912da0a7",
+    "latePostId": "6b0f90218995129add12a1fb",
+    "content": "Three things to bring to every appointment: your medication list (every prescription, the dose and w\n\nThree things to bring to every appointment: your medication list (every prescription, the dose and when you take it, plus over-the-counter medicines and supplements), a summary of your numbers like your blood pressure and pulse trend, and your questions, written down before you go. (General education, not medical advice.)\n\n#Shorts #healthadvocacy #doctorvisit",
+    "publishedAt": "2026-12-06T17:00:19.000Z",
+    "scheduledFor": "2026-12-06T17:00:19.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 95,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 28,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T12:31:56Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "kHjgDNvV1rg",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=kHjgDNvV1rg"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=kHjgDNvV1rg",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/kHjgDNvV1rg/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b14b1ee7689be62b210f17f",
+    "latePostId": "6b0aef140093135448ac951f",
+    "content": "Same person. Same cuff. Five minutes apart, and the readings don't match. The cuff isn't broken: the way you sit is changing the number. The setup: sit quietly 5 minutes, back supported, feet flat, legs uncrossed, cuff on a bare arm at heart level, no talking, two readings a minute apart. Save this for your next reading. (General education, not medical advice.)\n\n#bloodpressure #homebloodpressure #bpcuff #hypertension #lynxflow",
+    "publishedAt": "2026-12-06T00:01:58.000Z",
+    "scheduledFor": "2026-12-06T00:01:58.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 54,
+     "reach": 49,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 54,
+     "igReelsAvgWatchTime": 5739,
+     "igReelsVideoViewTotalTime": 281245,
+     "reelsSkipRate": 63.3,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 30,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T22:02:09Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17944885329391580",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DglhO1qNWG5/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DglhO1qNWG5/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://media.zernio.com/media/external-posts/1797217592102_c4a29159f05c13e0_6b14b1ee7689be62b210f17f-0.jpg",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b14b0f26bdb27736caff84f",
+    "latePostId": "6b0aef1665c46febbe5a342a",
+    "content": "Same person. Same cuff. Five minutes apart, and the readings don't match. The cuff isn't broken: the\n\nSame person. Same cuff. Five minutes apart, and the readings don't match. The cuff isn't broken: the way you sit is changing the number. The setup: sit quietly 5 minutes, back supported, feet flat, legs uncrossed, cuff on a bare arm at heart level, no talking, two readings a minute apart. Save this for your next reading. (General education, not medical advice.)\n\n#Shorts #bloodpressure #homemonitoring",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "scheduledFor": "2026-12-06T00:00:00.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 126,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 31,
+     "engagementRate": 0.79,
+     "lastUpdated": "2026-12-14T02:48:42Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "RUccPAvu2xk",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=RUccPAvu2xk"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=RUccPAvu2xk",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RUccPAvu2xk/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b14725f8bca9f23f546267c",
+    "latePostId": "6b0f8cf94bb46dda7739c671",
+    "content": "Don't save everything for your next appointment. Most clinics have a patient portal: send a message when something changes instead of waiting months. If you're on blood pressure medication, keep a one-page summary of your blood pressure and pulse trend, morning and evening, week by week. It turns \"I think it's fine\" into a clear picture. (General education, not medical advice.)\n\n#healthadvocacy #patientportal #bloodpressure #chronichealth #lynxflow",
+    "publishedAt": "2026-12-05T17:03:26.000Z",
+    "scheduledFor": "2026-12-05T17:03:26.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 28,
+     "reach": 26,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 28,
+     "igReelsAvgWatchTime": 3872,
+     "igReelsVideoViewTotalTime": 100675,
+     "reelsSkipRate": 69.2,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 28,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T17:17:01Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "17905826268378044",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgkxSZ7q2RH/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgkxSZ7q2RH/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://media.zernio.com/media/external-posts/1797165743863_ff64516fb8e26fe9_6b14725f8bca9f23f546267c-0.jpg",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b147168ff8ffda0da93ccc5",
+    "latePostId": "6b0f8cfa8d3051031edd3b3f",
+    "content": "Don't save everything for your next appointment. Most clinics have a patient portal: send a message\n\nDon't save everything for your next appointment. Most clinics have a patient portal: send a message when something changes instead of waiting months. If you're on blood pressure medication, keep a one-page summary of your blood pressure and pulse trend, morning and evening, week by week. It turns \"I think it's fine\" into a clear picture. (General education, not medical advice.)\n\n#Shorts #healthadvocacy #patientportal",
+    "publishedAt": "2026-12-05T17:00:39.000Z",
+    "scheduledFor": "2026-12-05T17:00:39.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 159,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 29,
+     "engagementRate": 0.63,
+     "lastUpdated": "2026-12-13T17:16:52Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "I9-grSAPeC4",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=I9-grSAPeC4"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=I9-grSAPeC4",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/I9-grSAPeC4/maxresdefault.jpg",
+    "mediaType": "video"
+   },
+   {
+    "_id": "6b140f04a134a7fe6ddf77b3",
+    "latePostId": "6b0a5fbdab7264fe9cd24ef3",
+    "content": "Tracker \u2713 Scale \u2713 Watch \u2713 Cuff \u2713 \u2026 and none of them talk to each other. How many health devices do you own? Comment the number \ud83d\udc47 #wearables #healthtech #fitnesstracker #selfcare #lynxflow",
+    "publishedAt": "2026-12-05T13:02:15.000Z",
+    "scheduledFor": "2026-12-05T13:02:15.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 28,
+     "reach": 24,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 28,
+     "igReelsAvgWatchTime": 4510,
+     "igReelsVideoViewTotalTime": 121779,
+     "reelsSkipRate": 69.2,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 21,
+     "engagementRate": 3.57,
+     "lastUpdated": "2026-12-13T17:17:01Z"
+    },
+    "platforms": [
+     {
+      "platform": "instagram",
+      "status": "published",
+      "platformPostId": "18102492851108599",
+      "accountId": "6b090410d409b2f3084d0203",
+      "accountUsername": "lynxflowrtm",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.instagram.com/reel/DgkVvADs2Bx/"
+     }
+    ],
+    "platform": "instagram",
+    "platformPostUrl": "https://www.instagram.com/reel/DgkVvADs2Bx/",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://media.zernio.com/media/external-posts/1797217592074_b7056d05f7b9ae1b_6b140f04a134a7fe6ddf77b3-0.jpg",
+    "mediaType": "video",
+    "mediaProductType": "REELS",
+    "isAiGenerated": false,
+    "isSharedToFeed": true
+   },
+   {
+    "_id": "6b140eecda6e9286bee8cd5f",
+    "latePostId": "6b0a5fc0ab7264fe9cd24f07",
+    "content": "Tracker \u2713 Scale \u2713 Watch \u2713 Cuff \u2713 \u2026 and none of them talk to each other. How many health devices do y\n\nTracker \u2713 Scale \u2713 Watch \u2713 Cuff \u2713 \u2026 and none of them talk to each other. How many health devices do you own? Comment the number \ud83d\udc47 #wearables #healthtech #fitnesstracker #selfcare #lynxflow",
+    "publishedAt": "2026-12-05T13:00:26.000Z",
+    "scheduledFor": "2026-12-05T13:00:26.000Z",
+    "status": "published",
+    "analytics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 38,
+     "follows": 0,
+     "igReelsAvgWatchTime": 0,
+     "igReelsVideoViewTotalTime": 0,
+     "reelsSkipRate": 0,
+     "completionRate": 0,
+     "profileViews": 0,
+     "websiteClicks": 0,
+     "replays": 0,
+     "reposts": 0,
+     "videoDurationSeconds": 22,
+     "engagementRate": 0,
+     "lastUpdated": "2026-12-13T12:31:56Z"
+    },
+    "platforms": [
+     {
+      "platform": "youtube",
+      "status": "published",
+      "platformPostId": "ZGOGXsYZ9Rw",
+      "accountId": "6b09049463763cb6540cab03",
+      "accountUsername": "lynxflowhealth",
+      "syncStatus": "synced",
+      "platformPostUrl": "https://www.youtube.com/watch?v=ZGOGXsYZ9Rw"
+     }
+    ],
+    "platform": "youtube",
+    "platformPostUrl": "https://www.youtube.com/watch?v=ZGOGXsYZ9Rw",
+    "isExternal": true,
+    "isAd": false,
+    "profileId": "6b0901f0388a9dc0b6f2a9d0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZGOGXsYZ9Rw/maxresdefault.jpg",
+    "mediaType": "video"
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "limit": 40,
+   "total": 68,
+   "pages": 2
+  },
+  "hasAnalyticsAccess": true
+ },
+ "daily": {
+  "dailyData": [
+   {
+    "date": "2026-11-23",
+    "postCount": 1,
+    "platforms": {
+     "youtube": 1
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 60,
+      "postCount": 1
+     }
+    },
+    "metrics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 60
+    }
+   },
+   {
+    "date": "2026-11-24",
+    "postCount": 2,
+    "platforms": {
+     "instagram": 1,
+     "youtube": 1
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 17,
+      "reach": 6,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 17,
+      "postCount": 1
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 6,
+      "postCount": 1
+     }
+    },
+    "metrics": {
+     "impressions": 17,
+     "reach": 6,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 23
+    }
+   },
+   {
+    "date": "2026-11-30",
+    "postCount": 2,
+    "platforms": {
+     "instagram": 1,
+     "youtube": 1
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 4,
+      "reach": 3,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 4,
+      "postCount": 1
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 84,
+      "postCount": 1
+     }
+    },
+    "metrics": {
+     "impressions": 4,
+     "reach": 3,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 88
+    }
+   },
+   {
+    "date": "2026-12-01",
+    "postCount": 4,
+    "platforms": {
+     "instagram": 2,
+     "youtube": 2
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 245,
+      "reach": 208,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "saves": 1,
+      "clicks": 0,
+      "views": 245,
+      "postCount": 2
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 322,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 245,
+     "reach": 208,
+     "likes": 9,
+     "comments": 0,
+     "shares": 1,
+     "saves": 1,
+     "clicks": 0,
+     "views": 567
+    }
+   },
+   {
+    "date": "2026-12-02",
+    "postCount": 6,
+    "platforms": {
+     "youtube": 3,
+     "instagram": 3
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 52,
+      "postCount": 3
+     },
+     "instagram": {
+      "impressions": 43,
+      "reach": 39,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 43,
+      "postCount": 3
+     }
+    },
+    "metrics": {
+     "impressions": 43,
+     "reach": 39,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 95
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "postCount": 6,
+    "platforms": {
+     "youtube": 3,
+     "instagram": 3
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 136,
+      "postCount": 3
+     },
+     "instagram": {
+      "impressions": 137,
+      "reach": 125,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 137,
+      "postCount": 3
+     }
+    },
+    "metrics": {
+     "impressions": 137,
+     "reach": 125,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 273
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "postCount": 6,
+    "platforms": {
+     "youtube": 3,
+     "instagram": 3
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 246,
+      "postCount": 3
+     },
+     "instagram": {
+      "impressions": 75,
+      "reach": 68,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 75,
+      "postCount": 3
+     }
+    },
+    "metrics": {
+     "impressions": 75,
+     "reach": 68,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 321
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "postCount": 6,
+    "platforms": {
+     "instagram": 3,
+     "youtube": 3
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 62,
+      "reach": 57,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 62,
+      "postCount": 3
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 417,
+      "postCount": 3
+     }
+    },
+    "metrics": {
+     "impressions": 62,
+     "reach": 57,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 479
+    }
+   },
+   {
+    "date": "2026-12-06",
+    "postCount": 6,
+    "platforms": {
+     "instagram": 3,
+     "youtube": 3
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 75,
+      "reach": 66,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 75,
+      "postCount": 3
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 223,
+      "postCount": 3
+     }
+    },
+    "metrics": {
+     "impressions": 75,
+     "reach": 66,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 298
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "postCount": 4,
+    "platforms": {
+     "instagram": 2,
+     "youtube": 2
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 131,
+      "reach": 117,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 131,
+      "postCount": 2
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 184,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 131,
+     "reach": 117,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 315
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "postCount": 4,
+    "platforms": {
+     "instagram": 2,
+     "youtube": 2
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 10,
+      "reach": 3,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 10,
+      "postCount": 2
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 48,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 10,
+     "reach": 3,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 58
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "postCount": 4,
+    "platforms": {
+     "youtube": 2,
+     "instagram": 2
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 155,
+      "postCount": 2
+     },
+     "instagram": {
+      "impressions": 20,
+      "reach": 17,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 20,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 20,
+     "reach": 17,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 175
+    }
+   },
+   {
+    "date": "2026-12-10",
+    "postCount": 4,
+    "platforms": {
+     "youtube": 2,
+     "instagram": 2
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 111,
+      "postCount": 2
+     },
+     "instagram": {
+      "impressions": 6,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 6,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 6,
+     "reach": 6,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 117
+    }
+   },
+   {
+    "date": "2026-12-11",
+    "postCount": 4,
+    "platforms": {
+     "instagram": 2,
+     "youtube": 2
+    },
+    "platformMetrics": {
+     "instagram": {
+      "impressions": 8,
+      "reach": 6,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 8,
+      "postCount": 2
+     },
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 39,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 8,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 47
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "postCount": 4,
+    "platforms": {
+     "youtube": 2,
+     "instagram": 2
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 53,
+      "postCount": 2
+     },
+     "instagram": {
+      "impressions": 24,
+      "reach": 19,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 24,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 24,
+     "reach": 19,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 77
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "postCount": 4,
+    "platforms": {
+     "youtube": 2,
+     "instagram": 2
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 43,
+      "postCount": 2
+     },
+     "instagram": {
+      "impressions": 8,
+      "reach": 8,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 8,
+      "postCount": 2
+     }
+    },
+    "metrics": {
+     "impressions": 8,
+     "reach": 8,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 51
+    }
+   },
+   {
+    "date": "2026-12-14",
+    "postCount": 2,
+    "platforms": {
+     "youtube": 1,
+     "instagram": 1
+    },
+    "platformMetrics": {
+     "youtube": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 7,
+      "postCount": 1
+     },
+     "instagram": {
+      "impressions": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "clicks": 0,
+      "views": 0,
+      "postCount": 1
+     }
+    },
+    "metrics": {
+     "impressions": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "clicks": 0,
+     "views": 7
+    }
+   }
+  ],
+  "platformBreakdown": [
+   {
+    "platform": "youtube",
+    "postCount": 35,
+    "impressions": 0,
+    "reach": 0,
+    "likes": 16,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "clicks": 0,
+    "views": 2186
+   },
+   {
+    "platform": "instagram",
+    "postCount": 34,
+    "impressions": 865,
+    "reach": 748,
+    "likes": 13,
+    "comments": 1,
+    "shares": 1,
+    "saves": 1,
+    "clicks": 0,
+    "views": 865
+   }
+  ],
+  "totals": {
+   "postCount": 69,
+   "impressions": 865,
+   "reach": 748,
+   "likes": 29,
+   "comments": 2,
+   "shares": 1,
+   "saves": 1,
+   "clicks": 0,
+   "views": 3051,
+   "engagement": 33
+  }
+ },
+ "best_times": {
+  "slots": [
+   {
+    "day_of_week": 0,
+    "hour": 16,
+    "avg_engagement": 2,
+    "post_count": 1
+   },
+   {
+    "day_of_week": 1,
+    "hour": 0,
+    "avg_engagement": 2,
+    "post_count": 5
+   },
+   {
+    "day_of_week": 0,
+    "hour": 13,
+    "avg_engagement": 1.5,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 1,
+    "hour": 13,
+    "avg_engagement": 1,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 0,
+    "hour": 0,
+    "avg_engagement": 0.5,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 4,
+    "hour": 0,
+    "avg_engagement": 0.5,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 2,
+    "hour": 17,
+    "avg_engagement": 0.5,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 3,
+    "hour": 0,
+    "avg_engagement": 0.5,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 2,
+    "hour": 13,
+    "avg_engagement": 0.5,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 5,
+    "hour": 13,
+    "avg_engagement": 0.5,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 3,
+    "hour": 13,
+    "avg_engagement": 0.5,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 1,
+    "hour": 17,
+    "avg_engagement": 0.5,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 5,
+    "hour": 17,
+    "avg_engagement": 0.25,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 2,
+    "hour": 0,
+    "avg_engagement": 0.25,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 4,
+    "hour": 17,
+    "avg_engagement": 0.25,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 6,
+    "hour": 0,
+    "avg_engagement": 0.25,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 6,
+    "hour": 21,
+    "avg_engagement": 0,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 3,
+    "hour": 17,
+    "avg_engagement": 0,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 5,
+    "hour": 0,
+    "avg_engagement": 0,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 0,
+    "hour": 17,
+    "avg_engagement": 0,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 4,
+    "hour": 13,
+    "avg_engagement": 0,
+    "post_count": 2
+   },
+   {
+    "day_of_week": 6,
+    "hour": 17,
+    "avg_engagement": 0,
+    "post_count": 4
+   },
+   {
+    "day_of_week": 1,
+    "hour": 2,
+    "avg_engagement": 0,
+    "post_count": 1
+   }
+  ]
+ },
+ "scheduled": {
+  "text": "No posts found with status=scheduled."
+ },
+ "drafts": {
+  "text": "Found 2 post(s) with status=draft:\n\n- [draft] Why we're building LynxFlow, and what's coming next. \ud83d\ude80 Follo...\n  Platforms: instagram | ID: 6b0a01815b40f5e5e093a866\n- [draft] For everyone looking after a parent from far away. \ud83d\udc9c Tag som...\n  Platforms: instagram | ID: 6b0a017a7522153c86b39f79"
+ },
+ "table": [
+  {
+   "id": "6b1f591c337f92e3d5c4ac6c",
+   "platform": "instagram",
+   "published": "2026-12-14T00:02:22.000Z",
+   "url": "https://www.instagram.com/reel/Dg6HmdHI2lG/",
+   "text": "You take care of everyone else. Now it's your turn.\n\nYour Sunday reset takes three steps. Book the appointment you keep ",
+   "duration_s": 22,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1f590b1e8cd260a083d183",
+   "platform": "youtube",
+   "published": "2026-12-14T00:00:25.000Z",
+   "url": "https://www.youtube.com/watch?v=IxHxWluvYvg",
+   "text": "You take care of everyone else. Now it's your turn.\n\nYou take care of everyone else. Now it's your turn.\n\nYour Sunday re",
+   "duration_s": 23,
+   "views": 7,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1ed30d3522e0d8f13dabaf",
+   "platform": "instagram",
+   "published": "2026-12-13T17:03:12.000Z",
+   "url": "https://www.instagram.com/reel/Dg5XhvlBcxD/",
+   "text": "Fifteen drugs get cheaper for Medicare on January 1.\n\nIt's the second round of prices Medicare negotiated, including Oze",
+   "duration_s": 25,
+   "views": 5,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 8.5,
+   "watch_ratio": 0.34,
+   "skip_rate": 60,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1ed305324835c4172a18f8",
+   "platform": "youtube",
+   "published": "2026-12-13T17:00:04.000Z",
+   "url": "https://www.youtube.com/watch?v=WUyIRYRNF5o",
+   "text": "Fifteen drugs get cheaper for Medicare on January 1.\n\nFifteen drugs get cheaper for Medicare on January 1.\n\nIt's the sec",
+   "duration_s": 26,
+   "views": 30,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1e0a9002a5abcbb951ce98",
+   "platform": "instagram",
+   "published": "2026-12-13T00:03:14.000Z",
+   "url": "https://www.instagram.com/reel/Dg3i8tEBw6C/",
+   "text": "Everyone said Medicare telehealth was ending. It isn't.\n\nA law signed this year keeps Medicare video visits from your ow",
+   "duration_s": 21,
+   "views": 3,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 1.8,
+   "watch_ratio": 0.09,
+   "skip_rate": 66.7,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1e0a9902a5abcbb951cedd",
+   "platform": "youtube",
+   "published": "2026-12-13T00:00:16.000Z",
+   "url": "https://www.youtube.com/watch?v=UX9D-hR4LWs",
+   "text": "Everyone said Medicare telehealth was ending. It isn't.\n\nEveryone said Medicare telehealth was ending. It isn't.\n\nA law ",
+   "duration_s": 22,
+   "views": 13,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1d85b70f4c121a6a988ab9",
+   "platform": "instagram",
+   "published": "2026-12-12T17:03:10.000Z",
+   "url": "https://www.instagram.com/reel/Dg2yrb6CUIf/",
+   "text": "Don't lose your FSA funds. Carryover or grace period?\n\nCarryover: up to $680 rolls into next year. Grace period: up to 2",
+   "duration_s": 24,
+   "views": 20,
+   "reach": 17,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 3.0,
+   "watch_ratio": 0.13,
+   "skip_rate": 64.7,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1d85bbe8d29a9bc93f02d8",
+   "platform": "youtube",
+   "published": "2026-12-12T17:00:02.000Z",
+   "url": "https://www.youtube.com/watch?v=vvYpzaJadFY",
+   "text": "Don't lose your FSA funds. Carryover or grace period?\n\nDon't lose your FSA funds. Carryover or grace period?\n\nCarryover:",
+   "duration_s": 25,
+   "views": 13,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1cbf0b6d1d42d73c443524",
+   "platform": "instagram",
+   "published": "2026-12-12T00:02:20.000Z",
+   "url": "https://www.instagram.com/reel/Dg0-CSBhGcv/",
+   "text": "You take care of everyone else. Who's checking on you?\n\n6 in 10 family caregivers also hold a job, and about half say ca",
+   "duration_s": 23,
+   "views": 4,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 2.4,
+   "watch_ratio": 0.11,
+   "skip_rate": 66.7,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1cbf1234ecd81906f679c7",
+   "platform": "youtube",
+   "published": "2026-12-12T00:00:12.000Z",
+   "url": "https://www.youtube.com/watch?v=d1xcSz6sqQ8",
+   "text": "You take care of everyone else. Who's checking on you?\n\nYou take care of everyone else. Who's checking on you?\n\n6 in 10 ",
+   "duration_s": 24,
+   "views": 40,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1c3b536d2553fbdef18fab",
+   "platform": "instagram",
+   "published": "2026-12-11T17:02:41.000Z",
+   "url": "https://www.instagram.com/reel/Dg0N7O_T0nB/",
+   "text": "Original Medicare now has prior authorization, in six states.\n\nA pilot called WISeR runs in Arizona, New Jersey, Ohio, O",
+   "duration_s": 28,
+   "views": 5,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 8.1,
+   "watch_ratio": 0.29,
+   "skip_rate": 100,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1c3b6087358cce0d19b4dc",
+   "platform": "youtube",
+   "published": "2026-12-11T17:00:31.000Z",
+   "url": "https://www.youtube.com/watch?v=rBQh1JIDs1w",
+   "text": "Original Medicare now has prior authorization, in six states.\n\nOriginal Medicare now has prior authorization, in six sta",
+   "duration_s": 29,
+   "views": 16,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1b76ad77d5dd0148056894",
+   "platform": "instagram",
+   "published": "2026-12-11T00:01:59.000Z",
+   "url": "https://www.instagram.com/reel/DgyZLTFBJZu/",
+   "text": "More people can open an HSA now. Are you one of them?\n\nStarting this year, bronze and catastrophic Marketplace plans cou",
+   "duration_s": 23,
+   "views": 3,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 1.1,
+   "watch_ratio": 0.05,
+   "skip_rate": 100,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1b7698139b537c5cbc56b6",
+   "platform": "youtube",
+   "published": "2026-12-11T00:00:01.000Z",
+   "url": "https://www.youtube.com/watch?v=aD1SXZoIyMc",
+   "text": "More people can open an HSA now. Are you one of them?\n\nMore people can open an HSA now. Are you one of them?\n\nStarting t",
+   "duration_s": 24,
+   "views": 23,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1af3bc69bb29caf1a14095",
+   "platform": "instagram",
+   "published": "2026-12-10T17:02:06.000Z",
+   "url": "https://www.instagram.com/reel/DgxpIvli-u4/",
+   "text": "Is home monitoring being compromised? Here's what changes on January 1.\n\nIf you're new to Medicare remote patient monito",
+   "duration_s": 26,
+   "views": 3,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 4.4,
+   "watch_ratio": 0.17,
+   "skip_rate": 100,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1af3b11706cdcb321d9cbe",
+   "platform": "youtube",
+   "published": "2026-12-10T17:00:06.000Z",
+   "url": "https://www.youtube.com/watch?v=j854DJC_YFs",
+   "text": "Is home monitoring being compromised? Here's what changes on January 1.\n\nIs home monitoring being compromised? Here's wh",
+   "duration_s": 27,
+   "views": 28,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b19ecd72254a23f59669d95",
+   "platform": "instagram",
+   "published": "2026-12-10T00:03:18.000Z",
+   "url": "https://www.instagram.com/reel/Dgv0jhOp6OS/",
+   "text": "FSA money you didn't know you could spend.\n\nA connected blood pressure cuff, a pulse oximeter and a one-lead EKG are usu",
+   "duration_s": 22,
+   "views": 3,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 8.6,
+   "watch_ratio": 0.39,
+   "skip_rate": 66.7,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b19ecbe05b4831c8194e799",
+   "platform": "youtube",
+   "published": "2026-12-10T00:00:30.000Z",
+   "url": "https://www.youtube.com/watch?v=ZVV4BwjqvdY",
+   "text": "FSA money you didn't know you could spend.\n\nFSA money you didn't know you could spend.\n\nA connected blood pressure cuff,",
+   "duration_s": 23,
+   "views": 83,
+   "reach": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 1.2,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b19ab591abf97dd0ae22e60",
+   "platform": "instagram",
+   "published": "2026-12-09T17:04:05.000Z",
+   "url": "https://www.instagram.com/reel/DgvEbauuUhG/",
+   "text": "Medicare just got more expensive.\n\nOn January 1, the Part B premium rises to $209.40 a month and the Part B deductible t",
+   "duration_s": 25,
+   "views": 8,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 6.7,
+   "watch_ratio": 0.27,
+   "skip_rate": 80,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b19ab421abf97dd0ae22cf4",
+   "platform": "youtube",
+   "published": "2026-12-09T17:00:14.000Z",
+   "url": "https://www.youtube.com/watch?v=jUIT0SEciu8",
+   "text": "Medicare just got more expensive.\n\nMedicare just got more expensive.\n\nOn January 1, the Part B premium rises to $209.40 ",
+   "duration_s": 26,
+   "views": 18,
+   "reach": 0,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 11.11,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b18a64d54dd2ce3be9a7d3b",
+   "platform": "instagram",
+   "published": "2026-12-09T00:02:37.000Z",
+   "url": "https://www.instagram.com/reel/DgtPrYrCiD4/",
+   "text": "Your safety in the hospital depends on this.\n\nFederal reviewers list staffing levels among the most-reported factors beh",
+   "duration_s": 21,
+   "views": 12,
+   "reach": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 1.5,
+   "watch_ratio": 0.07,
+   "skip_rate": 83.3,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b18a648363dcbada4055f6f",
+   "platform": "youtube",
+   "published": "2026-12-09T00:00:08.000Z",
+   "url": "https://www.youtube.com/watch?v=E27Wncdq4Ts",
+   "text": "Your safety in the hospital depends on this.\n\nYour safety in the hospital depends on this.\n\nFederal reviewers list staff",
+   "duration_s": 22,
+   "views": 137,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1846620d4616b90e870f96",
+   "platform": "instagram",
+   "published": "2026-12-08T17:09:17.000Z",
+   "url": "https://www.instagram.com/reel/Dgsfm8JBgoS/",
+   "text": "Your health insurance deadline is 7 days away.\n\nOn HealthCare.gov, sign up by December 15 for coverage that starts Janua",
+   "duration_s": 22,
+   "views": 6,
+   "reach": 2,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 16.67,
+   "avg_watch_s": 19.8,
+   "watch_ratio": 0.9,
+   "skip_rate": 66.7,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b184658efd33392951af662",
+   "platform": "youtube",
+   "published": "2026-12-08T17:00:19.000Z",
+   "url": "https://www.youtube.com/watch?v=_edJKHB_UqE",
+   "text": "Your health insurance deadline is 7 days away.\n\nYour health insurance deadline is 7 days away.\n\nOn HealthCare.gov, sign ",
+   "duration_s": 23,
+   "views": 27,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1784811ce0ae690dd5356a",
+   "platform": "instagram",
+   "published": "2026-12-08T00:05:10.000Z",
+   "url": "https://www.instagram.com/reel/DgqrKGRzORb/",
+   "text": "You take care of everyone else. Now it's your turn.\n\n63 million Americans are family caregivers, and 1 in 5 say their ow",
+   "duration_s": 22,
+   "views": 4,
+   "reach": 1,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 19.1,
+   "watch_ratio": 0.87,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b17846efba0afc0713cffbf",
+   "platform": "youtube",
+   "published": "2026-12-08T00:00:05.000Z",
+   "url": "https://www.youtube.com/watch?v=PoRR_EBkCXY",
+   "text": "You take care of everyone else. Now it's your turn.\n\nYou take care of everyone else. Now it's your turn.\n\n63 million Ame",
+   "duration_s": 23,
+   "views": 21,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1703c89c4437080f192dae",
+   "platform": "instagram",
+   "published": "2026-12-07T17:04:21.000Z",
+   "url": "https://www.instagram.com/reel/Dgp68COsH5h/",
+   "text": "Don't lose your FSA money.\n\nUnused FSA dollars can disappear when your plan year ends, unless your plan has a carryover ",
+   "duration_s": 20,
+   "views": 8,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 7.2,
+   "watch_ratio": 0.36,
+   "skip_rate": 100,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b1703a357191dfd113577b1",
+   "platform": "youtube",
+   "published": "2026-12-07T17:00:38.000Z",
+   "url": "https://www.youtube.com/watch?v=am4aI34csaU",
+   "text": "Don't lose your FSA money.\n\nDon't lose your FSA money.\n\nUnused FSA dollars can disappear when your plan year ends, unles",
+   "duration_s": 21,
+   "views": 29,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b16043c061764f2b7cf3593",
+   "platform": "instagram",
+   "published": "2026-12-07T00:02:31.000Z",
+   "url": "https://www.instagram.com/reel/DgoGFnAq-gu/",
+   "text": "Going to bed late on the weekend feels harmless. But your body runs on a clock of its own, and Monday morning sends the ",
+   "duration_s": 26,
+   "views": 123,
+   "reach": 113,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 1.63,
+   "avg_watch_s": 6.5,
+   "watch_ratio": 0.25,
+   "skip_rate": 48.2,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b16043b9207c9143cd95ded",
+   "platform": "youtube",
+   "published": "2026-12-07T00:00:08.000Z",
+   "url": "https://www.youtube.com/watch?v=kNDTUUPDjUo",
+   "text": "Going to bed late on the weekend feels harmless. But your body runs on a clock of its own, and Monda\n\nGoing to bed late ",
+   "duration_s": 27,
+   "views": 155,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b15d82df07d6b6843d59af6",
+   "platform": "instagram",
+   "published": "2026-12-06T21:02:49.000Z",
+   "url": "https://www.instagram.com/reel/DgnxhSch-8G/",
+   "text": "Before you leave the doctor's office, ask three questions: What's my next step? What should I watch for at home? When sh",
+   "duration_s": 25,
+   "views": 14,
+   "reach": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 6.1,
+   "watch_ratio": 0.24,
+   "skip_rate": 69.2,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b15d82c71a4e46bd255bb6f",
+   "platform": "youtube",
+   "published": "2026-12-06T21:00:23.000Z",
+   "url": "https://www.youtube.com/watch?v=0pj59vR1ioQ",
+   "text": "Why we're building LynxFlow, and what's coming next. \ud83d\ude80 Subscribe to be first to try LynxFlow Person\n\nWhy we're building ",
+   "duration_s": 18,
+   "views": 2,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b15b04adf6a01de912def16",
+   "platform": "instagram",
+   "published": "2026-12-06T17:02:53.000Z",
+   "url": "https://www.instagram.com/reel/DgnV6GLNJWm/",
+   "text": "Three things to bring to every appointment: your medication list (every prescription, the dose and when you take it, plu",
+   "duration_s": 27,
+   "views": 7,
+   "reach": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 2.2,
+   "watch_ratio": 0.08,
+   "skip_rate": 100,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b15af60df6a01de912da0a7",
+   "platform": "youtube",
+   "published": "2026-12-06T17:00:19.000Z",
+   "url": "https://www.youtube.com/watch?v=kHjgDNvV1rg",
+   "text": "Three things to bring to every appointment: your medication list (every prescription, the dose and w\n\nThree things to br",
+   "duration_s": 28,
+   "views": 95,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b14b1ee7689be62b210f17f",
+   "platform": "instagram",
+   "published": "2026-12-06T00:01:58.000Z",
+   "url": "https://www.instagram.com/reel/DglhO1qNWG5/",
+   "text": "Same person. Same cuff. Five minutes apart, and the readings don't match. The cuff isn't broken: the way you sit is chan",
+   "duration_s": 30,
+   "views": 54,
+   "reach": 49,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 5.7,
+   "watch_ratio": 0.19,
+   "skip_rate": 63.3,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b14b0f26bdb27736caff84f",
+   "platform": "youtube",
+   "published": "2026-12-06T00:00:00.000Z",
+   "url": "https://www.youtube.com/watch?v=RUccPAvu2xk",
+   "text": "Same person. Same cuff. Five minutes apart, and the readings don't match. The cuff isn't broken: the\n\nSame person. Same ",
+   "duration_s": 31,
+   "views": 126,
+   "reach": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0.79,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b14725f8bca9f23f546267c",
+   "platform": "instagram",
+   "published": "2026-12-05T17:03:26.000Z",
+   "url": "https://www.instagram.com/reel/DgkxSZ7q2RH/",
+   "text": "Don't save everything for your next appointment. Most clinics have a patient portal: send a message when something chang",
+   "duration_s": 28,
+   "views": 28,
+   "reach": 26,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 0,
+   "avg_watch_s": 3.9,
+   "watch_ratio": 0.14,
+   "skip_rate": 69.2,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b147168ff8ffda0da93ccc5",
+   "platform": "youtube",
+   "published": "2026-12-05T17:00:39.000Z",
+   "url": "https://www.youtube.com/watch?v=I9-grSAPeC4",
+   "text": "Don't save everything for your next appointment. Most clinics have a patient portal: send a message\n\nDon't save everythi",
+   "duration_s": 29,
+   "views": 159,
+   "reach": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0.63,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b140f04a134a7fe6ddf77b3",
+   "platform": "instagram",
+   "published": "2026-12-05T13:02:15.000Z",
+   "url": "https://www.instagram.com/reel/DgkVvADs2Bx/",
+   "text": "Tracker \u2713 Scale \u2713 Watch \u2713 Cuff \u2713 \u2026 and none of them talk to each other. How many health devices do you own? Comment the ",
+   "duration_s": 21,
+   "views": 28,
+   "reach": 24,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": null,
+   "engagement_rate": 3.57,
+   "avg_watch_s": 4.5,
+   "watch_ratio": 0.21,
+   "skip_rate": 69.2,
+   "completion_rate": 0
+  },
+  {
+   "id": "6b140eecda6e9286bee8cd5f",
+   "platform": "youtube",
+   "published": "2026-12-05T13:00:26.000Z",
+   "url": "https://www.youtube.com/watch?v=ZGOGXsYZ9Rw",
+   "text": "Tracker \u2713 Scale \u2713 Watch \u2713 Cuff \u2713 \u2026 and none of them talk to each other. How many health devices do y\n\nTracker \u2713 Scale \u2713 ",
+   "duration_s": 22,
+   "views": 38,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "engagement_rate": 0,
+   "avg_watch_s": null,
+   "watch_ratio": null,
+   "skip_rate": 0,
+   "completion_rate": 0
+  }
+ ]
+}

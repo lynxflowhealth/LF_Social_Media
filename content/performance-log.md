@@ -51,3 +51,49 @@ Followers: Instagram 1 → 5, YouTube 3 → 4. Comments: 0 on every post (includ
 - **Comment CTAs got zero comments** (n = 6). Saves/shares came only from the most practical explainer.
 - **Two Instagram reels show 1 view** (E4 BP morning vs night, A2 Know·Track·Report): looks like Instagram withheld distribution; the owner should check Account Status / the reels in the app.
 - Voice (Mark v Roxie) and length (20 v 30 s): no readable difference this week.
+
+## 2026-12-14 — week of 7 Dec (W1–W14, two slots a day: 12 PM ET and 7 PM ET)
+
+Pulled 14 Dec 03:06 UTC (snapshot `content/snapshots/2026-12-14.json`). **W8–W14 are under 72 h old and still settling**; W1–W7 are 3–6 days old. YouTube gives no watch-time data through Zernio. Instagram watch ratios on posts with fewer than 10 views are noise and are not used below.
+
+| Posted (UTC) | Video | Style · voice | Len | YT views | IG views | IG watch ratio | IG skip |
+|---|---|---|---|---|---|---|---|
+| 7 Dec 17:00 | W1 Don't lose your FSA money | Spreadsheet Film · Roxie | 21s | 29 | 8 | 0.36 | 100% |
+| 8 Dec 00:00 | W2 Now it's your turn (caregiver) | Pictogram Motion · Mark | 23s | 21 | 4 | 0.87 | 0% |
+| 8 Dec 17:00 | W3 ACA deadline 7 days | Swiss Motion · Roxie | 23s | 27 | 6 (1 comment) | 0.90 | 67% |
+| 9 Dec 00:00 | **W4 Hospital safety** | Halftone Dossier · Mark | 22s | **137** | 12 | 0.07 | 83% |
+| 9 Dec 17:00 | W5 Medicare got more expensive | Dark Tech Keynote · Roxie | 26s | 18 (1 like, 1 comment) | 8 | 0.27 | 80% |
+| 10 Dec 00:00 | **W6 Smartwatch isn't FSA eligible** | Circuit Board · Mark | 23s | **83** | 3 | 0.39 | 67% |
+| 10 Dec 17:00 | W7 RPM rule Jan 1 | Oscilloscope · Roxie | 27s | 28 | 3 | 0.17 | 100% |
+| 11 Dec 00:00 | W8 More people can open an HSA | Isometric · Mark | 24s | 23 | 3 | 0.05 | 100% |
+| 11 Dec 17:00 | W9 Prior auth in Original Medicare | Broadcast News · Roxie | 29s | 16 | 5 | 0.29 | 100% |
+| 12 Dec 00:00 | W10 Who's checking on you? | Pictogram Motion · Mark | 24s | 40 | 4 | 0.11 | 67% |
+| 12 Dec 17:00 | W11 Carryover or grace period | Game Show · Roxie | 25s | 13 | **20** | 0.13 | 65% |
+| 13 Dec 00:00 | W12 Telehealth isn't ending | Swiss Motion · Mark | 22s | 13 | 3 | 0.09 | 67% |
+| 13 Dec 17:00 | W13 15 drugs cheaper | Spreadsheet Film · Roxie | 26s | 30 | 5 | 0.34 | 60% |
+| 14 Dec 00:00 | W14 Sunday reset (your turn) | Pictogram Motion · Roxie | 23s | 7 | 0 | — | — |
+
+**Week against week** (same pull, so same counting):
+
+| | Last week's later posts (5–7 Dec, n = 5 YT / 6 IG) | This week (n = 14 / 14) |
+|---|---|---|
+| YouTube median views | 126 | **25** |
+| Instagram median views | 28 | **4.5** |
+| Saves + shares | 1 + 1 (6 Dec review) | 0 + 0 |
+| Comments | 0 | 2 (W3 IG, W5 YT) |
+
+Followers: Instagram 5 (+4 in the period), YouTube 5 (+2). Nothing scheduled or in drafts from us (two old manual Instagram drafts remain: "Why we're building LynxFlow", "For everyone looking after a parent").
+
+**Learnings (with sample sizes):**
+- **This week did worse than last week on both platforms**, and not only because of settling: W1–W7, all 3+ days old, have YouTube views of 18–137 (median 28) against 95–159 for last week's posts at the same age. Instagram views fell from ~28 to ~5.
+- **The topic shift is the most likely cause (signal, n = 10 v 5).** This week was mostly money/coverage policy (FSA, HSA, ACA, Medicare cost, prior auth, telehealth, drug prices): YouTube median 25.5. Last week's winners were explainers of a body number the viewer already has (BP, pulse oximeter, heart rate, sleep body clock): 109–243. Confounded with time (the channels are 2 weeks old), so it needs a deliberate test.
+- **The two YouTube winners share a pattern (n = 2 v 12):** W4 hospital safety (137) and W6 smartwatch-not-FSA-eligible (83) both name something physical and personal in the hook ("your safety in the hospital", "your smartwatch") rather than a program name ("Medicare", "HSA", "prior authorization"). Both were 7 PM ET, Mark, Halftone/Circuit Board.
+- **Repeated hooks fade (n = 3):** the "You take care of everyone else…" caregiver line ran three times (W2 21, W10 40, W14 7 so far). Don't reuse a hook within a week.
+- **Instagram is barely distributing our reels** (n = 14: reach 0–17, 10 of 14 under 8 views). Hold can't be judged at these numbers. Together with last week's two 1-view reels, this looks like account-level suppression or the account being too new; the owner should check Account Status in the Instagram app. YouTube is where the learning signal is for now.
+- **Voice vs slot can't be read:** Roxie had every 12 PM slot and Mark every 7 PM slot (median 27 v 23 by slot; 22 v 31.5 by voice). Next week alternates voices across slots so this becomes readable.
+
+**Targets for next week (beat this week, YouTube views at 72 h):** median ≥ 40 (this week 25), at least two videos ≥ 100 (this week 1), at least one save or share anywhere (this week 0). Instagram: median ≥ 10 views.
+
+**Experiments for next week:**
+1. **Topic:** half the videos explain a body number the viewer already has (last week's winners), half are money/coverage; same styles family, same slot mix, hooks name something personal ("your…"), not a program.
+2. **Voice/slot:** alternate Mark and Roxie across the 12 PM and 7 PM slots so each voice gets both.

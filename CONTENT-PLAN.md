@@ -33,6 +33,11 @@ Every video and generated asset uses this logo; do not draw a placeholder mark.
 - **YouTube: explainers of everyday body numbers win** (n = 5 v 5); product-led videos underperform. Evening slot has the best YouTube median.
 - **Length is not the limiter**: 20 s and 30 s held the same on Instagram (n = 14). Keep shorts 20–30 s; spend the effort on the first 3 s.
 - **Comment CTAs don't work yet** (0 comments on 6 asks). Where a CTA is allowed, prefer "save this for your next appointment".
+- **Body numbers beat money/coverage policy** (14 Dec review; signal, n = 10 v 5, confounded with channel age): week of 7 Dec (FSA/HSA/Medicare/ACA policy) YouTube median 25 views v 126 for the body-number explainers before it. Next week tests this head-on (half and half).
+- **Hook on something physical and personal, not a program name** (n = 2 v 12): "Your safety in the hospital" (137) and "Your smartwatch probably isn't FSA eligible" (83) beat every "Medicare/HSA/prior authorization…" hook (13–30).
+- **Don't reuse a hook within a week** (n = 3): the caregiver "You take care of everyone else" line fell to 21, 40, 7.
+- **Instagram reach is near zero** (n = 14, 0–20 views): judge hooks on YouTube until Instagram distributes; the owner checks Account Status.
+- **Alternate voices across slots** so voice and posting time aren't confounded (week of 7 Dec had Roxie only at 12 PM, Mark only at 7 PM).
 
 ## Production plan (v3): Lemo-Opuscar first (owner's preference, 27 Nov 2026)
 
