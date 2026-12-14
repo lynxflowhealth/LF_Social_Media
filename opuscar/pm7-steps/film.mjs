@@ -1,6 +1,6 @@
 // PM7 "10,000 steps": Pop Art (vertical). Sun 20 Dec 2026, 7 PM ET, Instagram. Voice: Roxie.
 // Provocation: we throw confetti for 10,000 steps; 140 over 90 gets silence. We track what's fun and ignore what matters. Flip that.
-// The voice performs the silence (~2 s after "90?"): the music drops out with it and the page says SILENCE.
+// After "90?" the voice says a quiet "Silence." inside a ~2 s pause: the music drops out for it and the page says SILENCE.
 import { makePop, T, rectPts, ellipsePts, clamp, lerp, seg, eo, eio, back, hash, W, H, words, shotOf, OFF } from './popkit.mjs';
 const K = makePop(document.getElementById('c')), pop = K.pop;
 const WD = window.WORDS, { at, end } = words(WD);
