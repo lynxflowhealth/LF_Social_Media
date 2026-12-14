@@ -1,0 +1,3 @@
+Voice: ElevenLabs v4 via Higgsfield (Roxie), job e1359b3f-03c5-4a3a-ab68-75273caef4b4.
+Style: Pop Art (Lemo-Opuscar library print engine, styles/pop-art/demo/engine/pop.js). Fonts: Anton, Archivo Black (OFL).
+Score and foley: synthesized in numpy (kit/pop_mix.py). Logo: LynxFlow Health.

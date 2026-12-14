@@ -1,0 +1,4 @@
+[
+ {"n": "AM1", "dir": "d15-am-question", "at": "2026-12-15T13:00:00Z", "platforms": ["instagram"], "style": "Stick-figure Explainer", "voice": "Mark", "status": "draft", "ig_id": "6b1f64bce13fd6ae57c33458", "voice_job": "2ea09a54-3833-4822-a369-ed2ba27851f9"},
+ {"n": "PM1", "dir": "d15-pm-bracelet", "at": "2026-12-16T00:00:00Z", "platforms": ["instagram"], "style": "Pop Art", "voice": "Roxie", "status": "draft", "ig_id": "6b1f64c3f09a2d1277be4e55", "voice_job": "e1359b3f-03c5-4a3a-ab68-75273caef4b4"}
+]

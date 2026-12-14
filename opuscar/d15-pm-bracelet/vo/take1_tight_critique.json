@@ -1,0 +1,84 @@
+{
+ "take": "d15-pm-bracelet/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 15.9,
+ "lufs": -17.1,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "You bought the watch. You bought the ring. You bought the smart scale.",
+   "start": 0.0,
+   "end": 3.44,
+   "film_start": 0.15,
+   "film_end": 3.59,
+   "words": 13,
+   "wps": 3.78,
+   "sps": 4.07,
+   "rms_db": -16.9,
+   "match": 1.0,
+   "gap_after": 0.8
+  },
+  {
+   "id": "l2",
+   "text": "Now be honest: when did you last actually look at any of it?",
+   "start": 4.24,
+   "end": 7.5,
+   "film_start": 4.39,
+   "film_end": 7.65,
+   "words": 13,
+   "wps": 3.99,
+   "sps": 5.21,
+   "rms_db": -17.0,
+   "match": 1.0,
+   "gap_after": 0.62
+  },
+  {
+   "id": "l3",
+   "text": "Data nobody reads is just a very expensive bracelet.",
+   "start": 8.12,
+   "end": 11.04,
+   "film_start": 8.27,
+   "film_end": 11.19,
+   "words": 9,
+   "wps": 3.08,
+   "sps": 5.82,
+   "rms_db": -16.8,
+   "match": 1.0,
+   "gap_after": 0.94
+  },
+  {
+   "id": "l4",
+   "text": "Let's read it together.",
+   "start": 11.98,
+   "end": 12.66,
+   "film_start": 12.13,
+   "film_end": 12.81,
+   "words": 4,
+   "wps": 5.88,
+   "sps": 8.82,
+   "rms_db": -16.8,
+   "match": 1.0,
+   "gap_after": 0.86
+  },
+  {
+   "id": "l5",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 13.52,
+   "end": 15.46,
+   "film_start": 13.67,
+   "film_end": 15.61,
+   "words": 6,
+   "wps": 3.09,
+   "sps": 3.61,
+   "rms_db": -16.9,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l4: pace",
+  "l5: words",
+  "stray sound after the last word (0.44 s at -30 dB): trim it"
+ ]
+}

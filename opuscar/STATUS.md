@@ -122,3 +122,16 @@ Owner prefers ElevenLabs via Higgsfield over Kokoro. Cheapest: `text2speech_v2` 
 - Check every generated image for extra limbs, lettering and stray spot colour before using it (Friday's call panel had three hands).
 - Vertical frame: library engines are written for 1920×1080; pass `--size 1080x1920` everywhere and re-place UI (pencil length, subtitle band, tags) for the tall frame.
 - The auto-mode permission check blocks downloads over hosts the agent added itself until the owner approves in chat.
+
+
+## Week of 15 Dec 2026: Instagram only (owner's new cadence, 14 Dec)
+
+Plan and all 14 scripts: `WEEK-DEC15-PLAN.md`. Posts and IDs: `WEEK-DEC15-POSTS.json`.
+- **8 AM ET:** LynxFlow story, made with the Stick-figure kit (`kit/stick.js`, `stick.html`, `stick_mix.py`).
+- **7 PM ET:** provocation, made with the Pop Art kit (`kit/popkit.mjs` + `pop_engine.mjs`, `pop.html`, `pop_mix.py`).
+- **YouTube:** the owner supplies these.
+
+| Slot | Video | Style · voice | Length | Status |
+|---|---|---|---|---|
+| Tue 15 Dec 8 AM | AM1 The question (`d15-am-question`) | Stick figure · Mark | 20.3 s | Instagram **draft** `6b1f64bce13fd6ae57c33458`, awaiting approval |
+| Tue 15 Dec 7 PM | PM1 Expensive bracelet (`d15-pm-bracelet`) | Pop Art · Roxie | 17.5 s | Instagram **draft** `6b1f64c3f09a2d1277be4e55`, awaiting approval |
