@@ -14,6 +14,14 @@ Both files come from lynxflowhealth.com, which only serves small versions. **Rep
 
 Every video and generated asset uses this logo; do not draw a placeholder mark.
 
+## Cadence (owner, 14 Dec 2026, replaces the earlier two-platform slots)
+
+- **Instagram: two videos a day.**
+  - **8 AM ET: the LynxFlow story.** What LynxFlow Health is, why we're building it and the goal. Stick-figure Explainer, made in Opuscar.
+  - **7 PM ET: an antagonistic provocation.** A pointed hook about the viewer's problem that ends with "Join LynxFlow Health". Pop Art, made in Opuscar.
+- **YouTube: one short every other day, supplied by the owner.** Don't make YouTube videos until the owner hands them over.
+- **The founder thesis** (source for the story series) is in `opuscar/WEEK-DEC15-PLAN.md`. lynxflowhealth.com can't be reached from cloud sessions.
+
 ## Content build workflow (every week)
 
 1. **Review:** run the `lynxflow-content-review` skill on last week's posted videos (Zernio analytics → `content/performance-log.md` → Learnings below).
