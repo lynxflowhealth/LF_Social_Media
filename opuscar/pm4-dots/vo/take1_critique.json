@@ -1,0 +1,84 @@
+{
+ "take": "pm4-dots/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 14.602,
+ "lufs": -20.2,
+ "true_peak": -5.3,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Your blood pressure was high in March. Then June. Then September...",
+   "start": 0.0,
+   "end": 3.72,
+   "film_start": 0.15,
+   "film_end": 3.87,
+   "words": 11,
+   "wps": 2.96,
+   "sps": 3.76,
+   "rms_db": -19.7,
+   "match": 1.0,
+   "gap_after": 1.24
+  },
+  {
+   "id": "l2",
+   "text": "Nobody connected the dots, because nobody had the dots.",
+   "start": 4.96,
+   "end": 7.78,
+   "film_start": 5.11,
+   "film_end": 7.93,
+   "words": 9,
+   "wps": 3.19,
+   "sps": 5.67,
+   "rms_db": -19.6,
+   "match": 1.0,
+   "gap_after": 0.8
+  },
+  {
+   "id": "l3",
+   "text": "Your health doesn't wait for appointments.",
+   "start": 8.58,
+   "end": 9.88,
+   "film_start": 8.73,
+   "film_end": 10.03,
+   "words": 6,
+   "wps": 4.62,
+   "sps": 6.15,
+   "rms_db": -18.2,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l4",
+   "text": "Your data shouldn't either.",
+   "start": 10.58,
+   "end": 11.6,
+   "film_start": 10.73,
+   "film_end": 11.75,
+   "words": 4,
+   "wps": 3.92,
+   "sps": 5.88,
+   "rms_db": -17.9,
+   "match": 1.0,
+   "gap_after": 0.54
+  },
+  {
+   "id": "l5",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 12.14,
+   "end": 14.0,
+   "film_start": 12.29,
+   "film_end": 14.15,
+   "words": 6,
+   "wps": 3.23,
+   "sps": 3.76,
+   "rms_db": -19.1,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l3: pace",
+  "l5: words",
+  "stray sound after the last word (0.60 s at -28 dB): trim it"
+ ]
+}

@@ -36,7 +36,7 @@ def run(here, bpm=100, key=50, over=17.0):
         elif ty == 'toss': add(fx, whoosh(0.45, 0.04), t, 0.35, -0.2)
         elif ty == 'clasp': add(fx, tick(), t, 0.5, 0); add(fx, glock(key + 31, 1.0), t + 0.02, 0.16, 0)
         elif ty == 'run':
-            d = e.get('d', 1.0); add(fx, bp(noise(d), 1500, 6000) * np.linspace(0.2, 1, int(d * SR)) * 0.35, t, 0.4, -0.3)
+            d = e.get('d', 1.0); add(fx, (lambda z: z * np.linspace(0.2, 1, len(z)))(bp(noise(d), 1500, 6000)) * 0.35, t, 0.4, -0.3)
             for i, m in enumerate([0, 4, 7, 12]): add(fx, glock(key + 24 + m, 0.8), t + i * d / 4, 0.12, -0.4 + 0.2 * i)
         elif ty == 'ding': add(fx, glock(key + 36, 1.3), t, 0.2, 0.2)
         elif ty == 'lift':

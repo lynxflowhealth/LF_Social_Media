@@ -1,0 +1,98 @@
+{
+ "take": "pm7-steps/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 19.566,
+ "lufs": -17.3,
+ "true_peak": -0.6,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "You celebrate ten thousand steps. Confetti. Badges. A little trophy.",
+   "start": 0.0,
+   "end": 4.62,
+   "film_start": 0.15,
+   "film_end": 4.77,
+   "words": 10,
+   "wps": 2.16,
+   "sps": 3.9,
+   "rms_db": -17.2,
+   "match": 0.9,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l2",
+   "text": "One-forty over ninety? Silence.",
+   "start": 5.44,
+   "end": 6.38,
+   "film_start": 5.59,
+   "film_end": 6.53,
+   "words": 5,
+   "wps": 5.32,
+   "sps": 10.64,
+   "rms_db": -20.8,
+   "match": 0.8,
+   "gap_after": 2.14
+  },
+  {
+   "id": "l3",
+   "text": "We track what's fun and ignore what matters.",
+   "start": 8.52,
+   "end": 10.68,
+   "film_start": 8.67,
+   "film_end": 10.83,
+   "words": 8,
+   "wps": 3.7,
+   "sps": 4.63,
+   "rms_db": -18.0,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l4",
+   "text": "Let's flip that.",
+   "start": 11.4,
+   "end": 12.1,
+   "film_start": 11.55,
+   "film_end": 12.25,
+   "words": 3,
+   "wps": 4.29,
+   "sps": 4.29,
+   "rms_db": -18.3,
+   "match": 1.0,
+   "gap_after": 0.52
+  },
+  {
+   "id": "l5",
+   "text": "All your numbers, in one place, where they finally mean something.",
+   "start": 12.62,
+   "end": 16.18,
+   "film_start": 12.77,
+   "film_end": 16.33,
+   "words": 11,
+   "wps": 3.09,
+   "sps": 4.49,
+   "rms_db": -15.9,
+   "match": 1.0,
+   "gap_after": 0.88
+  },
+  {
+   "id": "l6",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 17.06,
+   "end": 19.0,
+   "film_start": 17.21,
+   "film_end": 19.15,
+   "words": 6,
+   "wps": 3.09,
+   "sps": 3.61,
+   "rms_db": -15.5,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l2: pace, level, words, gap",
+  "l6: words",
+  "stray sound after the last word (0.57 s at -30 dB): trim it"
+ ]
+}

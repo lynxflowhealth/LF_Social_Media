@@ -178,5 +178,44 @@
   function logo(x, y, w, a = 1) { const L = window.LOGO; if (!L || !L.naturalWidth || a <= 0) return; g.save(); g.globalAlpha *= a; g.drawImage(L, x, y, w, w * L.naturalHeight / L.naturalWidth); g.restore(); }
   function cam(z, cx, cy) { g.translate(cx, cy); g.scale(z, z); g.translate(-cx, -cy); }
 
-  window.ST = { W, H, g, C, clamp, lerp, seg, ss, eo, back, mulberry, paper, figure, sim, keyed, rest, POSE, F, text, title, label, line, ground, run, node, bottle, pill, envelope, scan, qmark, tag, captions, logo, cam, GEO };
+  // ---------- more props (week of 15 Dec) ----------
+  const stroke = (w = 7, col = C.ink) => { g.lineWidth = w; g.strokeStyle = col; g.lineJoin = 'round'; g.lineCap = 'round'; };
+  // a shipping box (bottom-centre x,y)
+  function box(x, y, s, o = {}) { if ((o.s ?? 1) <= 0) return; g.save(); g.translate(x, y); g.scale(o.s ?? 1, o.s ?? 1); stroke(7); g.fillStyle = C.paper; g.beginPath(); g.rect(-s / 2, -s * .75, s, s * .75); g.fill(); g.stroke(); g.beginPath(); g.moveTo(-s / 2, -s * .75); g.lineTo(-s * .4, -s * .92); g.lineTo(s * .6, -s * .92); g.lineTo(s / 2, -s * .75); g.moveTo(s * .6, -s * .92); g.lineTo(s * .6, -s * .17); g.lineTo(s / 2, 0); g.stroke(); g.fillStyle = C.tint; g.fillRect(-s * .1, -s * .75, s * .2, s * .75); g.restore(); }
+  // bathroom scale (bottom-centre)
+  function scaleProp(x, y, w, data = false) { g.save(); g.translate(x, y); stroke(7); g.fillStyle = C.paper; g.beginPath(); g.roundRect(-w / 2, -w * .16, w, w * .16, 10); g.fill(); g.stroke(); g.fillStyle = data ? C.sig : C.tint; g.fillRect(-w * .12, -w * .12, w * .24, w * .07); g.restore(); }
+  // a blood-pressure cuff (centred), with tube to a small gauge
+  function cuff(x, y, s, data = false) { g.save(); g.translate(x, y); stroke(7); g.fillStyle = data ? C.sig : C.paper; g.beginPath(); g.roundRect(-s * .22, -s * .32, s * .44, s * .64, 12); g.fill(); g.stroke(); g.beginPath(); g.moveTo(s * .22, s * .1); g.quadraticCurveTo(s * .6, s * .3, s * .55, s * .62); g.stroke(); g.fillStyle = C.paper; g.beginPath(); g.arc(s * .55, s * .72, s * .12, 0, 7); g.fill(); g.stroke(); g.restore(); }
+  // device icons (centred, size s): watch, band, ring, phone
+  function device(kind, x, y, s, a = 1) {
+    if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); stroke(7); g.fillStyle = C.paper;
+    if (kind === 'watch') { g.beginPath(); g.rect(-s * .17, -s * .5, s * .34, s); g.fill(); g.stroke(); g.beginPath(); g.roundRect(-s * .28, -s * .28, s * .56, s * .56, s * .12); g.fill(); g.stroke(); }
+    else if (kind === 'band') { g.beginPath(); g.ellipse(0, 0, s * .5, s * .26, 0, 0, 7); g.stroke(); g.beginPath(); g.roundRect(-s * .2, -s * .34, s * .4, s * .2, 6); g.fill(); g.stroke(); }
+    else if (kind === 'ring') { g.beginPath(); g.arc(0, 0, s * .34, 0, 7); g.stroke(); g.lineWidth = 4; g.beginPath(); g.arc(0, 0, s * .24, 0, 7); g.stroke(); }
+    else if (kind === 'phone') { g.beginPath(); g.roundRect(-s * .28, -s * .5, s * .56, s, s * .08); g.fill(); g.stroke(); g.fillStyle = C.tint; g.fillRect(-s * .2, -s * .38, s * .4, s * .7); }
+    else if (kind === 'scale') { g.beginPath(); g.roundRect(-s * .45, -s * .45, s * .9, s * .9, 14); g.fill(); g.stroke(); g.fillStyle = C.tint; g.fillRect(-s * .18, -s * .32, s * .36, s * .16); }
+    g.restore();
+  }
+  // a dashboard card (top-left x,y; w,h) with rows of [label, value] revealed by u (0..1 per row count)
+  function dash(x, y, w, h, rows, u = 1, a = 1) {
+    if (a <= 0) return; g.save(); g.globalAlpha *= a; stroke(7); g.fillStyle = C.paper; g.beginPath(); g.roundRect(x, y, w, h, 22); g.fill(); g.stroke();
+    g.fillStyle = C.tint; g.fillRect(x + 4, y + 4, w - 8, 52); text('LYNXFLOW', x + 26, y + 41, F(600, 26), C.ink, 1, 'left', 3);
+    rows.forEach(([k, v], i) => { const r = clamp(u * rows.length - i); if (r <= 0) return; const yy = y + 110 + i * 74; text(k.toUpperCase(), x + 26, yy, F(500, 24), C.mute, r, 'left', 2); text(v, x + w - 26, yy, F(600, 40), C.sig, r, 'right'); });
+    g.restore();
+  }
+  function strike(x0, y0, x1, y1, u, col = C.sig) { if (u > 0) line(x0, y0, lerp(x0, x1, u), lerp(y0, y1, u), col, 9); }
+  // walking: legs alternate, arms counter-swing (call inside a pose target)
+  function walk(p, t, speed = 1.6, amp = .08) { const s = Math.sin(t * speed * Math.PI * 2); p.lfx += amp * s; p.rfx -= amp * s; p.lfy = Math.max(0, .03 * Math.sin(t * speed * Math.PI * 2 + 1.6)); p.rfy = Math.max(0, -.03 * Math.sin(t * speed * Math.PI * 2 + 1.6)); p.la = -.3 - .35 * s; p.ra = .3 - .35 * s; p.lean = .06; return p; }
+  // word timing helper + shot index
+  function words(WD) {
+    const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9]/g, '') === w && ++k === n) return x[1]; throw new Error('word ' + w + ' #' + n); };
+    return { at, end: WD[WD.length - 1][2] };
+  }
+  const shotOf = (SH, t) => { let i = 0; for (let k = 0; k < SH.length; k++) if (t >= SH[k]) i = k; return i; };
+  // header (logo + series label) and the episode end card
+  function header(t, part, show = true) { if (show) logo(96, 96, 300, 1); label('Why we’re building LynxFlow · Part ' + part + ' of 7', 96, 210, -1, t, C.mute, 26); }
+  function endCard(t, t0, next) { const u = eo(seg(t, t0, t0 + .45)); if (next) text(next, 96, 700, F(500, 40), C.mute, u); logo(W / 2 - 300, 1480, 600, u); }
+
+  window.ST = { W, H, g, C, clamp, lerp, seg, ss, eo, back, mulberry, paper, figure, sim, keyed, rest, POSE, F, text, title, label, line, ground, run, node, bottle, pill, envelope, scan, qmark, tag, captions, logo, cam, GEO,
+    box, scaleProp, cuff, device, dash, strike, walk, words, shotOf, header, endCard };
 })();

@@ -1,0 +1,82 @@
+{
+ "take": "am6-devices/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 17.12,
+ "lufs": -17.8,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Meet a runner with a watch, a tracker, a ring, and a smart scale.",
+   "start": 0.0,
+   "end": 3.86,
+   "film_start": 0.15,
+   "film_end": 4.01,
+   "words": 14,
+   "wps": 3.63,
+   "sps": 4.4,
+   "rms_db": -17.3,
+   "match": 1.0,
+   "gap_after": 0.78
+  },
+  {
+   "id": "l2",
+   "text": "Four apps. Four different opinions.",
+   "start": 4.64,
+   "end": 6.36,
+   "film_start": 4.79,
+   "film_end": 6.51,
+   "words": 5,
+   "wps": 2.91,
+   "sps": 5.23,
+   "rms_db": -17.2,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l3",
+   "text": "Which one is right?",
+   "start": 7.18,
+   "end": 7.78,
+   "film_start": 7.33,
+   "film_end": 7.93,
+   "words": 4,
+   "wps": 6.67,
+   "sps": 6.67,
+   "rms_db": -17.4,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l4",
+   "text": "Most people just stop looking.",
+   "start": 8.46,
+   "end": 9.96,
+   "film_start": 8.61,
+   "film_end": 10.11,
+   "words": 5,
+   "wps": 3.33,
+   "sps": 4.67,
+   "rms_db": -17.5,
+   "match": 1.0,
+   "gap_after": 1.16
+  },
+  {
+   "id": "l5",
+   "text": "Linksflow Personal is building one place where all of it lands, side by side, and finally makes sense.",
+   "start": 11.12,
+   "end": 16.68,
+   "film_start": 11.27,
+   "film_end": 16.83,
+   "words": 18,
+   "wps": 3.24,
+   "sps": 4.5,
+   "rms_db": -17.4,
+   "match": 0.94,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "stray sound after the last word (0.44 s at -29 dB): trim it"
+ ]
+}

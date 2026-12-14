@@ -1,0 +1,99 @@
+{
+ "take": "am3-chain/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 17.868,
+ "lufs": -20.4,
+ "true_peak": -4.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "What if your readings walked themselves to your doctor?",
+   "start": 0.0,
+   "end": 2.38,
+   "film_start": 0.15,
+   "film_end": 2.53,
+   "words": 9,
+   "wps": 3.78,
+   "sps": 5.88,
+   "rms_db": -18.3,
+   "match": 0.89,
+   "gap_after": 0.76
+  },
+  {
+   "id": "l2",
+   "text": "So we teamed up with remote monitoring companies.",
+   "start": 3.14,
+   "end": 5.74,
+   "film_start": 3.29,
+   "film_end": 5.89,
+   "words": 8,
+   "wps": 3.08,
+   "sps": 5.77,
+   "rms_db": -18.7,
+   "match": 1.0,
+   "gap_after": 0.4
+  },
+  {
+   "id": "l3",
+   "text": "Weight, pulse, oxygen, temperature, medications... sent straight to the care team.",
+   "start": 6.14,
+   "end": 11.82,
+   "film_start": 6.29,
+   "film_end": 11.97,
+   "words": 11,
+   "wps": 1.94,
+   "sps": 3.35,
+   "rms_db": -20.8,
+   "match": 1.0,
+   "gap_after": 0.48
+  },
+  {
+   "id": "l4",
+   "text": "The patient just takes the reading.",
+   "start": 12.3,
+   "end": 13.58,
+   "film_start": 12.45,
+   "film_end": 13.73,
+   "words": 6,
+   "wps": 4.69,
+   "sps": 7.03,
+   "rms_db": -19.6,
+   "match": 1.0,
+   "gap_after": 0.62
+  },
+  {
+   "id": "l5",
+   "text": "A nurse checks in regularly.",
+   "start": 14.2,
+   "end": 15.22,
+   "film_start": 14.35,
+   "film_end": 15.37,
+   "words": 5,
+   "wps": 4.9,
+   "sps": 7.84,
+   "rms_db": -18.3,
+   "match": 1.0,
+   "gap_after": 0.88
+  },
+  {
+   "id": "l6",
+   "text": "No logbook. No guessing.",
+   "start": 16.1,
+   "end": 17.42,
+   "film_start": 16.25,
+   "film_end": 17.57,
+   "words": 4,
+   "wps": 3.03,
+   "sps": 4.55,
+   "rms_db": -18.3,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l1: words",
+  "l4: pace",
+  "l5: pace",
+  "stray sound after the last word (0.45 s at -31 dB): trim it"
+ ]
+}

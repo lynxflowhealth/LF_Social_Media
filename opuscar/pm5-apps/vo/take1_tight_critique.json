@@ -1,0 +1,84 @@
+{
+ "take": "pm5-apps/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 14.63,
+ "lufs": -17.5,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Three apps. Three different answers about your sleep.",
+   "start": 0.0,
+   "end": 2.74,
+   "film_start": 0.15,
+   "film_end": 2.89,
+   "words": 8,
+   "wps": 2.92,
+   "sps": 4.38,
+   "rms_db": -17.2,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l2",
+   "text": "Pick one? Average them? Ignore all three?",
+   "start": 3.42,
+   "end": 5.84,
+   "film_start": 3.57,
+   "film_end": 5.99,
+   "words": 7,
+   "wps": 2.89,
+   "sps": 4.13,
+   "rms_db": -17.2,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l3",
+   "text": "That's what most people do.",
+   "start": 6.56,
+   "end": 7.54,
+   "film_start": 6.71,
+   "film_end": 7.69,
+   "words": 5,
+   "wps": 5.1,
+   "sps": 6.12,
+   "rms_db": -17.2,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l4",
+   "text": "You deserve one clear picture, not three arguments.",
+   "start": 8.24,
+   "end": 11.24,
+   "film_start": 8.39,
+   "film_end": 11.39,
+   "words": 8,
+   "wps": 2.67,
+   "sps": 4.0,
+   "rms_db": -17.2,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l5",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 12.06,
+   "end": 14.2,
+   "film_start": 12.21,
+   "film_end": 14.35,
+   "words": 6,
+   "wps": 2.8,
+   "sps": 3.27,
+   "rms_db": -17.3,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l3: pace",
+  "l5: words",
+  "stray sound after the last word (0.43 s at -33 dB): trim it"
+ ]
+}

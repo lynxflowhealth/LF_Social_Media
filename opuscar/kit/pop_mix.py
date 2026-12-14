@@ -35,4 +35,10 @@ def run(here, bpm=112, key=45, over=17.0):
         elif ty == 'slide': add(fx, whoosh(0.45, 0.04), t - 0.1, 0.4, -0.2)
         elif ty == 'draw': d = e.get('d', 0.7); add(fx, bp(noise(d), 2500, 7000) * 0.3, t, 0.35, 0.2)
         elif ty == 'logo': add(fx, glock(key + 40, 1.6), t, 0.16)
+    # hush: true silence in the music for a held beat (fade out 80 ms, back in 120 ms)
+    for e in EV:
+        if e['type'] == 'hush':
+            a0, a1 = int(e['t'] * SR), int((e['t'] + e.get('d', 1.0)) * SR); f0, f1 = int(0.08 * SR), int(0.12 * SR)
+            gate = np.ones(N); gate[max(0, a0 - f0):a0] = np.linspace(1, 0, a0 - max(0, a0 - f0)); gate[a0:a1] = 0; gate[a1:a1 + f1] = np.linspace(0, 1, len(gate[a1:a1 + f1]))
+            mus *= gate[:, None] if mus.ndim == 2 else gate
     finish(here, mus, fx, N, over=over)

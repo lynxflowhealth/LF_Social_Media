@@ -1,0 +1,97 @@
+{
+ "take": "pm3-secretary/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 17.17,
+ "lufs": -19.0,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Congratulations. You're now your own medical secretary.",
+   "start": 0.0,
+   "end": 3.14,
+   "film_start": 0.15,
+   "film_end": 3.29,
+   "words": 7,
+   "wps": 2.23,
+   "sps": 5.1,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": 0.64
+  },
+  {
+   "id": "l2",
+   "text": "Lab portal. Watch app. Ring app. Scale app.",
+   "start": 3.78,
+   "end": 7.04,
+   "film_start": 3.93,
+   "film_end": 7.19,
+   "words": 8,
+   "wps": 2.45,
+   "sps": 3.07,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": 0.66
+  },
+  {
+   "id": "l3",
+   "text": "And that spreadsheet you swore you'd update.",
+   "start": 7.7,
+   "end": 9.62,
+   "film_start": 7.85,
+   "film_end": 9.77,
+   "words": 7,
+   "wps": 3.65,
+   "sps": 4.69,
+   "rms_db": -18.9,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l4",
+   "text": "You're not lazy. The system just handed you the job.",
+   "start": 10.32,
+   "end": 12.88,
+   "film_start": 10.47,
+   "film_end": 13.03,
+   "words": 10,
+   "wps": 3.91,
+   "sps": 5.08,
+   "rms_db": -19.0,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l5",
+   "text": "We'll take it back.",
+   "start": 13.58,
+   "end": 14.14,
+   "film_start": 13.73,
+   "film_end": 14.29,
+   "words": 4,
+   "wps": 7.14,
+   "sps": 7.14,
+   "rms_db": -19.1,
+   "match": 1.0,
+   "gap_after": 0.82
+  },
+  {
+   "id": "l6",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 14.96,
+   "end": 16.72,
+   "film_start": 15.11,
+   "film_end": 16.87,
+   "words": 6,
+   "wps": 3.41,
+   "sps": 3.98,
+   "rms_db": -19.0,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l6: words",
+  "stray sound after the last word (0.45 s at -30 dB): trim it"
+ ]
+}

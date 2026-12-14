@@ -1,0 +1,3 @@
+Voice: ElevenLabs v4 via Higgsfield (Roxie), job 9c70ed7b-b2b9-4917-b4a0-c479e6f8025e.
+Style: Stick-figure Explainer (Lemo-Opuscar library grammar; rig ported from the library demo). Font: Jost (OFL).
+Score and foley: synthesized in numpy (kit/stick_mix.py). Logo: LynxFlow Health.

@@ -1,0 +1,83 @@
+{
+ "take": "pm6-nobody/vo/take1_tight.wav",
+ "offset": 0.15,
+ "duration": 14.77,
+ "lufs": -16.0,
+ "true_peak": -0.9,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Nobody is coming to read your health data.",
+   "start": 0.0,
+   "end": 2.08,
+   "film_start": 0.15,
+   "film_end": 2.23,
+   "words": 8,
+   "wps": 3.85,
+   "sps": 5.77,
+   "rms_db": -15.3,
+   "match": 1.0,
+   "gap_after": 0.6
+  },
+  {
+   "id": "l2",
+   "text": "Your doctor never sees it. Your apps just store it.",
+   "start": 2.68,
+   "end": 5.48,
+   "film_start": 2.83,
+   "film_end": 5.63,
+   "words": 10,
+   "wps": 3.57,
+   "sps": 4.29,
+   "rms_db": -15.2,
+   "match": 1.0,
+   "gap_after": 0.48
+  },
+  {
+   "id": "l3",
+   "text": "So it's on you. You are your own health advocate.",
+   "start": 5.96,
+   "end": 9.06,
+   "film_start": 6.11,
+   "film_end": 9.21,
+   "words": 10,
+   "wps": 3.23,
+   "sps": 3.87,
+   "rms_db": -15.2,
+   "match": 1.0,
+   "gap_after": 0.74
+  },
+  {
+   "id": "l4",
+   "text": "Good news? You don't have to do it alone.",
+   "start": 9.8,
+   "end": 11.68,
+   "film_start": 9.95,
+   "film_end": 11.83,
+   "words": 9,
+   "wps": 4.79,
+   "sps": 5.32,
+   "rms_db": -15.2,
+   "match": 1.0,
+   "gap_after": 0.64
+  },
+  {
+   "id": "l5",
+   "text": "Join Linksflow Health. Link in bio.",
+   "start": 12.32,
+   "end": 14.34,
+   "film_start": 12.47,
+   "film_end": 14.49,
+   "words": 6,
+   "wps": 2.97,
+   "sps": 3.47,
+   "rms_db": -15.2,
+   "match": 0.83,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l5: words",
+  "stray sound after the last word (0.43 s at -24 dB): trim it"
+ ]
+}

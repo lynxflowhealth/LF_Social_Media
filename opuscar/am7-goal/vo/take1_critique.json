@@ -1,0 +1,84 @@
+{
+ "take": "am7-goal/vo/take1.mp3",
+ "offset": 0.15,
+ "duration": 20.428,
+ "lufs": -20.2,
+ "true_peak": -4.3,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Lab tests. DNA kits. Allergy panels. Watches. Rings.",
+   "start": 0.0,
+   "end": 5.26,
+   "film_start": 0.15,
+   "film_end": 5.41,
+   "words": 8,
+   "wps": 1.52,
+   "sps": 2.28,
+   "rms_db": -20.9,
+   "match": 1.0,
+   "gap_after": 1.04
+  },
+  {
+   "id": "l2",
+   "text": "You have more health data than any generation before...",
+   "start": 6.3,
+   "end": 8.9,
+   "film_start": 6.45,
+   "film_end": 9.05,
+   "words": 9,
+   "wps": 3.46,
+   "sps": 5.77,
+   "rms_db": -17.0,
+   "match": 1.0,
+   "gap_after": 0.68
+  },
+  {
+   "id": "l3",
+   "text": "and all the work of making sense of it falls on you.",
+   "start": 9.58,
+   "end": 12.16,
+   "film_start": 9.73,
+   "film_end": 12.31,
+   "words": 12,
+   "wps": 4.65,
+   "sps": 5.04,
+   "rms_db": -18.4,
+   "match": 1.0,
+   "gap_after": 0.7
+  },
+  {
+   "id": "l4",
+   "text": "Our goal: we collect it, connect it, and if you want, share it with your doctor.",
+   "start": 12.86,
+   "end": 17.58,
+   "film_start": 13.01,
+   "film_end": 17.73,
+   "words": 16,
+   "wps": 3.39,
+   "sps": 4.03,
+   "rms_db": -20.2,
+   "match": 1.0,
+   "gap_after": 0.72
+  },
+  {
+   "id": "l5",
+   "text": "Informed. Not buried.",
+   "start": 18.3,
+   "end": 19.84,
+   "film_start": 18.45,
+   "film_end": 19.99,
+   "words": 3,
+   "wps": 1.95,
+   "sps": 3.9,
+   "rms_db": -20.4,
+   "match": 1.0,
+   "gap_after": null
+  }
+ ],
+ "flags": [
+  "l1: pace",
+  "l2: level",
+  "stray sound after the last word (0.59 s at -25 dB): trim it"
+ ]
+}

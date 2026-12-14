@@ -93,5 +93,75 @@ export function makePop(canvas) {
       pop.S.save(); pop.S.globalAlpha = a; pop.S.drawImage(L, x, y, w, h); pop.S.restore();
     });
   };
+  // ---------- more icons (week of 15 Dec) ----------
+  K.bottle = (s, body = T.white, cap = T.red, lab = T.yellow) => {
+    const b = rectPts(-s * .32, -s * .32, s * .64, s * .82); pop.fill(b, body); pop.line(b, 8, { closed: true, taper: 0 });
+    const c = rectPts(-s * .38, -s * .5, s * .76, s * .2); pop.fill(c, cap); pop.line(c, 8, { closed: true, taper: 0 });
+    const l = rectPts(-s * .24, -s * .12, s * .48, s * .34); pop.fill(l, lab); pop.line(l, 5, { closed: true, taper: 0 });
+  };
+  // crescent moon: a disc with a bite filled in the ground ink
+  K.moon = (s, ink = T.yellow, ground = T.blue) => {
+    const o = ellipsePts(0, 0, s * .45, s * .45, 64), cut = ellipsePts(s * .22, -s * .14, s * .37, s * .37, 64);
+    pop.fill(o, ink); pop.line(o, 9, { closed: true });
+    pop.save(); pop.clip(o); pop.fill(cut, ground); pop.line(cut, 9, { closed: true }); pop.restore();
+  };
+  K.chair = (s, seat = T.red) => {
+    const back = rectPts(-s * .3, -s * .6, s * .6, s * .5), sp = rectPts(-s * .36, -s * .1, s * .72, s * .16);
+    pop.fill(back, seat); pop.line(back, 8, { closed: true, taper: 0 }); pop.fill(sp, seat); pop.line(sp, 8, { closed: true, taper: 0 });
+    [[-s * .3, s * .06, -s * .3, s * .5], [s * .3, s * .06, s * .3, s * .5]].forEach(([a, b, c, d]) => pop.line([[a, b], [c, d]], 9, { taper: 0 }));
+  };
+  K.calendar = (s, month, ink = T.white, head = T.blue) => {
+    const b = rectPts(-s / 2, -s / 2, s, s * .95); pop.fill(b, ink); const h = rectPts(-s / 2, -s / 2, s, s * .24); pop.fill(h, head);
+    pop.line(b, 8, { closed: true, taper: 0 }); pop.line([[-s / 2, -s * .26], [s / 2, -s * .26]], 6, { taper: 0 });
+    pop.text(month, 0, -s * .38, { size: s * .15, font: 'Anton', fill: T.white, outline: 4 });
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 5; c++) pop.line(rectPts(-s * .4 + c * s * .17, -s * .16 + r * s * .15, s * .1, s * .08), 3, { closed: true, taper: 0 });
+  };
+  K.cuff = (s, band = T.blue, gauge = T.white) => {
+    const b = rectPts(-s * .42, -s * .22, s * .5, s * .44); pop.fill(b, band); pop.line(b, 8, { closed: true, taper: 0 });
+    pop.line([[s * .08, 0], [s * .2, s * .1], [s * .26, s * .02]], 7, { taper: 0 });
+    const g = ellipsePts(s * .32, -s * .1, s * .16, s * .16); pop.fill(g, gauge); pop.line(g, 7, { closed: true });
+    pop.line([[s * .32, -s * .1], [s * .4, -s * .18]], 5, { taper: 0 });
+  };
+  K.trophy = (s, ink = T.yellow) => {
+    const cup = [[-s * .32, -s * .45], [s * .32, -s * .45], [s * .24, -s * .05], [s * .06, s * .08], [-s * .06, s * .08], [-s * .24, -s * .05]];
+    pop.fill(cup, ink); pop.line(cup, 9, { closed: true, taper: 0 });
+    const st = rectPts(-s * .06, s * .08, s * .12, s * .18), base = rectPts(-s * .24, s * .26, s * .48, s * .12);
+    pop.fill(st, ink); pop.line(st, 7, { closed: true, taper: 0 }); pop.fill(base, T.red); pop.line(base, 8, { closed: true, taper: 0 });
+    pop.line(ellipsePts(-s * .34, -s * .28, s * .1, s * .14, 24, Math.PI * .5, Math.PI * 1.5), 7); pop.line(ellipsePts(s * .34, -s * .28, s * .1, s * .14, 24, -Math.PI * .5, Math.PI * .5), 7);
+  };
+  K.phone = (s, body = T.white, screen = T.blue) => {
+    const b = rectPts(-s * .28, -s * .5, s * .56, s); pop.fill(b, body); pop.line(b, 9, { closed: true, taper: 0 });
+    const sc = rectPts(-s * .21, -s * .4, s * .42, s * .74); pop.fill(sc, screen); pop.line(sc, 5, { closed: true, taper: 0 });
+  };
+  // an app tile with a label under it
+  K.app = (s, ink, lab, glyph) => {
+    const b = rectPts(-s / 2, -s / 2, s, s); pop.fill(b, ink); pop.line(b, 8, { closed: true, taper: 0 });
+    if (glyph) { pop.save(); pop.scale(.55); glyph(s); pop.restore(); }
+    pop.text(lab, 0, s * .68, { size: s * .2, font: 'ArchivoBlack', align: 'center' });
+  };
+  // a white band with a headline (screen space: call inside K.screen)
+  K.band = (y, h, lines, o = {}) => {
+    const b = rectPts(60, y, 960, h); pop.fill(rectPts(74, y + 14, 960, h), o.plate || T.red); pop.fill(b, T.white); pop.line(b, 8, { closed: true, taper: 0 });
+    lines.forEach(([s, size, fill], i) => K.head(s, 540, y + (i + .5) * h / lines.length + 4, size, { align: 'center', ...(fill ? { fill, outline: 9 } : {}) }));
+  };
+  // the shared CTA poster: JOIN LYNXFLOW HEALTH · link in bio · logo (t0 = 'join'; tLink = 'link')
+  K.cta = (t, t0, tLink, DUR) => {
+    K.begin({ zoom: 1 + .03 * seg(t, t0, DUR) });
+    pop.fill(rectPts(-60, -60, W + 120, H + 120), T.red);
+    for (let k = 0; k < 18; k++) { const a0 = k / 18 * Math.PI * 2, a1 = a0 + Math.PI / 18; pop.fill([[540, 760], [540 + Math.cos(a0) * 1500, 760 + Math.sin(a0) * 1500], [540 + Math.cos(a1) * 1500, 760 + Math.sin(a1) * 1500]], { r: 1, y: .45 }); }
+    [['JOIN', 520, 190], ['LYNXFLOW', 740, 210], ['HEALTH.', 960, 210]].forEach(([s, y, size], k) => {
+      const v = back(seg(t, t0 + k * .12, t0 + k * .12 + .3)); if (v <= 0) return;
+      pop.save(); pop.translate(540, y); pop.scale(v); K.head(s, 0, 0, size, { align: 'center', fill: T.yellow, outline: 12, shadow: { dx: 14, dy: 14, ink: T.blue, steps: 8 } }); pop.restore();
+    });
+    K.screen(() => { if (t >= tLink - .1) K.label('LINK IN BIO  ·  LYNXFLOWHEALTH.COM', 540, 1180, 40, { align: 'center', plate: T.blue }); });
+    K.logo(540 - 280, 1330, 560, eo(seg(t, t0 + .5, t0 + .9)));
+  };
+  K.stamp = (t, t0) => (t < t0 ? 0 : 1 + .06 * (1 - eo(seg(t, t0, t0 + .16))));
   return K;
 }
+export function words(WD) {
+  const at = (w, n = 1) => { let k = 0; for (const x of WD) if (x[0].toLowerCase().replace(/[^a-z0-9]/g, '') === w && ++k === n) return x[1]; throw new Error('word ' + w + ' #' + n); };
+  return { at, end: WD[WD.length - 1][2] };
+}
+export const shotOf = (SH, t) => { let i = 0; for (let k = 0; k < SH.length; k++) if (t >= SH[k]) i = k; return i; };
+export const OFF = (s) => [[0, 0], [1.4 + hash(s) * 1.2, -1 + hash(s + 1)], [-1.2 + hash(s + 2), 1.1 + hash(s + 3)]];

@@ -1,5 +1,7 @@
 # Week of 15 Dec 2026: Instagram plan (owner's new game plan, 14 Dec)
 
+> **Dates moved one day earlier (owner, 14 Dec):** AM1/PM1 run on Mon 14 Dec, and AM2–AM7/PM2–PM7 on Tue 15–Sun 20 Dec. The day headings below are the original plan; the slots that count are in `WEEK-DEC15-POSTS.json` and `STATUS.md`.
+
 **Cadence (owner, 14 Dec):**
 - **Instagram:** two videos a day.
   - **8 AM ET (13:00 UTC): the LynxFlow story.** What LynxFlow Health is, why we're building it and the goal. A seven-part series in **Stick-figure Explainer** (Opuscar, fully in code).
